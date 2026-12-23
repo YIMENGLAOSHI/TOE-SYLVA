@@ -161,7 +161,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-      - name: Run 7 known-answer self-tests
+      - name: Run 9 known-answer self-tests
         run: python framework/interface_deconstruction.py --selftest
       - name: Verify committed receipt and byte-for-byte determinism
         run: |
