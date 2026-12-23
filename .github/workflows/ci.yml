@@ -135,3 +135,18 @@ jobs:
         run: |
           python scripts/lineage_checker.py
           echo "INFO: Orphan report generated; execution errors fail this job"
+
+  # ── 空心定理棘轮（存量只降不升） ──
+  hollow-ratchet:
+    name: Hollow Theorem Ratchet
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Ratchet check (fail on any net-new hollow theorem)
+        run: |
+          python scripts/hollow_guard.py
+          echo "PASS: hollow theorem count <= baseline"

@@ -1,0 +1,2007 @@
+{
+ "generated": "2026-12-23",
+ "total": 544130,
+ "files_with_hollow": 21953,
+ "top_files": [
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_ConnectionLaws_Extended.lean",
+   "count": 401
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_CertifiedAlgorithms.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_CrossValidation.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_ExperimentalVerification.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_FalsifiabilityFormal.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_ObservationalPredictions.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_PhysicalConstants.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_PredictionCalculus.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_ProofMetrics.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_PublicationReady.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_SemiRigorousProofs.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/archive/Basic_test.lean",
+   "count": 35
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic101.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1010.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1011.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1012.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1013.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1014.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1015.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1016.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1017.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1018.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1019.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic102.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1020.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic103.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic104.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic105.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic106.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic107.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic108.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic109.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic11.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic110.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic111.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1110.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1111.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1112.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1113.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1114.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1115.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1116.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1117.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1118.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1119.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic112.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1120.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic113.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic114.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic115.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic116.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic117.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic118.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic119.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic12.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic120.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic121.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1210.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1211.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1212.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1213.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1214.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1215.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1216.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1217.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1218.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1219.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic122.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1220.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic123.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic124.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic125.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic126.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic127.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic128.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic129.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic13.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic131.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1310.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1311.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1312.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1313.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1314.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1315.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1316.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1317.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1318.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1319.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic132.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1320.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic133.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic134.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic135.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic136.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic137.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic138.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic139.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic14.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic141.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1410.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1411.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1412.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1413.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1414.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1415.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1416.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1417.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1418.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1419.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic142.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1420.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic143.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic144.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic145.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic146.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic147.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic148.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic149.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic15.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic151.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1510.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1511.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1512.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1513.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1514.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1515.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1516.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1517.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1518.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1519.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic152.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1520.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic153.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic154.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic155.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic156.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic157.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic158.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic159.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic16.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic161.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1610.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1611.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1612.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1613.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1614.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1615.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1616.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1617.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1618.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1619.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic162.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1620.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic163.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic164.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic165.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic166.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic167.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic168.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic169.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic17.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic171.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1710.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1711.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1712.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1713.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1714.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1715.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1716.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1717.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1718.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1719.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic172.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1720.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic173.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic174.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic175.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic176.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic177.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic178.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic179.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic18.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic181.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1810.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1811.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1812.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1813.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1814.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1815.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1816.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1817.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1818.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1819.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic182.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1820.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic183.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic184.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic185.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic186.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic187.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic188.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic189.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic19.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic191.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1910.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1911.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1912.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1913.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1914.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1915.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1916.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1917.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1918.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1919.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic192.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic1920.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic193.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic194.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic195.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic196.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic197.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic198.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic199.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic201.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2010.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2011.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2012.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2013.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2014.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2015.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2016.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2017.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2018.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2019.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic202.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2020.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic203.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic204.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic205.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic206.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic207.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic208.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic209.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic21.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic210.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic211.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2110.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2111.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2112.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2113.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2114.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2115.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2116.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2117.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2118.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2119.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic212.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2120.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic213.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic214.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic215.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic216.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic217.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic218.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic219.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic22.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic220.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic221.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2210.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2211.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2212.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2213.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2214.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2215.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2216.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2217.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2218.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2219.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic222.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2220.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic223.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic224.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic225.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic226.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic227.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic228.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic229.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic23.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic231.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2310.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2311.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2312.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2313.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2314.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2315.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2316.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2317.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2318.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2319.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic232.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2320.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic233.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic234.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic235.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic236.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic237.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic238.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic239.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic24.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic241.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2410.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2411.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2412.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2413.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2414.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2415.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2416.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2417.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2418.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2419.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic242.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2420.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic243.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic244.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic245.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic246.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic247.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic248.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic249.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic25.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic251.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2510.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2511.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2512.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2513.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2514.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2515.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2516.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2517.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2518.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2519.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic252.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2520.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic253.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic254.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic255.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic256.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic257.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic258.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic259.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic26.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic261.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2610.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2611.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2612.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2613.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2614.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2615.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2616.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2617.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2618.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2619.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic262.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2620.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic263.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic264.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic265.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic266.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic267.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic268.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic269.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic27.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic271.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2710.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2711.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2712.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2713.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2714.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2715.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2716.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2717.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2718.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2719.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic272.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2720.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic273.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic274.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic275.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic276.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic277.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic278.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic279.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic28.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic281.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2810.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2811.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2812.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2813.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2814.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2815.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2816.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2817.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2818.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2819.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic282.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2820.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic283.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic284.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic285.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic286.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic287.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic288.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic289.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic29.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic291.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2910.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2911.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2912.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2913.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2914.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2915.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2916.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2917.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2918.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2919.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic292.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic2920.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic293.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic294.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic295.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic296.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic297.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic298.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic299.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic301.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3010.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3011.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3012.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3013.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3014.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3015.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3016.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3017.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3018.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3019.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic302.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3020.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic303.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic304.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic305.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic306.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic307.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic308.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic309.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic31.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic310.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic311.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3110.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3111.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3112.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3113.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3114.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3115.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3116.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3117.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3118.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3119.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic312.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3120.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic313.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic314.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic315.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic316.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic317.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic318.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic319.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic32.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic320.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic321.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3210.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3211.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3212.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3213.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3214.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3215.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3216.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3217.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3218.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3219.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic322.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic3220.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic323.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic324.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic325.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic326.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic327.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic328.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic329.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic33.lean",
+   "count": 30
+  },
+  {
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_AITopic331.lean",
+   "count": 30
+  }
+ ]
+}

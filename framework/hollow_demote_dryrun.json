@@ -1,0 +1,26 @@
+{
+  "mode": "DRY_RUN",
+  "scanned_roots": [
+    "sylva_formalization"
+  ],
+  "files_affected": 21954,
+  "decls_to_demote": 544131,
+  "samples": [
+    {
+      "file": "sylva_formalization/Test.lean",
+      "before": "/-- All modules imported successfully -/\ntheorem all_modules_imported : True := trivial\n\n/-- Key definitions accessible -/\ntheorem key_definitions_accessible :\n  True ∧ True ∧ True ∧ True := ⟨trivial, trivial, trivial, t",
+      "after": "-- TODO(doc): All modules imported successfully\n-- TODO(claim): all_modules_imported — was theorem all_modules_imported : True := trivial\n\n/-- Key definitions accessible -/\ntheorem key_definitions_accessible :\n  True ∧ True ∧ True ∧ True := ⟨trivial, trivial, "
+    },
+    {
+      "file": "sylva_formalization/Test_amputated.lean",
+      "before": "/-- All modules imported successfully -/\ntheorem all_modules_imported : True := trivial\n\n/-- Key definitions accessible -/\ntheorem key_definitions_accessible :\n  True ∧ True ∧ True ∧ True := ⟨trivial, trivial, trivial, t",
+      "after": "-- TODO(doc): All modules imported successfully\n-- TODO(claim): all_modules_imported — was theorem all_modules_imported : True := trivial\n\n/-- Key definitions accessible -/\ntheorem key_definitions_accessible :\n  True ∧ True ∧ True ∧ True := ⟨trivial, trivial, "
+    },
+    {
+      "file": "sylva_formalization/SylvaFormalization/SYLVA_ABCConjectureDeep.lean",
+      "before": "/-- **Theorem**: ABC猜想深度的existence_theorem. -/\ntheorem existence_theorem : True := trivial\n\n/-- **Theorem**: ABC猜想深度的uniqueness_theorem. -/\ntheorem uniqueness_theorem : True := trivial\n\n/-- **Theorem**: ABC猜想深度的convergen",
+      "after": "-- TODO(doc): **Theorem**: ABC猜想深度的existence_theorem.\n-- TODO(claim): existence_theorem — was theorem existence_theorem : True := trivial\n\n-- TODO(doc): **Theorem**: ABC猜想深度的uniqueness_theorem.\n-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theore"
+    }
+  ],
+  "note": "no files modified"
+}
