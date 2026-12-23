@@ -143,6 +143,8 @@ $$
 
 并说明 $\varepsilon$ 的度量、条件和方向。范畴命名本身不产生物理内容；涌现、重整化和基本性都要另外检验。[R6]
 
+> **格式前置（LOCAL-PROTO-04，v2.6 增补）**：若把 $R_{s\to t}$ 读作「局域」更新，须随映射一并声明 leg→point 分组 $\pi:\text{legs}\to S$（本框架固定「节点 = 点」，见 `framework/LOCAL_PROTO_04.md`）：点内映射可为 $\mathrm{GL}(V_x)$，跨点映射限秩 $\le1$ 外积型限制（维数 $>1$ 时不得跨点收缩）。复合 $R_{t\to u}\circ R_{s\to t}\simeq_\varepsilon R_{s\to u}$ 的合法性以 $\pi$ 在三层保持一致为前提；该格式条款与 `TWO-ERROR-ADMISSIBILITY` 的双误差三元组相互独立，缺一不得称「局域粗粒化」。
+
 ### 3.3 对旧 TOE-62 的关键审计
 
 旧文件 `62_mathematical_hierarchy_emergence.md` 已有重写版。为避免旧“定理”继续被引用为事实，保留以下裁决：

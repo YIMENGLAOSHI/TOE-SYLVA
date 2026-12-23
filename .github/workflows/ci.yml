@@ -226,3 +226,22 @@ jobs:
           python framework/locality_partition_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/locality_partition_receipt.json
           diff -u framework/locality_partition_results.json /tmp/locality_partition_receipt.json
           echo "PASS: locality partition receipt core_sha256 verified and deterministic"
+
+  # ── LOCAL-PROTO-04 点集格式声明的受影响条款复算 ──
+  local-proto-04:
+    name: Local Proto 04 Recompute
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run known-answer self-tests (N1-N5)
+        run: python framework/local_proto_04_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/local_proto_04_probe.py --verify-receipt framework/local_proto_04_results.json
+          python framework/local_proto_04_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/local_proto_04_receipt.json
+          diff -u framework/local_proto_04_results.json /tmp/local_proto_04_receipt.json
+          echo "PASS: local proto 04 receipt core_sha256 verified and deterministic"
