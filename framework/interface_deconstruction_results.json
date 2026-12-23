@@ -1,0 +1,270 @@
+{
+  "scope": "接口解构的可计算演练；不是 CNF 或 ATG 的物理/数学验证。",
+  "method": "拆隐含假设 → 给定量失效判据 → 析出不可分解残余",
+  "probes": [
+    {
+      "id": "D-A",
+      "interface": "割 / 二分割判据",
+      "scope": "有限维三点张量；对应 ATG §1.1 与 TOE G1–G3 反例的同构盲区",
+      "records": [
+        {
+          "d": 2,
+          "cut_ranks_Y": [
+            2,
+            2,
+            2
+          ],
+          "cut_ranks_U": [
+            2,
+            2,
+            2
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 1.5,
+          "P_U_upper": 2.377444,
+          "price_gap": -0.877444
+        },
+        {
+          "d": 3,
+          "cut_ranks_Y": [
+            3,
+            3,
+            3
+          ],
+          "cut_ranks_U": [
+            3,
+            3,
+            3
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 2.377444,
+          "P_U_upper": 3.377444,
+          "price_gap": -1.0
+        },
+        {
+          "d": 4,
+          "cut_ranks_Y": [
+            4,
+            4,
+            4
+          ],
+          "cut_ranks_U": [
+            4,
+            4,
+            4
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 3.0,
+          "P_U_upper": 3.962406,
+          "price_gap": -0.962406
+        },
+        {
+          "d": 8,
+          "cut_ranks_Y": [
+            8,
+            8,
+            8
+          ],
+          "cut_ranks_U": [
+            8,
+            8,
+            8
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 4.5,
+          "P_U_upper": 5.184799,
+          "price_gap": -0.684799
+        },
+        {
+          "d": 16,
+          "cut_ranks_Y": [
+            16,
+            16,
+            16
+          ],
+          "cut_ranks_U": [
+            16,
+            16,
+            16
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 6.0,
+          "P_U_upper": 6.284334,
+          "price_gap": -0.284334
+        },
+        {
+          "d": 32,
+          "cut_ranks_Y": [
+            32,
+            32,
+            32
+          ],
+          "cut_ranks_U": [
+            32,
+            32,
+            32
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 7.5,
+          "P_U_upper": 7.33164,
+          "price_gap": 0.16836
+        },
+        {
+          "d": 64,
+          "cut_ranks_Y": [
+            64,
+            64,
+            64
+          ],
+          "cut_ranks_U": [
+            64,
+            64,
+            64
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 9.0,
+          "P_U_upper": 8.354724,
+          "price_gap": 0.645276
+        },
+        {
+          "d": 128,
+          "cut_ranks_Y": [
+            128,
+            128,
+            128
+          ],
+          "cut_ranks_U": [
+            128,
+            128,
+            128
+          ],
+          "eq_cut_rank": true,
+          "w_Y": 10.5,
+          "P_U_upper": 9.366128,
+          "price_gap": 1.133872
+        }
+      ],
+      "cut_blindness_confirmed": true,
+      "price_gap_diverges": true,
+      "residue": "割秩无法探测三点共享索引；几何泛函 P/w 可见该残余。",
+      "passed": true
+    },
+    {
+      "id": "D-B",
+      "interface": "层级复合 / 单一 epsilon 容差",
+      "scope": "ATG §2 高斯割积分公式的精确算术；说明 soft-max 不能由积分割秩导出",
+      "records": [
+        {
+          "d": 2,
+          "integrated_log_rank_A_plus_B": 3.169925,
+          "max_integral_plus_DeltaS": 3.0,
+          "excess": 0.169925
+        },
+        {
+          "d": 3,
+          "integrated_log_rank_A_plus_B": 4.0,
+          "max_integral_plus_DeltaS": 3.584963,
+          "excess": 0.415037
+        },
+        {
+          "d": 4,
+          "integrated_log_rank_A_plus_B": 4.643856,
+          "max_integral_plus_DeltaS": 4.0,
+          "excess": 0.643856
+        },
+        {
+          "d": 8,
+          "integrated_log_rank_A_plus_B": 6.33985,
+          "max_integral_plus_DeltaS": 5.0,
+          "excess": 1.33985
+        },
+        {
+          "d": 16,
+          "integrated_log_rank_A_plus_B": 8.174926,
+          "max_integral_plus_DeltaS": 6.0,
+          "excess": 2.174926
+        },
+        {
+          "d": 64,
+          "integrated_log_rank_A_plus_B": 12.044736,
+          "max_integral_plus_DeltaS": 8.0,
+          "excess": 4.044736
+        }
+      ],
+      "all_violate_sum_law": true,
+      "excess_grows": true,
+      "residue": "积分割秩对直和超限，必须用对数 soft-max 泛函替代；单一 epsilon 复合律缺少算术校正。",
+      "passed": true
+    },
+    {
+      "id": "D-C",
+      "interface": "粗粒化 / 精确→近似接口",
+      "scope": "ATG 定理 2.1 的 dyadic 数值体检；对应 TOE MATH_PHYSICS_WORLDVIEW §3.2 的 R∘R≃_ε",
+      "records": [
+        {
+          "b": 0,
+          "q": 8,
+          "b_over_q": 0.0,
+          "rank_Z": 8,
+          "theorem_2_1_lower_bound": 7.9097,
+          "bound_holds": true,
+          "norm_error_eps": 0.05
+        },
+        {
+          "b": 2,
+          "q": 8,
+          "b_over_q": 0.25,
+          "rank_Z": 8,
+          "theorem_2_1_lower_bound": 6.3278,
+          "bound_holds": true,
+          "norm_error_eps": 0.05
+        },
+        {
+          "b": 4,
+          "q": 8,
+          "b_over_q": 0.5,
+          "rank_Z": 8,
+          "theorem_2_1_lower_bound": 5.2731,
+          "bound_holds": true,
+          "norm_error_eps": 0.05
+        },
+        {
+          "b": 8,
+          "q": 8,
+          "b_over_q": 1.0,
+          "rank_Z": 8,
+          "theorem_2_1_lower_bound": 3.9549,
+          "bound_holds": true,
+          "norm_error_eps": 0.05
+        },
+        {
+          "b": 12,
+          "q": 8,
+          "b_over_q": 1.5,
+          "rank_Z": 8,
+          "theorem_2_1_lower_bound": 3.1639,
+          "bound_holds": true,
+          "norm_error_eps": 0.05
+        },
+        {
+          "b": 24,
+          "q": 8,
+          "b_over_q": 3.0,
+          "rank_Z": 8,
+          "theorem_2_1_lower_bound": 1.9774,
+          "bound_holds": true,
+          "norm_error_eps": 0.05
+        }
+      ],
+      "same_norm_error": true,
+      "tight_when_b_over_q_small": true,
+      "collapses_when_b_over_q_large": true,
+      "all_lower_bounds_hold": true,
+      "residue": "同样 eps 下，b/q 决定秩下界是否塌缩；误差必须写成 (eps, b, q) 三元组而非单一标量。",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "total": 3,
+  "ok": true
+}
