@@ -36,3 +36,4 @@ lake-manifest.json
 framework/batch_module_manifest.json
 *.bak
 framework/hypergraph/hypergraph_static_v1.json
+backups/
