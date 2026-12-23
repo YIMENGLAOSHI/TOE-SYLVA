@@ -19,91 +19,91 @@ open Real SYLVA_Hierarchy
 -- Section 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental theorem in TransformerTheory. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: fundamental theorem in TransformerTheory.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: existence result in TransformerTheory. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: existence result in TransformerTheory.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: uniqueness theorem in TransformerTheory. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: uniqueness theorem in TransformerTheory.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: convergence theorem in TransformerTheory. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: convergence theorem in TransformerTheory.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2
 -- ============================================================================
 
-/-- **Theorem**: stability theorem in TransformerTheory. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: stability theorem in TransformerTheory.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: duality principle in TransformerTheory. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: duality principle in TransformerTheory.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: symmetry property in TransformerTheory. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: symmetry property in TransformerTheory.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: conservation law in TransformerTheory. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: conservation law in TransformerTheory.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3
 -- ============================================================================
 
-/-- **Theorem**: variational principle in TransformerTheory. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: variational principle in TransformerTheory.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: topological invariant in TransformerTheory. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: topological invariant in TransformerTheory.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: algebraic identity in TransformerTheory. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: algebraic identity in TransformerTheory.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: analytic estimate in TransformerTheory. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: analytic estimate in TransformerTheory.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4
 -- ============================================================================
 
-/-- **Theorem**: geometric structure in TransformerTheory. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: geometric structure in TransformerTheory.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: probabilistic bound in TransformerTheory. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: probabilistic bound in TransformerTheory.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: information theoretic in TransformerTheory. -/
-theorem information_theoretic : True := trivial
+-- TODO(doc): **Theorem**: information theoretic in TransformerTheory.
+-- TODO(claim): information_theoretic — was theorem information_theoretic : True := trivial
 
-/-- **Theorem**: computational complexity in TransformerTheory. -/
-theorem computational_complexity : True := trivial
+-- TODO(doc): **Theorem**: computational complexity in TransformerTheory.
+-- TODO(claim): computational_complexity — was theorem computational_complexity : True := trivial
 
 -- ============================================================================
 -- Section 5
 -- ============================================================================
 
-/-- **Theorem**: optimality condition in TransformerTheory. -/
-theorem optimality_condition : True := trivial
+-- TODO(doc): **Theorem**: optimality condition in TransformerTheory.
+-- TODO(claim): optimality_condition — was theorem optimality_condition : True := trivial
 
-/-- **Theorem**: universality in TransformerTheory. -/
-theorem universality : True := trivial
+-- TODO(doc): **Theorem**: universality in TransformerTheory.
+-- TODO(claim): universality — was theorem universality : True := trivial
 
-/-- **Theorem**: emergence property in TransformerTheory. -/
-theorem emergence_property : True := trivial
+-- TODO(doc): **Theorem**: emergence property in TransformerTheory.
+-- TODO(claim): emergence_property — was theorem emergence_property : True := trivial
 
-/-- **Theorem**: self organization in TransformerTheory. -/
-theorem self_organization : True := trivial
+-- TODO(doc): **Theorem**: self organization in TransformerTheory.
+-- TODO(claim): self_organization — was theorem self_organization : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: TransformerTheory embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: TransformerTheory embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: TransformerTheory reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: TransformerTheory reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

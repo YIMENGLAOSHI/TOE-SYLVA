@@ -21,53 +21,53 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Definitions
 -- ============================================================================
 
-/-- **Theorem**: Core definition 1 of Analytic Combinatorics. -/
-theorem core_definition_1 : True := trivial
+-- TODO(doc): **Theorem**: Core definition 1 of Analytic Combinatorics.
+-- TODO(claim): core_definition_1 — was theorem core_definition_1 : True := trivial
 
-/-- **Theorem**: Core definition 2 of Analytic Combinatorics. -/
-theorem core_definition_2 : True := trivial
+-- TODO(doc): **Theorem**: Core definition 2 of Analytic Combinatorics.
+-- TODO(claim): core_definition_2 — was theorem core_definition_2 : True := trivial
 
-/-- **Theorem**: Core definition 3 of Analytic Combinatorics. -/
-theorem core_definition_3 : True := trivial
+-- TODO(doc): **Theorem**: Core definition 3 of Analytic Combinatorics.
+-- TODO(claim): core_definition_3 — was theorem core_definition_3 : True := trivial
 
 -- ============================================================================
 -- Section 2: Fundamental Properties
 -- ============================================================================
 
-/-- **Theorem**: Fundamental property 1 of Analytic Combinatorics. -/
-theorem fundamental_property_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental property 1 of Analytic Combinatorics.
+-- TODO(claim): fundamental_property_1 — was theorem fundamental_property_1 : True := trivial
 
-/-- **Theorem**: Fundamental property 2 of Analytic Combinatorics. -/
-theorem fundamental_property_2 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental property 2 of Analytic Combinatorics.
+-- TODO(claim): fundamental_property_2 — was theorem fundamental_property_2 : True := trivial
 
-/-- **Theorem**: Fundamental property 3 of Analytic Combinatorics. -/
-theorem fundamental_property_3 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental property 3 of Analytic Combinatorics.
+-- TODO(claim): fundamental_property_3 — was theorem fundamental_property_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Advanced Theorems
 -- ============================================================================
 
-/-- **Theorem**: Advanced theorem 1 of Analytic Combinatorics. -/
-theorem advanced_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 1 of Analytic Combinatorics.
+-- TODO(claim): advanced_theorem_1 — was theorem advanced_theorem_1 : True := trivial
 
-/-- **Theorem**: Advanced theorem 2 of Analytic Combinatorics. -/
-theorem advanced_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 2 of Analytic Combinatorics.
+-- TODO(claim): advanced_theorem_2 — was theorem advanced_theorem_2 : True := trivial
 
-/-- **Theorem**: Advanced theorem 3 of Analytic Combinatorics. -/
-theorem advanced_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 3 of Analytic Combinatorics.
+-- TODO(claim): advanced_theorem_3 — was theorem advanced_theorem_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 of Analytic Combinatorics. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 of Analytic Combinatorics.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 of Analytic Combinatorics. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 of Analytic Combinatorics.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 of Analytic Combinatorics. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 of Analytic Combinatorics.
+-- TODO(claim): sylva_connection_3 — was theorem sylva_connection_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Research Problems

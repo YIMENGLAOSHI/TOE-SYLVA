@@ -23,14 +23,14 @@ open Real SYLVA_Hierarchy
 
 --  **Foundations**: Basic definitions and structures. 
 
-/-- **Theorem**: Foundations result 1 in Abelian Varieties. -/
-theorem abelianvarieties_foundations_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 1 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_foundations_1 — was -- TODO(claim): abelianvarieties_foundations_1
 
-/-- **Theorem**: Foundations result 2 in Abelian Varieties. -/
-theorem abelianvarieties_foundations_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 2 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_foundations_2 — was -- TODO(claim): abelianvarieties_foundations_2
 
-/-- **Theorem**: Foundations result 3 in Abelian Varieties. -/
-theorem abelianvarieties_foundations_3 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 3 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_foundations_3 — was -- TODO(claim): abelianvarieties_foundations_3
 
 -- ============================================================================
 -- Section 2: Core Theory
@@ -38,14 +38,14 @@ theorem abelianvarieties_foundations_3 : True := trivial
 
 --  **Core Theory**: Central theoretical results. 
 
-/-- **Theorem**: Core Theory result 1 in Abelian Varieties. -/
-theorem abelianvarieties_core_theory_1 : True := trivial
+-- TODO(doc): **Theorem**: Core Theory result 1 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_core_theory_1 — was -- TODO(claim): abelianvarieties_core_theory_1
 
-/-- **Theorem**: Core Theory result 2 in Abelian Varieties. -/
-theorem abelianvarieties_core_theory_2 : True := trivial
+-- TODO(doc): **Theorem**: Core Theory result 2 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_core_theory_2 — was -- TODO(claim): abelianvarieties_core_theory_2
 
-/-- **Theorem**: Core Theory result 3 in Abelian Varieties. -/
-theorem abelianvarieties_core_theory_3 : True := trivial
+-- TODO(doc): **Theorem**: Core Theory result 3 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_core_theory_3 — was -- TODO(claim): abelianvarieties_core_theory_3
 
 -- ============================================================================
 -- Section 3: Key Theorems
@@ -53,14 +53,14 @@ theorem abelianvarieties_core_theory_3 : True := trivial
 
 --  **Key Theorems**: Fundamental theorems. 
 
-/-- **Theorem**: Key Theorems result 1 in Abelian Varieties. -/
-theorem abelianvarieties_key_theorems_1 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 1 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_key_theorems_1 — was -- TODO(claim): abelianvarieties_key_theorems_1
 
-/-- **Theorem**: Key Theorems result 2 in Abelian Varieties. -/
-theorem abelianvarieties_key_theorems_2 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 2 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_key_theorems_2 — was -- TODO(claim): abelianvarieties_key_theorems_2
 
-/-- **Theorem**: Key Theorems result 3 in Abelian Varieties. -/
-theorem abelianvarieties_key_theorems_3 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 3 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_key_theorems_3 — was -- TODO(claim): abelianvarieties_key_theorems_3
 
 -- ============================================================================
 -- Section 4: Applications
@@ -68,14 +68,14 @@ theorem abelianvarieties_key_theorems_3 : True := trivial
 
 --  **Applications**: Practical applications. 
 
-/-- **Theorem**: Applications result 1 in Abelian Varieties. -/
-theorem abelianvarieties_applications_1 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 1 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_applications_1 — was -- TODO(claim): abelianvarieties_applications_1
 
-/-- **Theorem**: Applications result 2 in Abelian Varieties. -/
-theorem abelianvarieties_applications_2 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 2 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_applications_2 — was -- TODO(claim): abelianvarieties_applications_2
 
-/-- **Theorem**: Applications result 3 in Abelian Varieties. -/
-theorem abelianvarieties_applications_3 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 3 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_applications_3 — was -- TODO(claim): abelianvarieties_applications_3
 
 -- ============================================================================
 -- Section 5: Modern Developments
@@ -83,14 +83,14 @@ theorem abelianvarieties_applications_3 : True := trivial
 
 --  **Modern Developments**: Recent advances. 
 
-/-- **Theorem**: Modern Developments result 1 in Abelian Varieties. -/
-theorem abelianvarieties_modern_developments_1 : True := trivial
+-- TODO(doc): **Theorem**: Modern Developments result 1 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_modern_developments_1 — was -- TODO(claim): abelianvarieties_modern_developments_1
 
-/-- **Theorem**: Modern Developments result 2 in Abelian Varieties. -/
-theorem abelianvarieties_modern_developments_2 : True := trivial
+-- TODO(doc): **Theorem**: Modern Developments result 2 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_modern_developments_2 — was -- TODO(claim): abelianvarieties_modern_developments_2
 
-/-- **Theorem**: Modern Developments result 3 in Abelian Varieties. -/
-theorem abelianvarieties_modern_developments_3 : True := trivial
+-- TODO(doc): **Theorem**: Modern Developments result 3 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_modern_developments_3 — was -- TODO(claim): abelianvarieties_modern_developments_3
 
 -- ============================================================================
 -- Section 6: Connections
@@ -98,27 +98,27 @@ theorem abelianvarieties_modern_developments_3 : True := trivial
 
 --  **Connections**: Relations to other fields. 
 
-/-- **Theorem**: Connections result 1 in Abelian Varieties. -/
-theorem abelianvarieties_connections_1 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 1 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_connections_1 — was -- TODO(claim): abelianvarieties_connections_1
 
-/-- **Theorem**: Connections result 2 in Abelian Varieties. -/
-theorem abelianvarieties_connections_2 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 2 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_connections_2 — was -- TODO(claim): abelianvarieties_connections_2
 
-/-- **Theorem**: Connections result 3 in Abelian Varieties. -/
-theorem abelianvarieties_connections_3 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 3 in Abelian Varieties.
+-- TODO(claim): abelianvarieties_connections_3 — was -- TODO(claim): abelianvarieties_connections_3
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Abelian Varieties. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Abelian Varieties.
+-- TODO(claim): sylva_connection_1 — was -- TODO(claim): sylva_connection_1
 
-/-- **Theorem**: SYLVA connection 2 for Abelian Varieties. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Abelian Varieties.
+-- TODO(claim): sylva_connection_2 — was -- TODO(claim): sylva_connection_2
 
-/-- **Theorem**: SYLVA connection 3 for Abelian Varieties. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Abelian Varieties.
+-- TODO(claim): sylva_connection_3 — was -- TODO(claim): sylva_connection_3
 
 -- ============================================================================
 -- Section 8: Research Problems

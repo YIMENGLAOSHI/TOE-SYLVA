@@ -39,11 +39,11 @@ structure MeasurementProblem where
 
 /-- **Theorem**: The measurement problem is the conflict between
     unitary evolution and projection postulate. -/
-theorem measurement_problem_conflict : True := trivial
+-- TODO(claim): measurement_problem_conflict
 
 /-- **Theorem**: The problem cannot be solved within standard QM
     (requires interpretation or modification). -/
-theorem problem_requires_interpretation : True := trivial
+-- TODO(claim): problem_requires_interpretation
 
 -- ============================================================================
 -- Section 2: Interpretations of QM
@@ -75,19 +75,19 @@ structure ObjectiveCollapse where
   collapseRate : ℝ  -- λ ≈ 10⁻¹⁶ s⁻¹
   testable : Bool  -- makes different predictions
 
-/-- **Theorem**: Copenhagen is unfalsifiable (collapse is pragmatic). -/
-theorem copenhagen_unfalsifiable : True := trivial
+-- TODO(doc): **Theorem**: Copenhagen is unfalsifiable (collapse is pragmatic).
+-- TODO(claim): copenhagen_unfalsifiable — was theorem copenhagen_unfalsifiable : True := trivial
 
-/-- **Theorem**: Many-worlds is unfalsifiable (all outcomes occur). -/
-theorem many_worlds_unfalsifiable : True := trivial
+-- TODO(doc): **Theorem**: Many-worlds is unfalsifiable (all outcomes occur).
+-- TODO(claim): many_worlds_unfalsifiable — was theorem many_worlds_unfalsifiable : True := trivial
 
 /-- **Theorem**: Bohmian mechanics makes the same predictions as
     standard QM (empirically equivalent). -/
-theorem bohmian_equivalent : True := trivial
+-- TODO(claim): bohmian_equivalent
 
 /-- **Theorem**: Objective collapse (GRW) makes different predictions
     for macroscopic superpositions (testable). -/
-theorem grw_testable : True := trivial
+-- TODO(claim): grw_testable
 
 -- ============================================================================
 -- Section 3: Quantum Nonlocality
@@ -95,19 +95,19 @@ theorem grw_testable : True := trivial
 
 /-- **Bell's theorem**: No local hidden variable theory reproduces
     QM predictions. -/
-theorem bells_theorem : True := trivial
+-- TODO(claim): bells_theorem
 
 /-- **Theorem**: CHSH inequality — |⟨AB⟩ + ⟨AB'⟩ + ⟨A'B⟩ - ⟨A'B'⟩| ≤ 2
     (local), but QM allows up to 2√2. -/
-theorem chsh_inequality : True := trivial
+-- TODO(claim): chsh_inequality
 
 /-- **Theorem**: Quantum nonlocality does NOT allow superluminal
     signaling (no-communication theorem). -/
-theorem no_signaling : True := trivial
+-- TODO(claim): no_signaling
 
 /-- **Theorem**: Quantum nonlocality is "weaker" than Bell nonlocality
     (Tsirelson bound 2√2 < PR box 4). -/
-theorem tsirelson_bound : True := trivial
+-- TODO(claim): tsirelson_bound
 
 -- ============================================================================
 -- Section 4: Contextuality
@@ -115,11 +115,11 @@ theorem tsirelson_bound : True := trivial
 
 /-- **Kochen-Specker theorem**: For Hilbert space dim ≥ 3,
     no non-contextual hidden variable theory exists. -/
-theorem kochen_specker : True := trivial
+-- TODO(claim): kochen_specker
 
 /-- **Theorem**: Contextuality is a resource for quantum computation
     (Howard et al. 2014). -/
-theorem contextuality_resource : True := trivial
+-- TODO(claim): contextuality_resource
 
 -- ============================================================================
 -- Section 5: The Reality Criterion
@@ -127,13 +127,13 @@ theorem contextuality_resource : True := trivial
 
 /-- **EPR criterion**: If a property can be predicted with certainty
     without disturbing the system, it is "real." -/
-theorem epr_criterion : True := trivial
+-- TODO(claim): epr_criterion
 
-/-- **Theorem**: EPR argued QM is incomplete (hidden variables exist). -/
-theorem epr_incompleteness : True := trivial
+-- TODO(doc): **Theorem**: EPR argued QM is incomplete (hidden variables exist).
+-- TODO(claim): epr_incompleteness — was theorem epr_incompleteness : True := trivial
 
-/-- **Theorem**: Bell's theorem shows EPR's locality assumption fails. -/
-theorem bell_refutes_epr_locality : True := trivial
+-- TODO(doc): **Theorem**: Bell's theorem shows EPR's locality assumption fails.
+-- TODO(claim): bell_refutes_epr_locality — was theorem bell_refutes_epr_locality : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA's Position
@@ -141,15 +141,15 @@ theorem bell_refutes_epr_locality : True := trivial
 
 /-- **Theorem**: SYLVA is compatible with many-worlds (universal
     wave function = SYLVA hierarchy). -/
-theorem sylva_compatible_many_worlds : True := trivial
+-- TODO(claim): sylva_compatible_many_worlds
 
 /-- **Theorem**: SYLVA is compatible with decoherence (environment
     = SYLVA hierarchy). -/
-theorem sylva_compatible_decoherence : True := trivial
+-- TODO(claim): sylva_compatible_decoherence
 
 /-- **Theorem**: SYLVA's topos-theoretic approach resolves the
     measurement problem (different logics for different observers). -/
-theorem sylva_topos_resolves_measurement : True := trivial
+-- TODO(claim): sylva_topos_resolves_measurement
 
 -- ============================================================================
 -- Section 7: Research Problems

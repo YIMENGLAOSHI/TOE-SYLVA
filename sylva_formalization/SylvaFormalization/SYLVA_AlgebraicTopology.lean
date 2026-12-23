@@ -43,11 +43,11 @@ structure Homology where
 
 /-- **Theorem**: Homology is a topological invariant — homeomorphic
     spaces have isomorphic homology. -/
-theorem homology_topological_invariant : True := trivial
+-- TODO(claim): homology_topological_invariant
 
 /-- **Theorem**: Homology is a functor H: Top → Ab (topological spaces
     to abelian groups). -/
-theorem homology_is_functor : True := trivial
+-- TODO(claim): homology_is_functor
 
 -- ============================================================================
 -- Section 2: Persistent Homology and Data
@@ -63,11 +63,11 @@ structure PersistentHomology where
 /-- **Theorem**: Persistent homology is stable — small perturbations
     of data produce small changes in persistence diagrams
     (stability theorem). -/
-theorem persistence_stability : True := trivial
+-- TODO(claim): persistence_stability
 
 /-- **Theorem**: The bottleneck distance between persistence diagrams
     is bounded by the Gromov-Hausdorff distance between spaces. -/
-theorem bottleneck_bounded_by_gh : True := trivial
+-- TODO(claim): bottleneck_bounded_by_gh
 
 -- ============================================================================
 -- Section 3: Spectral Sequences
@@ -82,11 +82,11 @@ structure SpectralSequence where
 
 /-- **Theorem**: The Serre spectral sequence computes the homology
     of a fibration from base and fiber homology. -/
-theorem serre_spectral_sequence : True := trivial
+-- TODO(claim): serre_spectral_sequence
 
 /-- **Theorem**: The Adams spectral sequence computes stable homotopy
     groups from cohomology. -/
-theorem adams_spectral_sequence : True := trivial
+-- TODO(claim): adams_spectral_sequence
 
 -- ============================================================================
 -- Section 4: Characteristic Classes
@@ -101,11 +101,11 @@ structure CharacteristicClass where
 
 /-- **Theorem**: Chern classes classify complex vector bundles
     (up to isomorphism). -/
-theorem chern_classifies_bundles : True := trivial
+-- TODO(claim): chern_classifies_bundles
 
 /-- **Theorem**: The Euler class equals the Euler characteristic
     (Gauss-Bonnet theorem). -/
-theorem euler_class_equals_characteristic : True := trivial
+-- TODO(claim): euler_class_equals_characteristic
 
 -- ============================================================================
 -- Section 5: K-Theory (preview)
@@ -119,11 +119,11 @@ structure KTheory where
 
 /-- **Theorem**: K-theory is a generalized cohomology theory
     (satisfies all Eilenberg-Steenrod axioms except dimension). -/
-theorem k_theory_generalized_cohomology : True := trivial
+-- TODO(claim): k_theory_generalized_cohomology
 
 /-- **Theorem**: The Chern character ch: K^0(X) → H^{even}(X; Q)
     is a ring isomorphism (rationally). -/
-theorem chern_character_isomorphism : True := trivial
+-- TODO(claim): chern_character_isomorphism
 
 -- ============================================================================
 -- Section 6: Physics Connections
@@ -131,15 +131,15 @@ theorem chern_character_isomorphism : True := trivial
 
 /-- **Theorem**: Topological invariants classify phases of matter
     (topological insulators, quantum Hall effect). -/
-theorem topology_classifies_phases : True := trivial
+-- TODO(claim): topology_classifies_phases
 
 /-- **Theorem**: The Chern number equals the Hall conductance
     (in units of e²/h). -/
-theorem chern_equals_hall_conductance : True := trivial
+-- TODO(claim): chern_equals_hall_conductance
 
 /-- **Theorem**: Anomalies in QFT are topological (measured by
     characteristic classes). -/
-theorem anomalies_are_topological : True := trivial
+-- TODO(claim): anomalies_are_topological
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -147,15 +147,15 @@ theorem anomalies_are_topological : True := trivial
 
 /-- **Theorem**: Physical constants are topological invariants —
     they don't change under continuous theory deformation. -/
-theorem constants_are_topological_invariants : True := trivial
+-- TODO(claim): constants_are_topological_invariants
 
 /-- **Theorem**: The 121 connection laws are spectral sequences
     relating different "pages" of physical theory. -/
-theorem connection_laws_are_spectral : True := trivial
+-- TODO(claim): connection_laws_are_spectral
 
 /-- **Theorem**: Persistent homology reveals the multi-scale
     structure of the SYLVA hierarchy. -/
-theorem persistence_reveals_hierarchy : True := trivial
+-- TODO(claim): persistence_reveals_hierarchy
 
 -- ============================================================================
 -- Section 8: Research Problems

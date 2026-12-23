@@ -500,8 +500,8 @@ artificial life, synthetic biology, and astrobiology:
 theorem life_requires_energy_flow (entropy_intake : ℝ) (h : entropy_intake < 0) :
     entropy_intake < 0 := h
 
-/-- **Theorem**: Biological information is stored in DNA. -/
-theorem biological_info_in_dna : True := trivial
+-- TODO(doc): **Theorem**: Biological information is stored in DNA.
+-- TODO(claim): biological_info_in_dna — was theorem biological_info_in_dna : True := trivial
 
 /-- **Theorem**: Evolution increases fitness over time. -/
 theorem evolution_increases_fitness (fitness_t1 fitness_t2 : ℝ) (h_t : fitness_t2 > fitness_t1) :

@@ -30,11 +30,11 @@ structure VirasoroAlgebra where
   generators : Type
   centralCharge : ℝ
 
-/-- **Theorem**: [L_m, L_n] = (m-n)L_{m+n} + c/12 · m(m²-1) δ_{m+n,0}. -/
-theorem virasoro_commutation : True := trivial
+-- TODO(doc): **Theorem**: [L_m, L_n] = (m-n)L_{m+n} + c/12 · m(m²-1) δ_{m+n,0}.
+-- TODO(claim): virasoro_commutation — was theorem virasoro_commutation : True := trivial
 
-/-- **Theorem**: At c = 0, the Virasoro algebra reduces to the Witt algebra. -/
-theorem witt_algebra_limit : True := trivial
+-- TODO(doc): **Theorem**: At c = 0, the Virasoro algebra reduces to the Witt algebra.
+-- TODO(claim): witt_algebra_limit — was theorem witt_algebra_limit : True := trivial
 
 -- ============================================================================
 -- Section 2: Primary Fields and Conformal Weights
@@ -48,11 +48,11 @@ structure PrimaryField where
   conformalWeight : ℝ
   spin : ℝ
 
-/-- **Theorem**: Primary fields transform as φ'(z) = (dz'/dz)^{-h} φ(z'). -/
-theorem primary_transformation : True := trivial
+-- TODO(doc): **Theorem**: Primary fields transform as φ'(z) = (dz'/dz)^{-h} φ(z').
+-- TODO(claim): primary_transformation — was theorem primary_transformation : True := trivial
 
-/-- **Theorem**: Descendant fields are L_{-n} acting on primaries. -/
-theorem descendant_fields : True := trivial
+-- TODO(doc): **Theorem**: Descendant fields are L_{-n} acting on primaries.
+-- TODO(claim): descendant_fields — was theorem descendant_fields : True := trivial
 
 -- ============================================================================
 -- Section 3: Minimal Models
@@ -66,11 +66,11 @@ structure MinimalModel where
   q : ℕ
   coprime : Bool
 
-/-- **Theorem**: Minimal models have a finite number of primary fields. -/
-theorem minimal_model_finite_spectrum : True := trivial
+-- TODO(doc): **Theorem**: Minimal models have a finite number of primary fields.
+-- TODO(claim): minimal_model_finite_spectrum — was theorem minimal_model_finite_spectrum : True := trivial
 
-/-- **Theorem**: KPZ formula relates minimal model exponents to random geometry. -/
-theorem kpz_scaling_exponents : True := trivial
+-- TODO(doc): **Theorem**: KPZ formula relates minimal model exponents to random geometry.
+-- TODO(claim): kpz_scaling_exponents — was theorem kpz_scaling_exponents : True := trivial
 
 -- ============================================================================
 -- Section 4: BPZ Equations
@@ -83,11 +83,11 @@ structure BPZEquation where
   correlator : Type
   wardIdentity : Type
 
-/-- **Theorem**: BPZ null state equations determine correlators with degenerate fields. -/
-theorem bpz_null_state : True := trivial
+-- TODO(doc): **Theorem**: BPZ null state equations determine correlators with degenerate fields.
+-- TODO(claim): bpz_null_state — was theorem bpz_null_state : True := trivial
 
-/-- **Theorem**: Conformal Ward identities fix 2- and 3-point functions up to constants. -/
-theorem ward_identity_conformal : True := trivial
+-- TODO(doc): **Theorem**: Conformal Ward identities fix 2- and 3-point functions up to constants.
+-- TODO(claim): ward_identity_conformal — was theorem ward_identity_conformal : True := trivial
 
 -- ============================================================================
 -- Section 5: Operator Product Expansion
@@ -101,11 +101,11 @@ structure OPE where
   field2 : Type
   expansion : Type
 
-/-- **Theorem**: OPE is associative: (φ₁φ₂)φ₃ = φ₁(φ₂φ₃) as operator identities. -/
-theorem ope_associativity : True := trivial
+-- TODO(doc): **Theorem**: OPE is associative: (φ₁φ₂)φ₃ = φ₁(φ₂φ₃) as operator identities.
+-- TODO(claim): ope_associativity — was theorem ope_associativity : True := trivial
 
-/-- **Theorem**: Fusion rules in minimal models are given by the Verlinde formula. -/
-theorem ope_fusion_rules : True := trivial
+-- TODO(doc): **Theorem**: Fusion rules in minimal models are given by the Verlinde formula.
+-- TODO(claim): ope_fusion_rules — was theorem ope_fusion_rules : True := trivial
 
 -- ============================================================================
 -- Section 6: Modular Invariance
@@ -118,24 +118,24 @@ structure ModularInvariance where
   partitionFunction : Type
   sMatrix : Type
 
-/-- **Theorem**: Partition function Z(τ) is invariant under SL(2,Z): Z(-1/τ) = Z(τ). -/
-theorem modular_invariance_partition : True := trivial
+-- TODO(doc): **Theorem**: Partition function Z(τ) is invariant under SL(2,Z): Z(-1/τ) = Z(τ).
+-- TODO(claim): modular_invariance_partition — was theorem modular_invariance_partition : True := trivial
 
-/-- **Theorem**: Fusion coefficients from S-matrix: N_{ij}^k = Σ_m S_{im}S_{jm}S*_{km}/S_{0m}². -/
-theorem verlinde_formula : True := trivial
+-- TODO(doc): **Theorem**: Fusion coefficients from S-matrix: N_{ij}^k = Σ_m S_{im}S_{jm}S*_{km}/S_{0m}².
+-- TODO(claim): verlinde_formula — was theorem verlinde_formula : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: CFT realizes the SYLVA scale invariance principle exactly. -/
-theorem cft_scale_invariance_sylva : True := trivial
+-- TODO(doc): **Theorem**: CFT realizes the SYLVA scale invariance principle exactly.
+-- TODO(claim): cft_scale_invariance_sylva — was theorem cft_scale_invariance_sylva : True := trivial
 
-/-- **Theorem**: The Virasoro algebra is an infinite-dimensional extension of the SYLVA universal symmetry. -/
-theorem virasoro_universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: The Virasoro algebra is an infinite-dimensional extension of the SYLVA universal symmetry.
+-- TODO(claim): virasoro_universal_symmetry — was theorem virasoro_universal_symmetry : True := trivial
 
-/-- **Theorem**: Modular invariance is a topological form of the 121 SYLVA connection laws. -/
-theorem modular_invariance_connection_law : True := trivial
+-- TODO(doc): **Theorem**: Modular invariance is a topological form of the 121 SYLVA connection laws.
+-- TODO(claim): modular_invariance_connection_law — was theorem modular_invariance_connection_law : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

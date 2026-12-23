@@ -26,11 +26,11 @@ structure Structure1 where
   data : Type
   property : Bool
 
-/-- **Theorem**: Theorem 1.1 in Functional Analysis IX. -/
-theorem theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.1 in Functional Analysis IX.
+-- TODO(claim): theorem_1_1 — was theorem theorem_1_1 : True := trivial
 
-/-- **Theorem**: Theorem 1.2 in Functional Analysis IX. -/
-theorem theorem_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.2 in Functional Analysis IX.
+-- TODO(claim): theorem_1_2 — was theorem theorem_1_2 : True := trivial
 
 -- ============================================================================
 -- Section 2: Advanced Topics Part 2
@@ -41,11 +41,11 @@ structure Structure2 where
   data : Type
   property : Bool
 
-/-- **Theorem**: Theorem 2.1 in Functional Analysis IX. -/
-theorem theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.1 in Functional Analysis IX.
+-- TODO(claim): theorem_2_1 — was theorem theorem_2_1 : True := trivial
 
-/-- **Theorem**: Theorem 2.2 in Functional Analysis IX. -/
-theorem theorem_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.2 in Functional Analysis IX.
+-- TODO(claim): theorem_2_2 — was theorem theorem_2_2 : True := trivial
 
 -- ============================================================================
 -- Section 3: Advanced Topics Part 3
@@ -56,11 +56,11 @@ structure Structure3 where
   data : Type
   property : Bool
 
-/-- **Theorem**: Theorem 3.1 in Functional Analysis IX. -/
-theorem theorem_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.1 in Functional Analysis IX.
+-- TODO(claim): theorem_3_1 — was theorem theorem_3_1 : True := trivial
 
-/-- **Theorem**: Theorem 3.2 in Functional Analysis IX. -/
-theorem theorem_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.2 in Functional Analysis IX.
+-- TODO(claim): theorem_3_2 — was theorem theorem_3_2 : True := trivial
 
 -- ============================================================================
 -- Section 4: Advanced Topics Part 4
@@ -71,11 +71,11 @@ structure Structure4 where
   data : Type
   property : Bool
 
-/-- **Theorem**: Theorem 4.1 in Functional Analysis IX. -/
-theorem theorem_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.1 in Functional Analysis IX.
+-- TODO(claim): theorem_4_1 — was theorem theorem_4_1 : True := trivial
 
-/-- **Theorem**: Theorem 4.2 in Functional Analysis IX. -/
-theorem theorem_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.2 in Functional Analysis IX.
+-- TODO(claim): theorem_4_2 — was theorem theorem_4_2 : True := trivial
 
 -- ============================================================================
 -- Section 5: Advanced Topics Part 5
@@ -86,11 +86,11 @@ structure Structure5 where
   data : Type
   property : Bool
 
-/-- **Theorem**: Theorem 5.1 in Functional Analysis IX. -/
-theorem theorem_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.1 in Functional Analysis IX.
+-- TODO(claim): theorem_5_1 — was theorem theorem_5_1 : True := trivial
 
-/-- **Theorem**: Theorem 5.2 in Functional Analysis IX. -/
-theorem theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.2 in Functional Analysis IX.
+-- TODO(claim): theorem_5_2 — was theorem theorem_5_2 : True := trivial
 
 -- ============================================================================
 -- Section 6: Advanced Topics Part 6
@@ -101,24 +101,24 @@ structure Structure6 where
   data : Type
   property : Bool
 
-/-- **Theorem**: Theorem 6.1 in Functional Analysis IX. -/
-theorem theorem_6_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.1 in Functional Analysis IX.
+-- TODO(claim): theorem_6_1 — was theorem theorem_6_1 : True := trivial
 
-/-- **Theorem**: Theorem 6.2 in Functional Analysis IX. -/
-theorem theorem_6_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.2 in Functional Analysis IX.
+-- TODO(claim): theorem_6_2 — was theorem theorem_6_2 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Functional Analysis IX. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Functional Analysis IX.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 for Functional Analysis IX. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Functional Analysis IX.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 for Functional Analysis IX. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Functional Analysis IX.
+-- TODO(claim): sylva_connection_3 — was theorem sylva_connection_3 : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

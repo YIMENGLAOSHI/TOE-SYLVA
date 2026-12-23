@@ -38,11 +38,11 @@ structure DecoherenceProcess where
 
 /-- **Theorem**: The reduced density matrix of the system becomes
     diagonal in the pointer basis. -/
-theorem reduced_matrix_diagonal : True := trivial
+-- TODO(claim): reduced_matrix_diagonal
 
 /-- **Theorem**: Decoherence time τ_d ≈ ℏ/(kT) × (system size)²
     (extremely fast for macroscopic objects). -/
-theorem decoherence_time_scaling : True := trivial
+-- TODO(claim): decoherence_time_scaling
 
 -- ============================================================================
 -- Section 2: Einselection (Environment-Induced Superselection)
@@ -56,15 +56,15 @@ structure PointerStates where
 
 /-- **Theorem**: Pointer states are selected by the interaction
     Hamiltonian (not by the observer). -/
-theorem pointer_states_selected : True := trivial
+-- TODO(claim): pointer_states_selected
 
 /-- **Theorem**: The pointer basis is the basis that commutes with
     the interaction Hamiltonian. -/
-theorem pointer_basis_commutant : True := trivial
+-- TODO(claim): pointer_basis_commutant
 
 /-- **Theorem**: Einselection produces "predictability sieve" —
     only robust, predictable states survive. -/
-theorem predictability_sieve : True := trivial
+-- TODO(claim): predictability_sieve
 
 -- ============================================================================
 -- Section 3: Decoherence and the Measurement Problem
@@ -72,14 +72,14 @@ theorem predictability_sieve : True := trivial
 
 /-- **Theorem**: Decoherence explains the APPEARANCE of collapse
     (interference disappears), but not the OUTCOME (which branch). -/
-theorem decoherence_appearance_collapse : True := trivial
+-- TODO(claim): decoherence_appearance_collapse
 
 /-- **Theorem**: Decoherence alone does not solve the measurement
     problem (need many-worlds or objective collapse). -/
-theorem decoherence_insufficient : True := trivial
+-- TODO(claim): decoherence_insufficient
 
-/-- **Theorem**: Decoherence + many-worlds = consistent interpretation. -/
-theorem decoherence_many_worlds : True := trivial
+-- TODO(doc): **Theorem**: Decoherence + many-worlds = consistent interpretation.
+-- TODO(claim): decoherence_many_worlds — was theorem decoherence_many_worlds : True := trivial
 
 -- ============================================================================
 -- Section 4: Quantum Darwinism
@@ -94,15 +94,15 @@ structure QuantumDarwinism where
 
 /-- **Theorem**: The redundancy of information in the environment
     quantifies classicality. -/
-theorem redundancy_quantifies_classicality : True := trivial
+-- TODO(claim): redundancy_quantifies_classicality
 
 /-- **Theorem**: Only pointer states have high redundancy
     (survival of the fittest). -/
-theorem pointer_states_high_redundancy : True := trivial
+-- TODO(claim): pointer_states_high_redundancy
 
 /-- **Theorem**: The mutual information I(S:E_f) plateaus at
     H(S) for small environment fragments. -/
-theorem mutual_information_plateau : True := trivial
+-- TODO(claim): mutual_information_plateau
 
 -- ============================================================================
 -- Section 5: Decoherence in Cosmology
@@ -110,15 +110,15 @@ theorem mutual_information_plateau : True := trivial
 
 /-- **Cosmological decoherence**: Decoherence of primordial
     fluctuations during inflation. -/
-theorem cosmological_decoherence : True := trivial
+-- TODO(claim): cosmological_decoherence
 
 /-- **Theorem**: Decoherence explains the classicality of CMB
     anisotropies. -/
-theorem decoherence_cmb_classicality : True := trivial
+-- TODO(claim): decoherence_cmb_classicality
 
 /-- **Theorem**: The absence of macroscopic superpositions in the
     early universe is due to decoherence. -/
-theorem no_macroscopic_superposition_early_universe : True := trivial
+-- TODO(claim): no_macroscopic_superposition_early_universe
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -126,15 +126,15 @@ theorem no_macroscopic_superposition_early_universe : True := trivial
 
 /-- **Theorem**: Decoherence IS the SYLVA layered emergence principle
     — classicality emerges from quantum through environment interaction. -/
-theorem decoherence_is_emergence : True := trivial
+-- TODO(claim): decoherence_is_emergence
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     system-environment duality (Yin = environment, Yang = system). -/
-theorem yin_yang_system_environment : True := trivial
+-- TODO(claim): yin_yang_system_environment
 
 /-- **Theorem**: Quantum Darwinism realizes the SYLVA observer
     participation principle — the observer is the environment. -/
-theorem darwinism_observer_participation : True := trivial
+-- TODO(claim): darwinism_observer_participation
 
 -- ============================================================================
 -- Section 7: Research Problems

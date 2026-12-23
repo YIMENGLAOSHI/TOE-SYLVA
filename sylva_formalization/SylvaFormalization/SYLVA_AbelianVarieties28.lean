@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in AbelianVarieties2. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in AbelianVarieties2.
+-- TODO(claim): fundamental_theorem — was -- TODO(claim): fundamental_theorem
 
-/-- **Theorem**: existence_result in AbelianVarieties2. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: existence_result in AbelianVarieties2.
+-- TODO(claim): existence_result — was -- TODO(claim): existence_result
 
-/-- **Theorem**: uniqueness_theorem in AbelianVarieties2. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in AbelianVarieties2.
+-- TODO(claim): uniqueness_theorem — was -- TODO(claim): uniqueness_theorem
 
-/-- **Theorem**: convergence_theorem in AbelianVarieties2. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in AbelianVarieties2.
+-- TODO(claim): convergence_theorem — was -- TODO(claim): convergence_theorem
 
 -- ============================================================================
 -- Section 2: Core Theorems 2
 -- ============================================================================
 
-/-- **Theorem**: stability_theorem in AbelianVarieties2. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in AbelianVarieties2.
+-- TODO(claim): stability_theorem — was -- TODO(claim): stability_theorem
 
-/-- **Theorem**: duality_principle in AbelianVarieties2. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in AbelianVarieties2.
+-- TODO(claim): duality_principle — was -- TODO(claim): duality_principle
 
-/-- **Theorem**: symmetry_property in AbelianVarieties2. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in AbelianVarieties2.
+-- TODO(claim): symmetry_property — was -- TODO(claim): symmetry_property
 
-/-- **Theorem**: conservation_law in AbelianVarieties2. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in AbelianVarieties2.
+-- TODO(claim): conservation_law — was -- TODO(claim): conservation_law
 
 -- ============================================================================
 -- Section 3: Core Theorems 3
 -- ============================================================================
 
-/-- **Theorem**: variational_principle in AbelianVarieties2. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in AbelianVarieties2.
+-- TODO(claim): variational_principle — was -- TODO(claim): variational_principle
 
-/-- **Theorem**: topological_invariant in AbelianVarieties2. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in AbelianVarieties2.
+-- TODO(claim): topological_invariant — was -- TODO(claim): topological_invariant
 
-/-- **Theorem**: algebraic_identity in AbelianVarieties2. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in AbelianVarieties2.
+-- TODO(claim): algebraic_identity — was -- TODO(claim): algebraic_identity
 
-/-- **Theorem**: analytic_estimate in AbelianVarieties2. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in AbelianVarieties2.
+-- TODO(claim): analytic_estimate — was -- TODO(claim): analytic_estimate
 
 -- ============================================================================
 -- Section 4: Core Theorems 4
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in AbelianVarieties2. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in AbelianVarieties2.
+-- TODO(claim): geometric_structure — was -- TODO(claim): geometric_structure
 
-/-- **Theorem**: probabilistic_bound in AbelianVarieties2. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in AbelianVarieties2.
+-- TODO(claim): probabilistic_bound — was -- TODO(claim): probabilistic_bound
 
-/-- **Theorem**: combinatorial_identity in AbelianVarieties2. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: combinatorial_identity in AbelianVarieties2.
+-- TODO(claim): combinatorial_identity — was -- TODO(claim): combinatorial_identity
 
-/-- **Theorem**: asymptotic_formula in AbelianVarieties2. -/
-theorem asymptotic_formula : True := trivial
+-- TODO(doc): **Theorem**: asymptotic_formula in AbelianVarieties2.
+-- TODO(claim): asymptotic_formula — was -- TODO(claim): asymptotic_formula
 
 -- ============================================================================
 -- Section 5: Core Theorems 5
 -- ============================================================================
 
-/-- **Theorem**: exact_solution in AbelianVarieties2. -/
-theorem exact_solution : True := trivial
+-- TODO(doc): **Theorem**: exact_solution in AbelianVarieties2.
+-- TODO(claim): exact_solution — was -- TODO(claim): exact_solution
 
-/-- **Theorem**: approximation_theorem in AbelianVarieties2. -/
-theorem approximation_theorem : True := trivial
+-- TODO(doc): **Theorem**: approximation_theorem in AbelianVarieties2.
+-- TODO(claim): approximation_theorem — was -- TODO(claim): approximation_theorem
 
-/-- **Theorem**: classification_result in AbelianVarieties2. -/
-theorem classification_result : True := trivial
+-- TODO(doc): **Theorem**: classification_result in AbelianVarieties2.
+-- TODO(claim): classification_result — was -- TODO(claim): classification_result
 
-/-- **Theorem**: decomposition_theorem in AbelianVarieties2. -/
-theorem decomposition_theorem : True := trivial
+-- TODO(doc): **Theorem**: decomposition_theorem in AbelianVarieties2.
+-- TODO(claim): decomposition_theorem — was -- TODO(claim): decomposition_theorem
 
 -- ============================================================================
 -- Section 6: Core Theorems 6
 -- ============================================================================
 
-/-- **Theorem**: universal_property in AbelianVarieties2. -/
-theorem universal_property : True := trivial
+-- TODO(doc): **Theorem**: universal_property in AbelianVarieties2.
+-- TODO(claim): universal_property — was -- TODO(claim): universal_property
 
-/-- **Theorem**: adjunction_formula in AbelianVarieties2. -/
-theorem adjunction_formula : True := trivial
+-- TODO(doc): **Theorem**: adjunction_formula in AbelianVarieties2.
+-- TODO(claim): adjunction_formula — was -- TODO(claim): adjunction_formula
 
-/-- **Theorem**: monodromy_theorem in AbelianVarieties2. -/
-theorem monodromy_theorem : True := trivial
+-- TODO(doc): **Theorem**: monodromy_theorem in AbelianVarieties2.
+-- TODO(claim): monodromy_theorem — was -- TODO(claim): monodromy_theorem
 
-/-- **Theorem**: vanishing_theorem in AbelianVarieties2. -/
-theorem vanishing_theorem : True := trivial
+-- TODO(doc): **Theorem**: vanishing_theorem in AbelianVarieties2.
+-- TODO(claim): vanishing_theorem — was -- TODO(claim): vanishing_theorem
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: AbelianVarieties2 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: AbelianVarieties2 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was -- TODO(claim): yin_yang_duality
 
-/-- **Theorem**: AbelianVarieties2 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: AbelianVarieties2 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was -- TODO(claim): hierarchical_emergence
 
 -- ============================================================================
 -- Section 8: Research Problems

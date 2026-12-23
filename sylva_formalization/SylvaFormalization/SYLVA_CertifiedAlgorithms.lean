@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **Certification Framework**: Framework for algorithm certification. 
 
-/-- **Theorem**: Algorithm specification. -/
-theorem AlgorithmSpec : True := trivial
+-- TODO(doc): **Theorem**: Algorithm specification.
+-- TODO(claim): AlgorithmSpec — was theorem AlgorithmSpec : True := trivial
 
-/-- **Theorem**: Correctness proof. -/
-theorem CorrectnessProof : True := trivial
+-- TODO(doc): **Theorem**: Correctness proof.
+-- TODO(claim): CorrectnessProof — was theorem CorrectnessProof : True := trivial
 
-/-- **Theorem**: Complexity bound. -/
-theorem ComplexityBound : True := trivial
+-- TODO(doc): **Theorem**: Complexity bound.
+-- TODO(claim): ComplexityBound — was theorem ComplexityBound : True := trivial
 
-/-- **Theorem**: Certificate. -/
-theorem Certificate : True := trivial
+-- TODO(doc): **Theorem**: Certificate.
+-- TODO(claim): Certificate — was theorem Certificate : True := trivial
 
 -- ============================================================================
 -- Section 2: Numerical Algorithms
@@ -42,17 +42,17 @@ theorem Certificate : True := trivial
 
 --  **Numerical Algorithms**: Certified numerical algorithms. 
 
-/-- **Theorem**: Certified root finding. -/
-theorem CertifiedRootFinding : True := trivial
+-- TODO(doc): **Theorem**: Certified root finding.
+-- TODO(claim): CertifiedRootFinding — was theorem CertifiedRootFinding : True := trivial
 
-/-- **Theorem**: Certified numerical integration. -/
-theorem CertifiedIntegration : True := trivial
+-- TODO(doc): **Theorem**: Certified numerical integration.
+-- TODO(claim): CertifiedIntegration — was theorem CertifiedIntegration : True := trivial
 
-/-- **Theorem**: Certified optimization. -/
-theorem CertifiedOptimization : True := trivial
+-- TODO(doc): **Theorem**: Certified optimization.
+-- TODO(claim): CertifiedOptimization — was theorem CertifiedOptimization : True := trivial
 
-/-- **Theorem**: Certified linear algebra. -/
-theorem CertifiedLinearAlgebra : True := trivial
+-- TODO(doc): **Theorem**: Certified linear algebra.
+-- TODO(claim): CertifiedLinearAlgebra — was theorem CertifiedLinearAlgebra : True := trivial
 
 -- ============================================================================
 -- Section 3: Combinatorial Algorithms
@@ -60,17 +60,17 @@ theorem CertifiedLinearAlgebra : True := trivial
 
 --  **Combinatorial Algorithms**: Certified combinatorial algorithms. 
 
-/-- **Theorem**: Certified sorting. -/
-theorem CertifiedSorting : True := trivial
+-- TODO(doc): **Theorem**: Certified sorting.
+-- TODO(claim): CertifiedSorting — was theorem CertifiedSorting : True := trivial
 
-/-- **Theorem**: Certified graph algorithms. -/
-theorem CertifiedGraphAlgorithms : True := trivial
+-- TODO(doc): **Theorem**: Certified graph algorithms.
+-- TODO(claim): CertifiedGraphAlgorithms — was theorem CertifiedGraphAlgorithms : True := trivial
 
-/-- **Theorem**: Certified matching. -/
-theorem CertifiedMatching : True := trivial
+-- TODO(doc): **Theorem**: Certified matching.
+-- TODO(claim): CertifiedMatching — was theorem CertifiedMatching : True := trivial
 
-/-- **Theorem**: Certified network flow. -/
-theorem CertifiedFlow : True := trivial
+-- TODO(doc): **Theorem**: Certified network flow.
+-- TODO(claim): CertifiedFlow — was theorem CertifiedFlow : True := trivial
 
 -- ============================================================================
 -- Section 4: Geometric Algorithms
@@ -78,17 +78,17 @@ theorem CertifiedFlow : True := trivial
 
 --  **Geometric Algorithms**: Certified geometric algorithms. 
 
-/-- **Theorem**: Certified triangulation. -/
-theorem CertifiedTriangulation : True := trivial
+-- TODO(doc): **Theorem**: Certified triangulation.
+-- TODO(claim): CertifiedTriangulation — was theorem CertifiedTriangulation : True := trivial
 
-/-- **Theorem**: Certified convex hull. -/
-theorem CertifiedConvexHull : True := trivial
+-- TODO(doc): **Theorem**: Certified convex hull.
+-- TODO(claim): CertifiedConvexHull — was theorem CertifiedConvexHull : True := trivial
 
-/-- **Theorem**: Certified Voronoi diagrams. -/
-theorem CertifiedVoronoi : True := trivial
+-- TODO(doc): **Theorem**: Certified Voronoi diagrams.
+-- TODO(claim): CertifiedVoronoi — was theorem CertifiedVoronoi : True := trivial
 
-/-- **Theorem**: Certified arrangements. -/
-theorem CertifiedArrangement : True := trivial
+-- TODO(doc): **Theorem**: Certified arrangements.
+-- TODO(claim): CertifiedArrangement — was theorem CertifiedArrangement : True := trivial
 
 -- ============================================================================
 -- Section 5: SYLVA-Specific Algorithms
@@ -96,17 +96,17 @@ theorem CertifiedArrangement : True := trivial
 
 --  **SYLVA-Specific Algorithms**: Algorithms specific to SYLVA framework. 
 
-/-- **Theorem**: Certified causal network analysis. -/
-theorem CertifiedNetworkAnalysis : True := trivial
+-- TODO(doc): **Theorem**: Certified causal network analysis.
+-- TODO(claim): CertifiedNetworkAnalysis — was theorem CertifiedNetworkAnalysis : True := trivial
 
-/-- **Theorem**: Certified emergence detection. -/
-theorem CertifiedEmergenceDetection : True := trivial
+-- TODO(doc): **Theorem**: Certified emergence detection.
+-- TODO(claim): CertifiedEmergenceDetection — was theorem CertifiedEmergenceDetection : True := trivial
 
-/-- **Theorem**: Certified symmetry finding. -/
-theorem CertifiedSymmetryFinding : True := trivial
+-- TODO(doc): **Theorem**: Certified symmetry finding.
+-- TODO(claim): CertifiedSymmetryFinding — was theorem CertifiedSymmetryFinding : True := trivial
 
-/-- **Theorem**: Certified hierarchy construction. -/
-theorem CertifiedHierarchyConstruction : True := trivial
+-- TODO(doc): **Theorem**: Certified hierarchy construction.
+-- TODO(claim): CertifiedHierarchyConstruction — was theorem CertifiedHierarchyConstruction : True := trivial
 
 -- ============================================================================
 -- Section 6: Proof-Producing Algorithms
@@ -114,17 +114,17 @@ theorem CertifiedHierarchyConstruction : True := trivial
 
 --  **Proof-Producing Algorithms**: Algorithms that produce proofs as output. 
 
-/-- **Theorem**: Proof-producing decision procedures. -/
-theorem ProofProducingDecision : True := trivial
+-- TODO(doc): **Theorem**: Proof-producing decision procedures.
+-- TODO(claim): ProofProducingDecision — was theorem ProofProducingDecision : True := trivial
 
-/-- **Theorem**: Proof-producing search. -/
-theorem ProofProducingSearch : True := trivial
+-- TODO(doc): **Theorem**: Proof-producing search.
+-- TODO(claim): ProofProducingSearch — was theorem ProofProducingSearch : True := trivial
 
-/-- **Theorem**: Proof-producing optimization. -/
-theorem ProofProducingOptimization : True := trivial
+-- TODO(doc): **Theorem**: Proof-producing optimization.
+-- TODO(claim): ProofProducingOptimization — was theorem ProofProducingOptimization : True := trivial
 
-/-- **Theorem**: Proof-producing enumeration. -/
-theorem ProofProducingEnumeration : True := trivial
+-- TODO(doc): **Theorem**: Proof-producing enumeration.
+-- TODO(claim): ProofProducingEnumeration — was theorem ProofProducingEnumeration : True := trivial
 
 -- ============================================================================
 -- Section 7: Performance Considerations
@@ -132,17 +132,17 @@ theorem ProofProducingEnumeration : True := trivial
 
 --  **Performance Considerations**: Performance of certified algorithms. 
 
-/-- **Theorem**: Certification overhead analysis. -/
-theorem OverheadAnalysis : True := trivial
+-- TODO(doc): **Theorem**: Certification overhead analysis.
+-- TODO(claim): OverheadAnalysis — was theorem OverheadAnalysis : True := trivial
 
-/-- **Theorem**: Optimization techniques. -/
-theorem OptimizationTechniques : True := trivial
+-- TODO(doc): **Theorem**: Optimization techniques.
+-- TODO(claim): OptimizationTechniques — was theorem OptimizationTechniques : True := trivial
 
-/-- **Theorem**: Parallelization of certified algorithms. -/
-theorem Parallelization : True := trivial
+-- TODO(doc): **Theorem**: Parallelization of certified algorithms.
+-- TODO(claim): Parallelization — was theorem Parallelization : True := trivial
 
-/-- **Theorem**: Benchmark results. -/
-theorem BenchmarkResults : True := trivial
+-- TODO(doc): **Theorem**: Benchmark results.
+-- TODO(claim): BenchmarkResults — was theorem BenchmarkResults : True := trivial
 
 -- ============================================================================
 -- Section 8: Applications
@@ -150,30 +150,30 @@ theorem BenchmarkResults : True := trivial
 
 --  **Applications**: Applications of certified algorithms. 
 
-/-- **Theorem**: Safety-critical systems. -/
-theorem SafetyCritical : True := trivial
+-- TODO(doc): **Theorem**: Safety-critical systems.
+-- TODO(claim): SafetyCritical — was theorem SafetyCritical : True := trivial
 
-/-- **Theorem**: Mathematical research. -/
-theorem MathematicalResearch : True := trivial
+-- TODO(doc): **Theorem**: Mathematical research.
+-- TODO(claim): MathematicalResearch — was theorem MathematicalResearch : True := trivial
 
-/-- **Theorem**: Physics simulation. -/
-theorem PhysicsSimulation : True := trivial
+-- TODO(doc): **Theorem**: Physics simulation.
+-- TODO(claim): PhysicsSimulation — was theorem PhysicsSimulation : True := trivial
 
-/-- **Theorem**: Cryptography. -/
-theorem Cryptography : True := trivial
+-- TODO(doc): **Theorem**: Cryptography.
+-- TODO(claim): Cryptography — was theorem Cryptography : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Certified algorithms enable trustworthy SYLVA computations. -/
-theorem certified_algorithms_enable_sylva : True := trivial
+-- TODO(doc): **Theorem**: Certified algorithms enable trustworthy SYLVA computations.
+-- TODO(claim): certified_algorithms_enable_sylva — was theorem certified_algorithms_enable_sylva : True := trivial
 
-/-- **Theorem**: The hierarchy provides algorithm specifications. -/
-theorem hierarchy_provides_specifications : True := trivial
+-- TODO(doc): **Theorem**: The hierarchy provides algorithm specifications.
+-- TODO(claim): hierarchy_provides_specifications — was theorem hierarchy_provides_specifications : True := trivial
 
-/-- **Theorem**: Certification connects theory to computation. -/
-theorem certification_connects_theory_computation : True := trivial
+-- TODO(doc): **Theorem**: Certification connects theory to computation.
+-- TODO(claim): certification_connects_theory_computation — was theorem certification_connects_theory_computation : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

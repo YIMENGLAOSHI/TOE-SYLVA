@@ -225,9 +225,7 @@ theorem FriedmannEquation1_statement :
    ä/a = -(4πG/3)(ρ + 3p)
 -/
 
-theorem FriedmannEquation2_statement :
-    True := by
-  trivial
+-- TODO(claim): FriedmannEquation2_statement
 
 /- 定理 10.5: 重整化群方程
    
@@ -247,9 +245,7 @@ theorem RenormalizationGroupEquation_statement :
    [μ∂/∂μ + β(g)∂/∂g + nγ(g)] Γ^{(n)} = 0
 -/
 
-theorem CallanSymanzik_statement :
-    True := by
-  trivial
+-- TODO(claim): CallanSymanzik_statement
 
 /- ============================================================================
    MODULE 11: SYLVA Core Framework

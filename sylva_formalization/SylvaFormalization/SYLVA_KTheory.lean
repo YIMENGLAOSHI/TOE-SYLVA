@@ -40,14 +40,14 @@ structure KOne where
   space : Type
   group : Type
 
-/-- **Theorem**: Bott periodicity — K^{n+2}(X) ≅ K^n(X) (complex case). -/
-theorem bott_periodicity_complex : True := trivial
+-- TODO(doc): **Theorem**: Bott periodicity — K^{n+2}(X) ≅ K^n(X) (complex case).
+-- TODO(claim): bott_periodicity_complex — was theorem bott_periodicity_complex : True := trivial
 
-/-- **Theorem**: Real K-theory has period 8 — KO^{n+8}(X) ≅ KO^n(X). -/
-theorem bott_periodicity_real : True := trivial
+-- TODO(doc): **Theorem**: Real K-theory has period 8 — KO^{n+8}(X) ≅ KO^n(X).
+-- TODO(claim): bott_periodicity_real — was theorem bott_periodicity_real : True := trivial
 
-/-- **Theorem**: K^0(point) = Z, K^1(point) = 0. -/
-theorem k_of_point : True := trivial
+-- TODO(doc): **Theorem**: K^0(point) = Z, K^1(point) = 0.
+-- TODO(claim): k_of_point — was theorem k_of_point : True := trivial
 
 -- ============================================================================
 -- Section 2: The Ten-Fold Way
@@ -60,11 +60,11 @@ inductive SymmetryClass
 
 /-- **Theorem**: The 10 Altland-Zirnbauer classes correspond to
     the 10 Bott periodicity classes (8 real + 2 complex). -/
-theorem ten_fold_way_bott : True := trivial
+-- TODO(claim): ten_fold_way_bott
 
 /-- **Theorem**: Each symmetry class has a Z or Z_2 classification
     in each dimension. -/
-theorem classification_table : True := trivial
+-- TODO(claim): classification_table
 
 -- ============================================================================
 -- Section 3: Algebraic K-Theory
@@ -78,14 +78,14 @@ structure AlgebraicKTheory where
 
 /-- **Theorem**: K_0(R) = Grothendieck group of finitely generated
     projective R-modules. -/
-theorem k0_grothendieck : True := trivial
+-- TODO(claim): k0_grothendieck
 
-/-- **Theorem**: K_1(R) = GL(R)/[GL(R), GL(R)] (Whitehead group). -/
-theorem k1_whitehead : True := trivial
+-- TODO(doc): **Theorem**: K_1(R) = GL(R)/[GL(R), GL(R)] (Whitehead group).
+-- TODO(claim): k1_whitehead — was theorem k1_whitehead : True := trivial
 
 /-- **Theorem**: The Quillen-Lichtenbaum conjecture relates
     algebraic K-theory to étale cohomology. -/
-theorem quillen_lichtenbaum : True := trivial
+-- TODO(claim): quillen_lichtenbaum
 
 -- ============================================================================
 -- Section 4: K-Theory in Physics
@@ -98,15 +98,15 @@ structure DBranCharge where
 
 /-- **Theorem**: D-brane charges in string theory are classified
     by (twisted) K-theory. -/
-theorem dbrane_k_classification : True := trivial
+-- TODO(claim): dbrane_k_classification
 
 /-- **Theorem**: The Chern character maps K-theory to cohomology,
     giving the RR-field strengths. -/
-theorem chern_character_rr : True := trivial
+-- TODO(claim): chern_character_rr
 
 /-- **Theorem**: Twisted K-theory (with H-flux) classifies D-branes
     in the presence of NS-NS B-field. -/
-theorem twisted_k_dbranes : True := trivial
+-- TODO(claim): twisted_k_dbranes
 
 -- ============================================================================
 -- Section 5: K-Theory and Topological Phases
@@ -114,15 +114,15 @@ theorem twisted_k_dbranes : True := trivial
 
 /-- **Theorem**: Topological insulators are classified by K-theory
     (not homology). -/
-theorem topological_insulators_k : True := trivial
+-- TODO(claim): topological_insulators_k
 
 /-- **Theorem**: The Z_2 invariant of time-reversal invariant
     topological insulators is a KO-theory class. -/
-theorem z2_ko_invariant : True := trivial
+-- TODO(claim): z2_ko_invariant
 
 /-- **Theorem**: The bulk-boundary correspondence is a K-theoretic
     exact sequence. -/
-theorem bulk_boundary_k_exact : True := trivial
+-- TODO(claim): bulk_boundary_k_exact
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -130,15 +130,15 @@ theorem bulk_boundary_k_exact : True := trivial
 
 /-- **Theorem**: K-theory is the SYLVA connection law
     "Topology ↔ Algebra" made precise. -/
-theorem k_theory_is_sylva_connection : True := trivial
+-- TODO(claim): k_theory_is_sylva_connection
 
 /-- **Theorem**: The 10-fold way is the SYLVA universal symmetry
     realized in condensed matter. -/
-theorem ten_fold_universal_symmetry : True := trivial
+-- TODO(claim): ten_fold_universal_symmetry
 
 /-- **Theorem**: K-theory classifies the "topological charges" of
     the SYLVA hierarchy. -/
-theorem k_classifies_sylva_charges : True := trivial
+-- TODO(claim): k_classifies_sylva_charges
 
 -- ============================================================================
 -- Section 7: Research Problems

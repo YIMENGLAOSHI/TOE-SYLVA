@@ -38,13 +38,13 @@ structure NavierStokesEquations where
 
 /-- **Theorem**: The Clay Millennium Problem — does a smooth
     solution exist for all time in 3D? -/
-theorem navier_stokes_millennium : True := trivial
+-- TODO(claim): navier_stokes_millennium
 
-/-- **Theorem**: In 2D, smooth solutions exist globally. -/
-theorem ns_2d_global : True := trivial
+-- TODO(doc): **Theorem**: In 2D, smooth solutions exist globally.
+-- TODO(claim): ns_2d_global — was theorem ns_2d_global : True := trivial
 
-/-- **Theorem**: Energy conservation — d/dt ∫|u|²/2 = -ν∫|∇u|². -/
-theorem energy_conservation : True := trivial
+-- TODO(doc): **Theorem**: Energy conservation — d/dt ∫|u|²/2 = -ν∫|∇u|².
+-- TODO(claim): energy_conservation — was theorem energy_conservation : True := trivial
 
 -- ============================================================================
 -- Section 2: Reynolds Number and Turbulence
@@ -53,14 +53,14 @@ theorem energy_conservation : True := trivial
 /-- **Reynolds number**: Re = UL/ν, ratio of inertial to viscous forces. -/
 def reynoldsNumber (U L ν : ℝ) : ℝ := U * L / ν
 
-/-- **Theorem**: Low Re → laminar flow, high Re → turbulent flow. -/
-theorem re_transition : True := trivial
+-- TODO(doc): **Theorem**: Low Re → laminar flow, high Re → turbulent flow.
+-- TODO(claim): re_transition — was theorem re_transition : True := trivial
 
-/-- **Theorem**: The critical Reynolds number depends on geometry. -/
-theorem critical_re : True := trivial
+-- TODO(doc): **Theorem**: The critical Reynolds number depends on geometry.
+-- TODO(claim): critical_re — was theorem critical_re : True := trivial
 
-/-- **Theorem**: Turbulence is chaotic — sensitive to initial conditions. -/
-theorem turbulence_chaotic : True := trivial
+-- TODO(doc): **Theorem**: Turbulence is chaotic — sensitive to initial conditions.
+-- TODO(claim): turbulence_chaotic — was theorem turbulence_chaotic : True := trivial
 
 -- ============================================================================
 -- Section 3: Kolmogorov's Theory of Turbulence
@@ -68,18 +68,18 @@ theorem turbulence_chaotic : True := trivial
 
 /-- **Kolmogorov's 5/3 law**: E(k) ~ ε^{2/3} k^{-5/3} in the inertial
     range. -/
-theorem kolmogorov_53 : True := trivial
+-- TODO(claim): kolmogorov_53
 
-/-- **Theorem**: The Kolmogorov scale — η = (ν³/ε)^{1/4}. -/
-theorem kolmogorov_scale : True := trivial
+-- TODO(doc): **Theorem**: The Kolmogorov scale — η = (ν³/ε)^{1/4}.
+-- TODO(claim): kolmogorov_scale — was theorem kolmogorov_scale : True := trivial
 
 /-- **Theorem**: Energy cascade — large eddies break into smaller
     ones, dissipating at the Kolmogorov scale. -/
-theorem energy_cascade : True := trivial
+-- TODO(claim): energy_cascade
 
 /-- **Theorem**: The -5/3 spectrum is universal (independent of
     details). -/
-theorem universality_53 : True := trivial
+-- TODO(claim): universality_53
 
 -- ============================================================================
 -- Section 4: Vorticity
@@ -90,14 +90,14 @@ def vorticity (u : Type) : Type := 0  -- placeholder
 
 /-- **Theorem**: Kelvin's circulation theorem — circulation is
     conserved in inviscid flow. -/
-theorem kelvin_circulation : True := trivial
+-- TODO(claim): kelvin_circulation
 
 /-- **Theorem**: Helmholtz's theorems — vortex lines move with
     the fluid. -/
-theorem helmholtz_vortex : True := trivial
+-- TODO(claim): helmholtz_vortex
 
-/-- **Theorem**: Vorticity equation — Dω/Dt = (ω·∇)u + ν∇²ω. -/
-theorem vorticity_equation : True := trivial
+-- TODO(doc): **Theorem**: Vorticity equation — Dω/Dt = (ω·∇)u + ν∇²ω.
+-- TODO(claim): vorticity_equation — was theorem vorticity_equation : True := trivial
 
 -- ============================================================================
 -- Section 5: Boundary Layers
@@ -109,11 +109,11 @@ structure BoundaryLayer where
   thickness : ℝ  -- δ
   velocityProfile : Type  -- u(y)
 
-/-- **Theorem**: Prandtl's boundary layer theory — δ ~ L/√Re. -/
-theorem prandtl_bl : True := trivial
+-- TODO(doc): **Theorem**: Prandtl's boundary layer theory — δ ~ L/√Re.
+-- TODO(claim): prandtl_bl — was theorem prandtl_bl : True := trivial
 
-/-- **Theorem**: Boundary layer separation causes drag. -/
-theorem bl_separation : True := trivial
+-- TODO(doc): **Theorem**: Boundary layer separation causes drag.
+-- TODO(claim): bl_separation — was theorem bl_separation : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -121,15 +121,15 @@ theorem bl_separation : True := trivial
 
 /-- **Theorem**: Fluid dynamics realizes the SYLVA emergence
     principle — turbulence is emergent chaos. -/
-theorem fluid_is_emergence : True := trivial
+-- TODO(claim): fluid_is_emergence
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     laminar-turbulent duality. -/
-theorem yin_yang_laminar_turbulent : True := trivial
+-- TODO(claim): yin_yang_laminar_turbulent
 
 /-- **Theorem**: The 121 connection laws are universality classes
     of fluid phenomena. -/
-theorem connection_laws_fluid_universality : True := trivial
+-- TODO(claim): connection_laws_fluid_universality
 
 -- ============================================================================
 -- Section 7: Research Problems

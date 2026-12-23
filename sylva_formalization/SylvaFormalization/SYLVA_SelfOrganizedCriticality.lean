@@ -39,15 +39,15 @@ structure BTWSandpile where
 
 /-- **Theorem**: The sandpile self-organizes to criticality without
     parameter tuning. -/
-theorem self_organizes_to_critical : True := trivial
+-- TODO(claim): self_organizes_to_critical
 
 /-- **Theorem**: The avalanche size distribution follows a power law
     P(s) ~ s^(-τ) with τ ≈ 1. -/
-theorem avalanche_power_law : True := trivial
+-- TODO(claim): avalanche_power_law
 
 /-- **Theorem**: The avalanche duration distribution follows a
     power law P(t) ~ t^(-α) with α ≈ 0.5. -/
-theorem duration_power_law : True := trivial
+-- TODO(claim): duration_power_law
 
 -- ============================================================================
 -- Section 2: 1/f Noise
@@ -56,15 +56,15 @@ theorem duration_power_law : True := trivial
 /-- **1/f noise**: The power spectrum S(f) ~ 1/f at criticality. -/
 def oneOverFNoise (f : ℝ) : ℝ := 1 / f
 
-/-- **Theorem**: 1/f noise is a signature of SOC. -/
-theorem one_over_f_signature : True := trivial
+-- TODO(doc): **Theorem**: 1/f noise is a signature of SOC.
+-- TODO(claim): one_over_f_signature — was theorem one_over_f_signature : True := trivial
 
 /-- **Theorem**: 1/f noise appears in diverse systems (sandpile,
     heartbeat, traffic, stock market). -/
-theorem one_over_f_universal : True := trivial
+-- TODO(claim): one_over_f_universal
 
-/-- **Theorem**: 1/f noise indicates long-range temporal correlations. -/
-theorem one_over_f_long_range : True := trivial
+-- TODO(doc): **Theorem**: 1/f noise indicates long-range temporal correlations.
+-- TODO(claim): one_over_f_long_range — was theorem one_over_f_long_range : True := trivial
 
 -- ============================================================================
 -- Section 3: Scale Invariance
@@ -75,15 +75,15 @@ structure ScaleInvariance where
   correlationFunction : ℝ → ℝ  -- C(r) ~ r^(-η)
   powerLawExponent : ℝ  -- η
 
-/-- **Theorem**: At criticality, the correlation length is infinite. -/
-theorem critical_correlation_infinite : True := trivial
+-- TODO(doc): **Theorem**: At criticality, the correlation length is infinite.
+-- TODO(claim): critical_correlation_infinite — was theorem critical_correlation_infinite : True := trivial
 
-/-- **Theorem**: The system has no characteristic scale at criticality. -/
-theorem no_characteristic_scale : True := trivial
+-- TODO(doc): **Theorem**: The system has no characteristic scale at criticality.
+-- TODO(claim): no_characteristic_scale — was theorem no_characteristic_scale : True := trivial
 
 /-- **Theorem**: Scale invariance implies universality (same exponents
     for different systems in the same class). -/
-theorem scale_invariance_universality : True := trivial
+-- TODO(claim): scale_invariance_universality
 
 -- ============================================================================
 -- Section 4: Universality Classes
@@ -96,11 +96,11 @@ inductive UniversalityClass
 
 /-- **Theorem**: The critical exponents depend only on the universality
     class, not on microscopic details. -/
-theorem exponents_class_dependent : True := trivial
+-- TODO(claim): exponents_class_dependent
 
 /-- **Theorem**: The SYLVA framework predicts that all complex systems
     in the same universality class have the same connection laws. -/
-theorem sylva_predicts_class_connection : True := trivial
+-- TODO(claim): sylva_predicts_class_connection
 
 -- ============================================================================
 -- Section 5: Applications
@@ -108,18 +108,18 @@ theorem sylva_predicts_class_connection : True := trivial
 
 /-- **Theorem**: Earthquakes follow the Gutenberg-Richter law
     (SOC in geology). -/
-theorem gutenberg_richter : True := trivial
+-- TODO(claim): gutenberg_richter
 
-/-- **Theorem**: Forest fires follow a power law (SOC in ecology). -/
-theorem forest_fire_power_law : True := trivial
+-- TODO(doc): **Theorem**: Forest fires follow a power law (SOC in ecology).
+-- TODO(claim): forest_fire_power_law — was theorem forest_fire_power_law : True := trivial
 
 /-- **Theorem**: Neural avalanches follow a power law (SOC in
     neuroscience). -/
-theorem neural_avalanche_power_law : True := trivial
+-- TODO(claim): neural_avalanche_power_law
 
 /-- **Theorem**: Stock market crashes follow a power law (SOC in
     economics). -/
-theorem market_crash_power_law : True := trivial
+-- TODO(claim): market_crash_power_law
 
 -- ============================================================================
 -- Section 6: The Edge of Chaos
@@ -132,16 +132,16 @@ structure EdgeOfChaos where
   chaotic : Bool  -- too unstable
   critical : Bool  -- just right
 
-/-- **Theorem**: Computation is maximally efficient at the edge of chaos. -/
-theorem computation_edge_of_chaos : True := trivial
+-- TODO(doc): **Theorem**: Computation is maximally efficient at the edge of chaos.
+-- TODO(claim): computation_edge_of_chaos — was theorem computation_edge_of_chaos : True := trivial
 
 /-- **Theorem**: Life exists at the edge of chaos (balance of
     stability and adaptability). -/
-theorem life_edge_of_chaos : True := trivial
+-- TODO(claim): life_edge_of_chaos
 
 /-- **Theorem**: Consciousness may require criticality (the brain
     operates near criticality). -/
-theorem consciousness_critical : True := trivial
+-- TODO(claim): consciousness_critical
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -149,15 +149,15 @@ theorem consciousness_critical : True := trivial
 
 /-- **Theorem**: SOC is the SYLVA emergence principle made concrete —
     complexity arises without tuning. -/
-theorem soc_is_emergence : True := trivial
+-- TODO(claim): soc_is_emergence
 
 /-- **Theorem**: The SYLVA hierarchy is at the edge of chaos —
     stable enough to persist, flexible enough to evolve. -/
-theorem sylva_edge_of_chaos : True := trivial
+-- TODO(claim): sylva_edge_of_chaos
 
 /-- **Theorem**: The 121 connection laws are the "critical exponents"
     of the SYLVA universality class. -/
-theorem connection_laws_critical_exponents : True := trivial
+-- TODO(claim): connection_laws_critical_exponents
 
 -- ============================================================================
 -- Section 8: Research Problems

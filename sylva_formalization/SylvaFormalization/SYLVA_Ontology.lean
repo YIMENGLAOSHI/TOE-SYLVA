@@ -28,8 +28,8 @@ namespace Sylva.Ontology
 
 --  Existence as a property vs. a quantifier. Meinongianism: there are objects that do not exist. Free logic and the ontology of fiction. 
 
-/-- **Theorem**: Russell: existence is not a property but a quantifier. -/
-theorem russell_existence_quantifier : True := trivial
+-- TODO(doc): **Theorem**: Russell: existence is not a property but a quantifier.
+-- TODO(claim): russell_existence_quantifier — was theorem russell_existence_quantifier : True := trivial
 
 -- ============================================================================
 -- Section 2: Universals and Particulars
@@ -37,11 +37,11 @@ theorem russell_existence_quantifier : True := trivial
 
 --  Realism, nominalism, and trope theory. The problem of one over many. Armstrong's state-of-affairs ontology. 
 
-/-- **Theorem**: Meinong: there are objects of which it is true that there are no such objects. -/
-theorem meinong_nonexistent_objects : True := trivial
+-- TODO(doc): **Theorem**: Meinong: there are objects of which it is true that there are no such objects.
+-- TODO(claim): meinong_nonexistent_objects — was theorem meinong_nonexistent_objects : True := trivial
 
-/-- **Theorem**: Armstrong: universals exist as state-of-affairs constituents. -/
-theorem armstrong_universals : True := trivial
+-- TODO(doc): **Theorem**: Armstrong: universals exist as state-of-affairs constituents.
+-- TODO(claim): armstrong_universals — was theorem armstrong_universals : True := trivial
 
 -- ============================================================================
 -- Section 3: Substance and Property
@@ -49,11 +49,11 @@ theorem armstrong_universals : True := trivial
 
 --  Aristotelian substance and its modern descendants. Bundle theory vs. substratum theory. Bare particulars and their critics. 
 
-/-- **Theorem**: Trope theory: properties are particularized, not repeatable. -/
-theorem trope_particularity : True := trivial
+-- TODO(doc): **Theorem**: Trope theory: properties are particularized, not repeatable.
+-- TODO(claim): trope_particularity — was theorem trope_particularity : True := trivial
 
-/-- **Theorem**: Bundle theory: objects are bundles of co-located properties. -/
-theorem bundle_theory : True := trivial
+-- TODO(doc): **Theorem**: Bundle theory: objects are bundles of co-located properties.
+-- TODO(claim): bundle_theory — was theorem bundle_theory : True := trivial
 
 -- ============================================================================
 -- Section 4: Possible Worlds
@@ -61,11 +61,11 @@ theorem bundle_theory : True := trivial
 
 --  Lewis' modal realism: concrete possible worlds. Actualism and ersatz worlds. Plantinga's individual essences. 
 
-/-- **Theorem**: Substratum theory: objects require bare particular underlying properties. -/
-theorem substratum_theory : True := trivial
+-- TODO(doc): **Theorem**: Substratum theory: objects require bare particular underlying properties.
+-- TODO(claim): substratum_theory — was theorem substratum_theory : True := trivial
 
-/-- **Theorem**: Lewis: possible worlds are concrete, spatiotemporally isolated universes. -/
-theorem lewis_modal_realism : True := trivial
+-- TODO(doc): **Theorem**: Lewis: possible worlds are concrete, spatiotemporally isolated universes.
+-- TODO(claim): lewis_modal_realism — was theorem lewis_modal_realism : True := trivial
 
 -- ============================================================================
 -- Section 5: Events and Processes
@@ -73,11 +73,11 @@ theorem lewis_modal_realism : True := trivial
 
 --  Davidson's event ontology. The ontology of action. Processes vs. events: Whitehead and the process tradition. 
 
-/-- **Theorem**: Plantinga: possible worlds are maximal abstract states of affairs. -/
-theorem plantinga_essences : True := trivial
+-- TODO(doc): **Theorem**: Plantinga: possible worlds are maximal abstract states of affairs.
+-- TODO(claim): plantinga_essences — was theorem plantinga_essences : True := trivial
 
-/-- **Theorem**: Davidson: events are concrete particulars; actions are a species of event. -/
-theorem davidson_events : True := trivial
+-- TODO(doc): **Theorem**: Davidson: events are concrete particulars; actions are a species of event.
+-- TODO(claim): davidson_events — was theorem davidson_events : True := trivial
 
 -- ============================================================================
 -- Section 6: Parts and Wholes
@@ -85,11 +85,11 @@ theorem davidson_events : True := trivial
 
 --  Mereology: the calculus of parts. Universal composition vs. restricted composition. The special composition question. 
 
-/-- **Theorem**: Universal composition: any objects compose a further object. -/
-theorem mereology_universal_composition : True := trivial
+-- TODO(doc): **Theorem**: Universal composition: any objects compose a further object.
+-- TODO(claim): mereology_universal_composition — was theorem mereology_universal_composition : True := trivial
 
-/-- **Theorem**: Van Inwagen: only living organisms compose further objects. -/
-theorem van_inwagen_organicism : True := trivial
+-- TODO(doc): **Theorem**: Van Inwagen: only living organisms compose further objects.
+-- TODO(claim): van_inwagen_organicism — was theorem van_inwagen_organicism : True := trivial
 
 -- ============================================================================
 -- Section 7: Ontological Dependence
@@ -97,11 +97,11 @@ theorem van_inwagen_organicism : True := trivial
 
 --  Grounding and ontological dependence. The structure of reality as a grounding hierarchy. Essential dependence and modal dependence. 
 
-/-- **Theorem**: Grounding is irreflexive: nothing grounds itself. -/
-theorem grounding_irreflexive : True := trivial
+-- TODO(doc): **Theorem**: Grounding is irreflexive: nothing grounds itself.
+-- TODO(claim): grounding_irreflexive — was theorem grounding_irreflexive : True := trivial
 
-/-- **Theorem**: Grounding is asymmetric: if A grounds B, B does not ground A. -/
-theorem grounding_asymmetric : True := trivial
+-- TODO(doc): **Theorem**: Grounding is asymmetric: if A grounds B, B does not ground A.
+-- TODO(claim): grounding_asymmetric — was theorem grounding_asymmetric : True := trivial
 
 -- ============================================================================
 -- Section 8: Categories of Being
@@ -109,24 +109,24 @@ theorem grounding_asymmetric : True := trivial
 
 --  Aristotle's categories and their modern descendants. Lowe's four-category ontology. The category-theoretic approach to ontology. 
 
-/-- **Theorem**: Grounding is transitive: if A grounds B and B grounds C, A grounds C. -/
-theorem grounding_transitive : True := trivial
+-- TODO(doc): **Theorem**: Grounding is transitive: if A grounds B and B grounds C, A grounds C.
+-- TODO(claim): grounding_transitive — was theorem grounding_transitive : True := trivial
 
-/-- **Theorem**: Lowe: four categories — objects, kinds, attributes, modes. -/
-theorem lowe_four_category : True := trivial
+-- TODO(doc): **Theorem**: Lowe: four categories — objects, kinds, attributes, modes.
+-- TODO(claim): lowe_four_category — was theorem lowe_four_category : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA hierarchy: levels of being form an ontological hierarchy. -/
-theorem sylva_hierarchy_ontology : True := trivial
+-- TODO(doc): **Theorem**: SYLVA hierarchy: levels of being form an ontological hierarchy.
+-- TODO(claim): sylva_hierarchy_ontology — was theorem sylva_hierarchy_ontology : True := trivial
 
-/-- **Theorem**: SYLVA: grounding structure mirrors the hierarchy of emergence. -/
-theorem sylva_grounding_structure : True := trivial
+-- TODO(doc): **Theorem**: SYLVA: grounding structure mirrors the hierarchy of emergence.
+-- TODO(claim): sylva_grounding_structure — was theorem sylva_grounding_structure : True := trivial
 
-/-- **Theorem**: SYLVA universal symmetry: categories reflect universal structural patterns. -/
-theorem sylva_categories_universal : True := trivial
+-- TODO(doc): **Theorem**: SYLVA universal symmetry: categories reflect universal structural patterns.
+-- TODO(claim): sylva_categories_universal — was theorem sylva_categories_universal : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

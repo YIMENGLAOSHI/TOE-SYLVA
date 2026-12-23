@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Topological Order Definition**: Beyond Landau paradigm. 
 
-/-- **Theorem**: Topological order: beyond symmetry. -/
-theorem topological_order_def : True := trivial
+-- TODO(doc): **Theorem**: Topological order: beyond symmetry.
+-- TODO(claim): topological_order_def — was theorem topological_order_def : True := trivial
 
-/-- **Theorem**: Ground state degeneracy on torus. -/
-theorem ground_state_degeneracy : True := trivial
+-- TODO(doc): **Theorem**: Ground state degeneracy on torus.
+-- TODO(claim): ground_state_degeneracy — was theorem ground_state_degeneracy : True := trivial
 
-/-- **Theorem**: Topological entanglement entropy. -/
-theorem topological_entanglement : True := trivial
+-- TODO(doc): **Theorem**: Topological entanglement entropy.
+-- TODO(claim): topological_entanglement — was theorem topological_entanglement : True := trivial
 
 -- ============================================================================
 -- Section 2: Long-Range Entanglement
@@ -40,14 +40,14 @@ theorem topological_entanglement : True := trivial
 
 --  **Long-Range Entanglement**: Characterizes topological order. 
 
-/-- **Theorem**: Long-range entanglement pattern. -/
-theorem long_range_entanglement : True := trivial
+-- TODO(doc): **Theorem**: Long-range entanglement pattern.
+-- TODO(claim): long_range_entanglement — was theorem long_range_entanglement : True := trivial
 
-/-- **Theorem**: Topological entropy = ln(D). -/
-theorem topological_entropy : True := trivial
+-- TODO(doc): **Theorem**: Topological entropy = ln(D).
+-- TODO(claim): topological_entropy — was theorem topological_entropy : True := trivial
 
-/-- **Theorem**: Entanglement spectrum. -/
-theorem entanglement_spectrum : True := trivial
+-- TODO(doc): **Theorem**: Entanglement spectrum.
+-- TODO(claim): entanglement_spectrum — was theorem entanglement_spectrum : True := trivial
 
 -- ============================================================================
 -- Section 3: Modular Tensor Categories
@@ -55,14 +55,14 @@ theorem entanglement_spectrum : True := trivial
 
 --  **Modular Tensor Categories**: Math of topological order. 
 
-/-- **Theorem**: MTC describes topological order. -/
-theorem mtc_topological : True := trivial
+-- TODO(doc): **Theorem**: MTC describes topological order.
+-- TODO(claim): mtc_topological — was theorem mtc_topological : True := trivial
 
-/-- **Theorem**: Anyon theory = MTC. -/
-theorem anyon_theory_topological : True := trivial
+-- TODO(doc): **Theorem**: Anyon theory = MTC.
+-- TODO(claim): anyon_theory_topological — was theorem anyon_theory_topological : True := trivial
 
-/-- **Theorem**: TQFT from MTC. -/
-theorem tqft_topological : True := trivial
+-- TODO(doc): **Theorem**: TQFT from MTC.
+-- TODO(claim): tqft_topological — was theorem tqft_topological : True := trivial
 
 -- ============================================================================
 -- Section 4: Examples
@@ -70,14 +70,14 @@ theorem tqft_topological : True := trivial
 
 --  **Examples**: Key topologically ordered systems. 
 
-/-- **Theorem**: Toric code. -/
-theorem toric_code : True := trivial
+-- TODO(doc): **Theorem**: Toric code.
+-- TODO(claim): toric_code — was theorem toric_code : True := trivial
 
-/-- **Theorem**: String-net models. -/
-theorem string_net : True := trivial
+-- TODO(doc): **Theorem**: String-net models.
+-- TODO(claim): string_net — was theorem string_net : True := trivial
 
-/-- **Theorem**: FQHE topological order. -/
-theorem fqhe_topological : True := trivial
+-- TODO(doc): **Theorem**: FQHE topological order.
+-- TODO(claim): fqhe_topological — was theorem fqhe_topological : True := trivial
 
 -- ============================================================================
 -- Section 5: Characterization
@@ -85,14 +85,14 @@ theorem fqhe_topological : True := trivial
 
 --  **Characterization**: How to detect topological order. 
 
-/-- **Theorem**: Modular S-matrix. -/
-theorem modular_s_matrix : True := trivial
+-- TODO(doc): **Theorem**: Modular S-matrix.
+-- TODO(claim): modular_s_matrix — was theorem modular_s_matrix : True := trivial
 
-/-- **Theorem**: Modular T-matrix. -/
-theorem modular_t_matrix : True := trivial
+-- TODO(doc): **Theorem**: Modular T-matrix.
+-- TODO(claim): modular_t_matrix — was theorem modular_t_matrix : True := trivial
 
-/-- **Theorem**: Topological invariants. -/
-theorem topological_invariants : True := trivial
+-- TODO(doc): **Theorem**: Topological invariants.
+-- TODO(claim): topological_invariants — was theorem topological_invariants : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem topological_invariants : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Topological order in SYLVA. -/
-theorem topological_order_sylva : True := trivial
+-- TODO(doc): **Theorem**: Topological order in SYLVA.
+-- TODO(claim): topological_order_sylva — was theorem topological_order_sylva : True := trivial
 
-/-- **Theorem**: Entanglement as SYLVA information. -/
-theorem entanglement_sylva_info : True := trivial
+-- TODO(doc): **Theorem**: Entanglement as SYLVA information.
+-- TODO(claim): entanglement_sylva_info — was theorem entanglement_sylva_info : True := trivial
 
-/-- **Theorem**: Emergence in SYLVA topology. -/
-theorem emergence_sylva_topological : True := trivial
+-- TODO(doc): **Theorem**: Emergence in SYLVA topology.
+-- TODO(claim): emergence_sylva_topological — was theorem emergence_sylva_topological : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Topological order exemplifies SYLVA emergence. -/
-theorem topological_order_emergence_sylva : True := trivial
+-- TODO(doc): **Theorem**: Topological order exemplifies SYLVA emergence.
+-- TODO(claim): topological_order_emergence_sylva — was theorem topological_order_emergence_sylva : True := trivial
 
-/-- **Theorem**: Long-range entanglement realizes SYLVA information. -/
-theorem long_range_entanglement_sylva : True := trivial
+-- TODO(doc): **Theorem**: Long-range entanglement realizes SYLVA information.
+-- TODO(claim): long_range_entanglement_sylva — was theorem long_range_entanglement_sylva : True := trivial
 
-/-- **Theorem**: MTC embodies SYLVA categorical structure. -/
-theorem mtc_category_sylva : True := trivial
+-- TODO(doc): **Theorem**: MTC embodies SYLVA categorical structure.
+-- TODO(claim): mtc_category_sylva — was theorem mtc_category_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

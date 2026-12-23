@@ -36,66 +36,66 @@ structure structure_SYLVA_HarmonicAnalysis11_3 where
 -- Section 2: Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 1 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 1 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_2_1 — was theorem theorem_SYLVA_HarmonicAnalysis11_2_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 1 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 1 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_2_2 — was theorem theorem_SYLVA_HarmonicAnalysis11_2_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 1 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 1 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_2_3 — was theorem theorem_SYLVA_HarmonicAnalysis11_2_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 2 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 2 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_3_1 — was theorem theorem_SYLVA_HarmonicAnalysis11_3_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 2 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 2 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_3_2 — was theorem theorem_SYLVA_HarmonicAnalysis11_3_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 2 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 2 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_3_3 — was theorem theorem_SYLVA_HarmonicAnalysis11_3_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 3 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 3 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_4_1 — was theorem theorem_SYLVA_HarmonicAnalysis11_4_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 3 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 3 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_4_2 — was theorem theorem_SYLVA_HarmonicAnalysis11_4_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 3 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 3 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_4_3 — was theorem theorem_SYLVA_HarmonicAnalysis11_4_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 4 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 4 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_5_1 — was theorem theorem_SYLVA_HarmonicAnalysis11_5_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 4 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 4 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_5_2 — was theorem theorem_SYLVA_HarmonicAnalysis11_5_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 4 of Harmonic Analysis XI. -/
-theorem theorem_SYLVA_HarmonicAnalysis11_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 4 of Harmonic Analysis XI.
+-- TODO(claim): theorem_SYLVA_HarmonicAnalysis11_5_3 — was theorem theorem_SYLVA_HarmonicAnalysis11_5_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Harmonic Analysis XI. -/
-theorem sylva_SYLVA_HarmonicAnalysis11_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Harmonic Analysis XI.
+-- TODO(claim): sylva_SYLVA_HarmonicAnalysis11_1 — was theorem sylva_SYLVA_HarmonicAnalysis11_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 for Harmonic Analysis XI. -/
-theorem sylva_SYLVA_HarmonicAnalysis11_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Harmonic Analysis XI.
+-- TODO(claim): sylva_SYLVA_HarmonicAnalysis11_2 — was theorem sylva_SYLVA_HarmonicAnalysis11_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 for Harmonic Analysis XI. -/
-theorem sylva_SYLVA_HarmonicAnalysis11_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Harmonic Analysis XI.
+-- TODO(claim): sylva_SYLVA_HarmonicAnalysis11_3 — was theorem sylva_SYLVA_HarmonicAnalysis11_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

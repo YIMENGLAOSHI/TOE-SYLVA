@@ -36,15 +36,15 @@ structure RiemannianMetric where
 
 /-- **Theorem**: Every smooth manifold admits a Riemannian metric
     (paracompactness). -/
-theorem metric_exists : True := trivial
+-- TODO(claim): metric_exists
 
 /-- **Theorem**: The distance d(p,q) = inf ∫|γ'| makes M a metric
     space. -/
-theorem metric_induces_distance : True := trivial
+-- TODO(claim): metric_induces_distance
 
 /-- **Theorem**: The Hopf-Rinow theorem — geodesic completeness
     ⟺ metric completeness ⟺ closed bounded sets are compact. -/
-theorem hopf_rinow : True := trivial
+-- TODO(claim): hopf_rinow
 
 -- ============================================================================
 -- Section 2: Curvature
@@ -56,13 +56,13 @@ structure RiemannTensor where
 
 /-- **Theorem**: The Riemann tensor satisfies the symmetries:
     R_{ijkl} = -R_{jikl} = -R_{ijlk} = R_{klij}. -/
-theorem riemann_symmetries : True := trivial
+-- TODO(claim): riemann_symmetries
 
-/-- **Theorem**: First Bianchi identity — R(X,Y)Z + R(Y,Z)X + R(Z,X)Y = 0. -/
-theorem first_bianchi : True := trivial
+-- TODO(doc): **Theorem**: First Bianchi identity — R(X,Y)Z + R(Y,Z)X + R(Z,X)Y = 0.
+-- TODO(claim): first_bianchi — was theorem first_bianchi : True := trivial
 
-/-- **Theorem**: Second Bianchi identity — ∇_m R_{ijkl} + cyclic = 0. -/
-theorem second_bianchi : True := trivial
+-- TODO(doc): **Theorem**: Second Bianchi identity — ∇_m R_{ijkl} + cyclic = 0.
+-- TODO(claim): second_bianchi — was theorem second_bianchi : True := trivial
 
 -- ============================================================================
 -- Section 3: Ricci and Scalar Curvature
@@ -77,15 +77,15 @@ def scalarCurvature (g : Type) : ℝ := 0  -- placeholder
 
 /-- **Theorem**: In 2D, the Riemann tensor is determined by the
     scalar curvature: R_{ijkl} = (R/2)(g_{ik}g_{jl} - g_{il}g_{jk}). -/
-theorem riemann_2d : True := trivial
+-- TODO(claim): riemann_2d
 
 /-- **Theorem**: In 3D, the Riemann tensor is determined by the
     Ricci tensor. -/
-theorem riemann_3d : True := trivial
+-- TODO(claim): riemann_3d
 
 /-- **Theorem**: In dimensions ≥ 4, the Weyl tensor captures the
     "trace-free" part of curvature. -/
-theorem weyl_tensor : True := trivial
+-- TODO(claim): weyl_tensor
 
 -- ============================================================================
 -- Section 4: Geodesics and Jacobi Fields
@@ -96,16 +96,16 @@ structure Geodesic where
   curve : ℝ → Type  -- γ(t)
   autoParallel : Bool  -- ∇_{γ'} γ' = 0
 
-/-- **Theorem**: Geodesics locally minimize length (Gauss lemma). -/
-theorem geodesics_minimize : True := trivial
+-- TODO(doc): **Theorem**: Geodesics locally minimize length (Gauss lemma).
+-- TODO(claim): geodesics_minimize — was theorem geodesics_minimize : True := trivial
 
 /-- **Theorem**: The exponential map exp_p: T_pM → M sends v to
     γ_v(1) where γ_v is the geodesic with γ(0)=p, γ'(0)=v. -/
-theorem exponential_map : True := trivial
+-- TODO(claim): exponential_map
 
 /-- **Theorem**: Jacobi fields describe geodesic deviation:
     D²J/dt² + R(J, γ')γ' = 0. -/
-theorem jacobi_equation : True := trivial
+-- TODO(claim): jacobi_equation
 
 -- ============================================================================
 -- Section 5: Comparison Theorems
@@ -113,18 +113,18 @@ theorem jacobi_equation : True := trivial
 
 /-- **Theorem**: Bonnet-Myers — if Ric ≥ (n-1)k > 0, then
     diameter ≤ π/√k. -/
-theorem bonnet_myers : True := trivial
+-- TODO(claim): bonnet_myers
 
 /-- **Theorem**: Cartan-Hadamard — if K ≤ 0, then exp_p is a
     covering map. -/
-theorem cartan_hadamard : True := trivial
+-- TODO(claim): cartan_hadamard
 
 /-- **Theorem**: Bishop-Gromov — volume comparison with constant
     curvature spaces. -/
-theorem bishop_gromov : True := trivial
+-- TODO(claim): bishop_gromov
 
-/-- **Theorem**: Rauch comparison — Jacobi field comparison. -/
-theorem rauch_comparison : True := trivial
+-- TODO(doc): **Theorem**: Rauch comparison — Jacobi field comparison.
+-- TODO(claim): rauch_comparison — was theorem rauch_comparison : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -132,15 +132,15 @@ theorem rauch_comparison : True := trivial
 
 /-- **Theorem**: Riemannian geometry is the SYLVA "space" principle
     made curved. -/
-theorem riemannian_is_space : True := trivial
+-- TODO(claim): riemannian_is_space
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     flat-curved duality (Euclidean vs Riemannian). -/
-theorem yin_yang_flat_curved : True := trivial
+-- TODO(claim): yin_yang_flat_curved
 
 /-- **Theorem**: The 121 connection laws are isometries — they
     preserve the Riemannian structure. -/
-theorem connection_laws_isometries : True := trivial
+-- TODO(claim): connection_laws_isometries
 
 -- ============================================================================
 -- Section 7: Research Problems

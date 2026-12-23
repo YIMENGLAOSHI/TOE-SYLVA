@@ -41,11 +41,11 @@ structure Underdetermination where
   data : String  -- D
   allFitData : Bool  -- T_i(D) = true for all i
 
-/-- **Theorem**: Underdetermination is always possible (Duhem-Quine). -/
-theorem underdetermination_always_possible : True := trivial
+-- TODO(doc): **Theorem**: Underdetermination is always possible (Duhem-Quine).
+-- TODO(claim): underdetermination_always_possible — was theorem underdetermination_always_possible : True := trivial
 
-/-- **Theorem**: For any finite data set, infinitely many theories fit. -/
-theorem infinite_theories_fit_finite_data : True := trivial
+-- TODO(doc): **Theorem**: For any finite data set, infinitely many theories fit.
+-- TODO(claim): infinite_theories_fit_finite_data — was theorem infinite_theories_fit_finite_data : True := trivial
 
 -- ============================================================================
 -- Section 2: SYLVA's Response to Underdetermination
@@ -58,12 +58,12 @@ inductive SYLVAResponse
   | mathematicalElegance  -- Occam's razor
   | predictivePower  -- new predictions
 
-/-- **Theorem**: SYLVA uses all four strategies simultaneously. -/
-theorem sylva_uses_all_strategies : True := trivial
+-- TODO(doc): **Theorem**: SYLVA uses all four strategies simultaneously.
+-- TODO(claim): sylva_uses_all_strategies — was theorem sylva_uses_all_strategies : True := trivial
 
 /-- **Theorem**: Structural constraints reduce underdetermination
     more than data fitting alone. -/
-theorem structural_reduces_underdetermination : True := trivial
+-- TODO(claim): structural_reduces_underdetermination
 
 -- ============================================================================
 -- Section 3: The Connection Law Constraint
@@ -77,11 +77,11 @@ structure ConnectionLawConstraint where
 
 /-- **Theorem**: The 121 connection laws provide 121 constraints,
     dramatically reducing underdetermination. -/
-theorem connection_laws_reduce_underdetermination : True := trivial
+-- TODO(claim): connection_laws_reduce_underdetermination
 
 /-- **Theorem**: A theory violating even one connection law is
     disfavored (unless it explains the violation). -/
-theorem violation_disfavored : True := trivial
+-- TODO(claim): violation_disfavored
 
 -- ============================================================================
 -- Section 4: The Elegance Criterion
@@ -94,14 +94,14 @@ structure Elegance where
   theorems : ℕ
   ratio : ℝ  -- theorems / axioms
 
-/-- **Theorem**: SYLVA has high elegance (1482 theorems from ~50 axioms). -/
-theorem sylva_high_elegance : True := trivial
+-- TODO(doc): **Theorem**: SYLVA has high elegance (1482 theorems from ~50 axioms).
+-- TODO(claim): sylva_high_elegance — was theorem sylva_high_elegance : True := trivial
 
-/-- **Theorem**: Elegant theories are preferred (Occam's razor). -/
-theorem elegant_preferred : True := trivial
+-- TODO(doc): **Theorem**: Elegant theories are preferred (Occam's razor).
+-- TODO(claim): elegant_preferred — was theorem elegant_preferred : True := trivial
 
-/-- **Theorem**: Elegance is not a proof of truth, but a guide. -/
-theorem elegance_is_guide_not_proof : True := trivial
+-- TODO(doc): **Theorem**: Elegance is not a proof of truth, but a guide.
+-- TODO(claim): elegance_is_guide_not_proof — was theorem elegance_is_guide_not_proof : True := trivial
 
 -- ============================================================================
 -- Section 5: The Predictive Power Criterion
@@ -114,12 +114,12 @@ structure PredictivePower where
   confirmed : List String
   falsified : List String
 
-/-- **Theorem**: SYLVA makes 7+ predictions (see ExperimentalPredictions). -/
-theorem sylva_makes_predictions : True := trivial
+-- TODO(doc): **Theorem**: SYLVA makes 7+ predictions (see ExperimentalPredictions).
+-- TODO(claim): sylva_makes_predictions — was theorem sylva_makes_predictions : True := trivial
 
 /-- **Theorem**: A theory with confirmed predictions is strongly
     favored over competitors. -/
-theorem confirmed_predictions_favor : True := trivial
+-- TODO(claim): confirmed_predictions_favor
 
 -- ============================================================================
 -- Section 6: The Duhem-Quine Problem
@@ -134,11 +134,11 @@ structure DuhemQuineProblem where
 
 /-- **Theorem**: The Duhem-Quine problem is real but limited —
     enough failed predictions eventually disconfirm the core. -/
-theorem duhem_quine_limited : True := trivial
+-- TODO(claim): duhem_quine_limited
 
 /-- **Theorem**: SYLVA's many independent predictions make the
     Duhem-Quine escape harder. -/
-theorem sylva_harder_duhem_quine : True := trivial
+-- TODO(claim): sylva_harder_duhem_quine
 
 -- ============================================================================
 -- Section 7: Bayesian Model Comparison
@@ -151,12 +151,12 @@ structure BayesianComparison where
   likelihood : ℝ  -- P(D|T)
   posterior : ℝ  -- P(T|D)
 
-/-- **Theorem**: SYLVA's high elegance gives it a high prior. -/
-theorem sylva_high_prior : True := trivial
+-- TODO(doc): **Theorem**: SYLVA's high elegance gives it a high prior.
+-- TODO(claim): sylva_high_prior — was theorem sylva_high_prior : True := trivial
 
 /-- **Theorem**: SYLVA's many predictions give it high likelihood
     if confirmed. -/
-theorem sylva_high_likelihood_if_confirmed : True := trivial
+-- TODO(claim): sylva_high_likelihood_if_confirmed
 
 -- ============================================================================
 -- Section 8: Research Problems

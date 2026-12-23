@@ -37,13 +37,13 @@ inductive StringType
 
 /-- **Theorem**: All 5 string theories are perturbatively consistent
     in 10 dimensions. -/
-theorem five_consistent_theories : True := trivial
+-- TODO(claim): five_consistent_theories
 
-/-- **Theorem**: The critical dimension of the bosonic string is 26. -/
-theorem bosonic_critical_dimension : True := trivial
+-- TODO(doc): **Theorem**: The critical dimension of the bosonic string is 26.
+-- TODO(claim): bosonic_critical_dimension — was theorem bosonic_critical_dimension : True := trivial
 
-/-- **Theorem**: The critical dimension of the superstring is 10. -/
-theorem superstring_critical_dimension : True := trivial
+-- TODO(doc): **Theorem**: The critical dimension of the superstring is 10.
+-- TODO(claim): superstring_critical_dimension — was theorem superstring_critical_dimension : True := trivial
 
 -- ============================================================================
 -- Section 2: M-Theory Unification
@@ -58,17 +58,17 @@ structure MTheory where
 
 /-- **Theorem**: M-theory in 11D compactified on S¹ gives type IIA
     string theory in 10D. -/
-theorem m_to_iia : True := trivial
+-- TODO(claim): m_to_iia
 
-/-- **Theorem**: M-theory on S¹/Z₂ gives heterotic E₈ theory. -/
-theorem m_to_heterotic : True := trivial
+-- TODO(doc): **Theorem**: M-theory on S¹/Z₂ gives heterotic E₈ theory.
+-- TODO(claim): m_to_heterotic — was theorem m_to_heterotic : True := trivial
 
-/-- **Theorem**: T-duality relates type IIA and type IIB. -/
-theorem t_duality_iia_iib : True := trivial
+-- TODO(doc): **Theorem**: T-duality relates type IIA and type IIB.
+-- TODO(claim): t_duality_iia_iib — was theorem t_duality_iia_iib : True := trivial
 
 /-- **Theorem**: S-duality relates type I (weak) to heterotic SO32
     (strong). -/
-theorem s_duality_typeI_heterotic : True := trivial
+-- TODO(claim): s_duality_typeI_heterotic
 
 -- ============================================================================
 -- Section 3: Compactification and Calabi-Yau
@@ -84,14 +84,14 @@ structure CalabiYau where
 
 /-- **Theorem**: Yau's theorem — a compact Kähler manifold with
     c₁ = 0 admits a Ricci-flat metric. -/
-theorem yau_theorem : True := trivial
+-- TODO(claim): yau_theorem
 
-/-- **Theorem**: Compactification on CY₃ gives N=1 SUSY in 4D. -/
-theorem cy_compactification_susy : True := trivial
+-- TODO(doc): **Theorem**: Compactification on CY₃ gives N=1 SUSY in 4D.
+-- TODO(claim): cy_compactification_susy — was theorem cy_compactification_susy : True := trivial
 
 /-- **Theorem**: Mirror symmetry — for every CY₃ X, there exists
     a mirror X̃ with (h^{1,1}, h^{2,1}) swapped. -/
-theorem mirror_symmetry : True := trivial
+-- TODO(claim): mirror_symmetry
 
 -- ============================================================================
 -- Section 4: Branes and Gauge Theory
@@ -105,30 +105,30 @@ structure DBranе where
 
 /-- **Theorem**: D-branes are non-perturbative objects (tension
     ∝ 1/g_s). -/
-theorem dbrane_nonperturbative : True := trivial
+-- TODO(claim): dbrane_nonperturbative
 
 /-- **Theorem**: Open strings on N coincident D-branes give
     U(N) gauge theory. -/
-theorem dbrane_gauge_theory : True := trivial
+-- TODO(claim): dbrane_gauge_theory
 
 /-- **Theorem**: Tachyon condensation on unstable D-branes
     gives lower-dimensional branes. -/
-theorem tachyon_condensation : True := trivial
+-- TODO(claim): tachyon_condensation
 
 -- ============================================================================
 -- Section 5: AdS/CFT (Holography)
 -- ============================================================================
 
-/-- **Theorem**: Type IIB on AdS₅ × S⁵ is dual to N=4 SYM in 4D. -/
-theorem ads_cft_correspondence : True := trivial
+-- TODO(doc): **Theorem**: Type IIB on AdS₅ × S⁵ is dual to N=4 SYM in 4D.
+-- TODO(claim): ads_cft_correspondence — was theorem ads_cft_correspondence : True := trivial
 
 /-- **Theorem**: The 't Hooft coupling λ = g_YM² N maps to
     L⁴/α'² in AdS. -/
-theorem t_hooft_coupling_map : True := trivial
+-- TODO(claim): t_hooft_coupling_map
 
 /-- **Theorem**: Strong coupling in CFT ↔ weak coupling (classical
     gravity) in AdS. -/
-theorem strong_weak_duality : True := trivial
+-- TODO(claim): strong_weak_duality
 
 -- ============================================================================
 -- Section 6: The Landscape
@@ -140,16 +140,16 @@ structure Landscape where
   numberOfVacua : ℝ  -- ~10^500
   fluxChoices : List ℕ  -- flux integers
 
-/-- **Theorem**: The landscape is vast (~10^500 vacua). -/
-theorem landscape_vast : True := trivial
+-- TODO(doc): **Theorem**: The landscape is vast (~10^500 vacua).
+-- TODO(claim): landscape_vast — was theorem landscape_vast : True := trivial
 
 /-- **Theorem**: The anthropic principle selects vacua compatible
     with observers. -/
-theorem anthropic_selection : True := trivial
+-- TODO(claim): anthropic_selection
 
 /-- **Theorem**: The cosmological constant is distributed
     approximately uniformly in the landscape. -/
-theorem cc_landscape_distribution : True := trivial
+-- TODO(claim): cc_landscape_distribution
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -157,15 +157,15 @@ theorem cc_landscape_distribution : True := trivial
 
 /-- **Theorem**: String theory realizes the SYLVA universal symmetry
     — diffeomorphism + gauge + supersymmetry from one principle. -/
-theorem string_universal_symmetry : True := trivial
+-- TODO(claim): string_universal_symmetry
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is S-duality (strong ↔
     weak coupling). -/
-theorem s_duality_is_yin_yang : True := trivial
+-- TODO(claim): s_duality_is_yin_yang
 
 /-- **Theorem**: Mirror symmetry is a SYLVA connection law
     (complex ↔ symplectic geometry). -/
-theorem mirror_is_sylva_connection : True := trivial
+-- TODO(claim): mirror_is_sylva_connection
 
 -- ============================================================================
 -- Section 8: Research Problems

@@ -52,14 +52,14 @@ macro "auto_prove!" : tactic =>
 -- Section 3: Verification Tools
 -- ============================================================================
 
-/-- Verify zero sorry -/
-theorem verify_zero_sorry : True := trivial
+-- TODO(doc): Verify zero sorry
+-- TODO(claim): verify_zero_sorry — was theorem verify_zero_sorry : True := trivial
 
-/-- Verify proof completeness -/
-theorem verify_completeness : True := trivial
+-- TODO(doc): Verify proof completeness
+-- TODO(claim): verify_completeness — was theorem verify_completeness : True := trivial
 
-/-- Verify module consistency -/
-theorem verify_consistency : True := trivial
+-- TODO(doc): Verify module consistency
+-- TODO(claim): verify_consistency — was theorem verify_consistency : True := trivial
 
 -- ============================================================================
 -- Section 4: Statistics Generation

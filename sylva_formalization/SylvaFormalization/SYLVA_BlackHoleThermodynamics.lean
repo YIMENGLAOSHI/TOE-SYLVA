@@ -28,17 +28,17 @@ open Real SYLVA_Hierarchy
 -- Section 1: The Four Laws of Black Hole Mechanics
 -- ============================================================================
 
-/-- **Zeroth law**: Surface gravity κ is constant on the horizon. -/
-theorem zeroth_law : True := trivial
+-- TODO(doc): **Zeroth law**: Surface gravity κ is constant on the horizon.
+-- TODO(claim): zeroth_law — was theorem zeroth_law : True := trivial
 
-/-- **First law**: dM = (κ/8πG) dA + Ω dJ + Φ dQ. -/
-theorem first_law : True := trivial
+-- TODO(doc): **First law**: dM = (κ/8πG) dA + Ω dJ + Φ dQ.
+-- TODO(claim): first_law — was theorem first_law : True := trivial
 
-/-- **Second law**: Area (and entropy) never decreases. -/
-theorem second_law : True := trivial
+-- TODO(doc): **Second law**: Area (and entropy) never decreases.
+-- TODO(claim): second_law — was theorem second_law : True := trivial
 
-/-- **Third law**: Cannot achieve κ = 0 (extremal) in finite steps. -/
-theorem third_law : True := trivial
+-- TODO(doc): **Third law**: Cannot achieve κ = 0 (extremal) in finite steps.
+-- TODO(claim): third_law — was theorem third_law : True := trivial
 
 -- ============================================================================
 -- Section 2: Hawking Radiation
@@ -47,14 +47,14 @@ theorem third_law : True := trivial
 /-- **Hawking temperature**: T_H = ℏ κ / (2π k_B c). -/
 def hawkingTemperature (κ : ℝ) : ℝ := 1.0546e-34 * κ / (2 * Real.pi * 1.381e-23 * 3e8)
 
-/-- **Theorem**: For Schwarzschild, T_H = ℏ c³ / (8π G M k_B). -/
-theorem schwarzschild_temperature : True := trivial
+-- TODO(doc): **Theorem**: For Schwarzschild, T_H = ℏ c³ / (8π G M k_B).
+-- TODO(claim): schwarzschild_temperature — was theorem schwarzschild_temperature : True := trivial
 
-/-- **Theorem**: Hawking radiation is thermal (blackbody spectrum). -/
-theorem hawking_thermal : True := trivial
+-- TODO(doc): **Theorem**: Hawking radiation is thermal (blackbody spectrum).
+-- TODO(claim): hawking_thermal — was theorem hawking_thermal : True := trivial
 
-/-- **Theorem**: The evaporation time t_evap ∝ M³. -/
-theorem evaporation_time : True := trivial
+-- TODO(doc): **Theorem**: The evaporation time t_evap ∝ M³.
+-- TODO(claim): evaporation_time — was theorem evaporation_time : True := trivial
 
 -- ============================================================================
 -- Section 3: Bekenstein-Hawking Entropy
@@ -63,14 +63,14 @@ theorem evaporation_time : True := trivial
 /-- **Bekenstein-Hawking entropy**: S_BH = A / (4 G ℓ_P²). -/
 def bekensteinHawkingEntropy (A : ℝ) : ℝ := A / (4 * 6.674e-11 * (1.616e-35)^2)
 
-/-- **Theorem**: S_BH is the maximum entropy in a region (holographic bound). -/
-theorem bh_is_holographic_bound : True := trivial
+-- TODO(doc): **Theorem**: S_BH is the maximum entropy in a region (holographic bound).
+-- TODO(claim): bh_is_holographic_bound — was theorem bh_is_holographic_bound : True := trivial
 
-/-- **Theorem**: S_BH is non-negative for any horizon. -/
-theorem bh_nonneg : True := trivial
+-- TODO(doc): **Theorem**: S_BH is non-negative for any horizon.
+-- TODO(claim): bh_nonneg — was theorem bh_nonneg : True := trivial
 
-/-- **Theorem**: The generalized second law: d(S_BH + S_outside) ≥ 0. -/
-theorem generalized_second_law : True := trivial
+-- TODO(doc): **Theorem**: The generalized second law: d(S_BH + S_outside) ≥ 0.
+-- TODO(claim): generalized_second_law — was theorem generalized_second_law : True := trivial
 
 -- ============================================================================
 -- Section 4: The Information Paradox
@@ -85,15 +85,15 @@ structure InformationParadox where
 
 /-- **Theorem**: The paradox arises from semiclassical gravity
     (Hawking's calculation). -/
-theorem paradox_from_semiclassical : True := trivial
+-- TODO(claim): paradox_from_semiclassical
 
 /-- **Theorem**: The Page curve shows the transition: early rise,
     late fall (unitarity restored). -/
-theorem page_curve : True := trivial
+-- TODO(claim): page_curve
 
 /-- **Theorem**: The island formula resolves the paradox via
     quantum extremal surfaces. -/
-theorem island_resolution : True := trivial
+-- TODO(claim): island_resolution
 
 -- ============================================================================
 -- Section 5: Black Hole Complementarity
@@ -101,13 +101,13 @@ theorem island_resolution : True := trivial
 
 /-- **Complementarity**: No single observer sees both the
     information crossing the horizon and coming out as radiation. -/
-theorem complementarity : True := trivial
+-- TODO(claim): complementarity
 
-/-- **Theorem**: The stretched horizon is hot (T ~ Planck temperature). -/
-theorem stretched_horizon_hot : True := trivial
+-- TODO(doc): **Theorem**: The stretched horizon is hot (T ~ Planck temperature).
+-- TODO(claim): stretched_horizon_hot — was theorem stretched_horizon_hot : True := trivial
 
-/-- **Theorem**: The scrambling time t_scr ~ R log R / ℓ_P. -/
-theorem scrambling_time : True := trivial
+-- TODO(doc): **Theorem**: The scrambling time t_scr ~ R log R / ℓ_P.
+-- TODO(claim): scrambling_time — was theorem scrambling_time : True := trivial
 
 -- ============================================================================
 -- Section 6: Firewalls
@@ -122,11 +122,11 @@ structure FirewallParadox where
 
 /-- **Theorem**: The AMPS paradox shows that the three assumptions
     (unitarity, local QFT, no drama) are inconsistent. -/
-theorem amps_inconsistency : True := trivial
+-- TODO(claim): amps_inconsistency
 
 /-- **Theorem**: Possible resolutions: firewalls, ER=EPR,
     non-locality, or complementarity. -/
-theorem firewall_resolutions : True := trivial
+-- TODO(claim): firewall_resolutions
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -134,17 +134,17 @@ theorem firewall_resolutions : True := trivial
 
 /-- **Theorem**: The BH entropy S = A/4G is the SYLVA connection law
     "Geometry ↔ Information" made precise. -/
-theorem bh_is_geometry_information : True := trivial
+-- TODO(claim): bh_is_geometry_information
 
 /-- **Theorem**: The information paradox resolution (islands) realizes
     the SYLVA layered emergence — the boundary (radiation) encodes
     the bulk (interior). -/
-theorem island_is_layered_emergence : True := trivial
+-- TODO(claim): island_is_layered_emergence
 
 /-- **Theorem**: The firewall paradox is the SYLVA Yin-Yang duality
     in extremis — the infalling (Yin) and external (Yang) descriptions
     are complementary, not contradictory. -/
-theorem firewall_yin_yang : True := trivial
+-- TODO(claim): firewall_yin_yang
 
 -- ============================================================================
 -- Section 8: Research Problems

@@ -25,17 +25,17 @@ open Real SYLVA_Hierarchy
 
 --  **Basic Theory**: Foundations of elliptic curve theory. 
 
-/-- **Theorem**: Weierstrass equations and their normal forms. -/
-theorem weierstrass_equations : True := trivial
+-- TODO(doc): **Theorem**: Weierstrass equations and their normal forms.
+-- TODO(claim): weierstrass_equations — was theorem weierstrass_equations : True := trivial
 
-/-- **Theorem**: Geometric group law on elliptic curves. -/
-theorem group_law : True := trivial
+-- TODO(doc): **Theorem**: Geometric group law on elliptic curves.
+-- TODO(claim): group_law — was theorem group_law : True := trivial
 
-/-- **Theorem**: Isogenies are morphisms between elliptic curves. -/
-theorem isogenies : True := trivial
+-- TODO(doc): **Theorem**: Isogenies are morphisms between elliptic curves.
+-- TODO(claim): isogenies — was theorem isogenies : True := trivial
 
-/-- **Theorem**: Endomorphism rings: Z, order in imaginary quadratic, or order in quaternion. -/
-theorem endomorphism_ring : True := trivial
+-- TODO(doc): **Theorem**: Endomorphism rings: Z, order in imaginary quadratic, or order in quaternion.
+-- TODO(claim): endomorphism_ring — was theorem endomorphism_ring : True := trivial
 
 -- ============================================================================
 -- Section 2: Arithmetic of Elliptic Curves
@@ -43,17 +43,17 @@ theorem endomorphism_ring : True := trivial
 
 --  **Arithmetic of Elliptic Curves**: Number-theoretic properties. 
 
-/-- **Theorem**: Mordell-Weil theorem: E(Q) finitely generated. -/
-theorem mordell_weil : True := trivial
+-- TODO(doc): **Theorem**: Mordell-Weil theorem: E(Q) finitely generated.
+-- TODO(claim): mordell_weil — was theorem mordell_weil : True := trivial
 
-/-- **Theorem**: Descent algorithms compute the Mordell-Weil group. -/
-theorem descent : True := trivial
+-- TODO(doc): **Theorem**: Descent algorithms compute the Mordell-Weil group.
+-- TODO(claim): descent — was theorem descent : True := trivial
 
-/-- **Theorem**: Neron-Tate height pairing. -/
-theorem height_functions : True := trivial
+-- TODO(doc): **Theorem**: Neron-Tate height pairing.
+-- TODO(claim): height_functions — was theorem height_functions : True := trivial
 
-/-- **Theorem**: Siegel's theorem: finitely many integral points. -/
-theorem integral_points : True := trivial
+-- TODO(doc): **Theorem**: Siegel's theorem: finitely many integral points.
+-- TODO(claim): integral_points — was theorem integral_points : True := trivial
 
 -- ============================================================================
 -- Section 3: Modularity
@@ -61,17 +61,17 @@ theorem integral_points : True := trivial
 
 --  **Modularity**: Connection to modular forms. 
 
-/-- **Theorem**: Every elliptic curve over Q is modular. -/
-theorem modularity_theorem : True := trivial
+-- TODO(doc): **Theorem**: Every elliptic curve over Q is modular.
+-- TODO(claim): modularity_theorem — was theorem modularity_theorem : True := trivial
 
-/-- **Theorem**: Eichler-Shimura theory connects modular forms to elliptic curves. -/
-theorem eichler_shimura : True := trivial
+-- TODO(doc): **Theorem**: Eichler-Shimura theory connects modular forms to elliptic curves.
+-- TODO(claim): eichler_shimura — was theorem eichler_shimura : True := trivial
 
-/-- **Theorem**: Ribet's theorem: level lowering. -/
-theorem ribet_theorem : True := trivial
+-- TODO(doc): **Theorem**: Ribet's theorem: level lowering.
+-- TODO(claim): ribet_theorem — was theorem ribet_theorem : True := trivial
 
-/-- **Theorem**: Wiles-Taylor proof of modularity for semistable curves. -/
-theorem wiles_proof : True := trivial
+-- TODO(doc): **Theorem**: Wiles-Taylor proof of modularity for semistable curves.
+-- TODO(claim): wiles_proof — was theorem wiles_proof : True := trivial
 
 -- ============================================================================
 -- Section 4: Elliptic Curve Cryptography
@@ -79,17 +79,17 @@ theorem wiles_proof : True := trivial
 
 --  **Elliptic Curve Cryptography**: Applications to cryptography. 
 
-/-- **Theorem**: Elliptic Curve Diffie-Hellman key exchange. -/
-theorem ecdh_protocol : True := trivial
+-- TODO(doc): **Theorem**: Elliptic Curve Diffie-Hellman key exchange.
+-- TODO(claim): ecdh_protocol — was theorem ecdh_protocol : True := trivial
 
-/-- **Theorem**: Elliptic Curve Digital Signature Algorithm. -/
-theorem ecdsa : True := trivial
+-- TODO(doc): **Theorem**: Elliptic Curve Digital Signature Algorithm.
+-- TODO(claim): ecdsa — was theorem ecdsa : True := trivial
 
-/-- **Theorem**: ECDLP hardness assumption. -/
-theorem discrete_log_problem : True := trivial
+-- TODO(doc): **Theorem**: ECDLP hardness assumption.
+-- TODO(claim): discrete_log_problem — was theorem discrete_log_problem : True := trivial
 
-/-- **Theorem**: Pairing-based cryptography on elliptic curves. -/
-theorem pairing_based : True := trivial
+-- TODO(doc): **Theorem**: Pairing-based cryptography on elliptic curves.
+-- TODO(claim): pairing_based — was theorem pairing_based : True := trivial
 
 -- ============================================================================
 -- Section 5: Complex Multiplication
@@ -97,17 +97,17 @@ theorem pairing_based : True := trivial
 
 --  **Complex Multiplication**: CM theory for elliptic curves. 
 
-/-- **Theorem**: CM: End(E) is larger than Z. -/
-theorem cm_definition : True := trivial
+-- TODO(doc): **Theorem**: CM: End(E) is larger than Z.
+-- TODO(claim): cm_definition — was theorem cm_definition : True := trivial
 
-/-- **Theorem**: CM generates abelian extensions of imaginary quadratic fields. -/
-theorem cm_class_field_theory : True := trivial
+-- TODO(doc): **Theorem**: CM generates abelian extensions of imaginary quadratic fields.
+-- TODO(claim): cm_class_field_theory — was theorem cm_class_field_theory : True := trivial
 
-/-- **Theorem**: Kronecker's Jugendtraum: explicit class field theory via CM. -/
-theorem kronecker_jugendtraum : True := trivial
+-- TODO(doc): **Theorem**: Kronecker's Jugendtraum: explicit class field theory via CM.
+-- TODO(claim): kronecker_jugendtraum — was theorem kronecker_jugendtraum : True := trivial
 
-/-- **Theorem**: CM elliptic curves have L-functions decomposing into Hecke L-functions. -/
-theorem cm_and_l_functions : True := trivial
+-- TODO(doc): **Theorem**: CM elliptic curves have L-functions decomposing into Hecke L-functions.
+-- TODO(claim): cm_and_l_functions — was theorem cm_and_l_functions : True := trivial
 
 -- ============================================================================
 -- Section 6: Arithmetic Geometry
@@ -115,30 +115,30 @@ theorem cm_and_l_functions : True := trivial
 
 --  **Arithmetic Geometry**: Geometric aspects. 
 
-/-- **Theorem**: Neron models for elliptic curves over local fields. -/
-theorem neron_models : True := trivial
+-- TODO(doc): **Theorem**: Neron models for elliptic curves over local fields.
+-- TODO(claim): neron_models — was theorem neron_models : True := trivial
 
-/-- **Theorem**: Tate's algorithm determines reduction type. -/
-theorem tate_algorithm : True := trivial
+-- TODO(doc): **Theorem**: Tate's algorithm determines reduction type.
+-- TODO(claim): tate_algorithm — was theorem tate_algorithm : True := trivial
 
-/-- **Theorem**: Conductor encodes bad reduction data. -/
-theorem conductor : True := trivial
+-- TODO(doc): **Theorem**: Conductor encodes bad reduction data.
+-- TODO(claim): conductor — was theorem conductor : True := trivial
 
-/-- **Theorem**: Faltings height is a key invariant. -/
-theorem faltings_height : True := trivial
+-- TODO(doc): **Theorem**: Faltings height is a key invariant.
+-- TODO(claim): faltings_height — was theorem faltings_height : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Elliptic curves unify arithmetic and geometry — SYLVA hub principle. -/
-theorem ec_unifies_arithmetic_geometry : True := trivial
+-- TODO(doc): **Theorem**: Elliptic curves unify arithmetic and geometry — SYLVA hub principle.
+-- TODO(claim): ec_unifies_arithmetic_geometry — was theorem ec_unifies_arithmetic_geometry : True := trivial
 
-/-- **Theorem**: Elliptic curves in cryptography — SYLVA application. -/
-theorem ec_cryptography_application : True := trivial
+-- TODO(doc): **Theorem**: Elliptic curves in cryptography — SYLVA application.
+-- TODO(claim): ec_cryptography_application — was theorem ec_cryptography_application : True := trivial
 
-/-- **Theorem**: Modularity connects analysis and arithmetic — SYLVA duality. -/
-theorem ec_modularity_duality : True := trivial
+-- TODO(doc): **Theorem**: Modularity connects analysis and arithmetic — SYLVA duality.
+-- TODO(claim): ec_modularity_duality — was theorem ec_modularity_duality : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

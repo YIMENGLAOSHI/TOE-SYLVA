@@ -25,11 +25,11 @@ open Real SYLVA_Hierarchy
 
 --  **3-Manifold Topology**: 3-manifold topology includes the geometrization theorem: every closed 3-manifold decomposes into geometric pieces. 
 
-/-- **Theorem**: Every closed 3-manifold decomposes into 8 geometric pieces. -/
-theorem geometrization_theorem : True := trivial
+-- TODO(doc): **Theorem**: Every closed 3-manifold decomposes into 8 geometric pieces.
+-- TODO(claim): geometrization_theorem — was theorem geometrization_theorem : True := trivial
 
-/-- **Theorem**: Simply connected closed 3-manifold is homeomorphic to S^3. -/
-theorem poincare_conjecture : True := trivial
+-- TODO(doc): **Theorem**: Simply connected closed 3-manifold is homeomorphic to S^3.
+-- TODO(claim): poincare_conjecture — was theorem poincare_conjecture : True := trivial
 
 -- ============================================================================
 -- Section 2: Geometrization Theorem
@@ -37,11 +37,11 @@ theorem poincare_conjecture : True := trivial
 
 --  **Geometrization Theorem**: Thurston's geometrization theorem classifies 3-manifolds into 8 geometric types, including hyperbolic geometry for most. 
 
-/-- **Theorem**: Most 3-manifolds admit hyperbolic geometry. -/
-theorem hyperbolic_most_3manifolds : True := trivial
+-- TODO(doc): **Theorem**: Most 3-manifolds admit hyperbolic geometry.
+-- TODO(claim): hyperbolic_most_3manifolds — was theorem hyperbolic_most_3manifolds : True := trivial
 
-/-- **Theorem**: There exist exotic R^4 (uncountably many). -/
-theorem exotic_r4_exists : True := trivial
+-- TODO(doc): **Theorem**: There exist exotic R^4 (uncountably many).
+-- TODO(claim): exotic_r4_exists — was theorem exotic_r4_exists : True := trivial
 
 -- ============================================================================
 -- Section 3: Poincaré Conjecture
@@ -49,11 +49,11 @@ theorem exotic_r4_exists : True := trivial
 
 --  **Poincaré Conjecture**: The Poincaré conjecture (proved by Perelman) states that a simply connected closed 3-manifold is homeomorphic to S^3. 
 
-/-- **Theorem**: Two surgery diagrams give the same 3-manifold iff related by Kirby moves. -/
-theorem kirby_calculus_theorem : True := trivial
+-- TODO(doc): **Theorem**: Two surgery diagrams give the same 3-manifold iff related by Kirby moves.
+-- TODO(claim): kirby_calculus_theorem — was theorem kirby_calculus_theorem : True := trivial
 
-/-- **Theorem**: Simply connected topological 4-manifolds classified by intersection form. -/
-theorem freedman_classification : True := trivial
+-- TODO(doc): **Theorem**: Simply connected topological 4-manifolds classified by intersection form.
+-- TODO(claim): freedman_classification — was theorem freedman_classification : True := trivial
 
 -- ============================================================================
 -- Section 4: 4-Manifold Theory
@@ -61,11 +61,11 @@ theorem freedman_classification : True := trivial
 
 --  **4-Manifold Theory**: 4-manifold theory has exotic phenomena: exotic R^4, Donaldson invariants, and Seiberg-Witten invariants. 
 
-/-- **Theorem**: If smooth 4-manifold has definite intersection form, it's diagonalizable. -/
-theorem donaldson_diagonalizable : True := trivial
+-- TODO(doc): **Theorem**: If smooth 4-manifold has definite intersection form, it's diagonalizable.
+-- TODO(claim): donaldson_diagonalizable — was theorem donaldson_diagonalizable : True := trivial
 
-/-- **Theorem**: Seiberg-Witten invariant distinguishes smooth structures. -/
-theorem seiberg_witten_invariant : True := trivial
+-- TODO(doc): **Theorem**: Seiberg-Witten invariant distinguishes smooth structures.
+-- TODO(claim): seiberg_witten_invariant — was theorem seiberg_witten_invariant : True := trivial
 
 -- ============================================================================
 -- Section 5: Kirby Calculus
@@ -73,8 +73,8 @@ theorem seiberg_witten_invariant : True := trivial
 
 --  **Kirby Calculus**: Kirby calculus manipulates surgery diagrams of 3- and 4-manifolds via Kirby moves, providing a combinatorial framework. 
 
-/-- **Theorem**: Thom conjecture: algebraic curves minimize genus in CP^2. -/
-theorem thom_conjecture : True := trivial
+-- TODO(doc): **Theorem**: Thom conjecture: algebraic curves minimize genus in CP^2.
+-- TODO(claim): thom_conjecture — was theorem thom_conjecture : True := trivial
 
 -- ============================================================================
 -- Section 6: Freedman's Theorem
@@ -82,8 +82,8 @@ theorem thom_conjecture : True := trivial
 
 --  **Freedman's Theorem**: Freedman classified simply connected topological 4-manifolds using the intersection form and Kirby-Siebenmann invariant. 
 
-/-- **Theorem**: Diff(S^3) deformation retracts to SO(4) (Hatcher). -/
-theorem smale_conjecture_3sphere : True := trivial
+-- TODO(doc): **Theorem**: Diff(S^3) deformation retracts to SO(4) (Hatcher).
+-- TODO(claim): smale_conjecture_3sphere — was theorem smale_conjecture_3sphere : True := trivial
 
 -- ============================================================================
 -- Section 7: Donaldson and Seiberg-Witten
@@ -91,8 +91,8 @@ theorem smale_conjecture_3sphere : True := trivial
 
 --  **Donaldson and Seiberg-Witten**: Donaldson and Seiberg-Witten invariants distinguish smooth structures on 4-manifolds, detecting exotic smoothness. 
 
-/-- **Theorem**: Loop theorem: nontrivial π_1 injection gives embedded disk. -/
-theorem loop_theorem : True := trivial
+-- TODO(doc): **Theorem**: Loop theorem: nontrivial π_1 injection gives embedded disk.
+-- TODO(claim): loop_theorem — was theorem loop_theorem : True := trivial
 
 -- ============================================================================
 -- Section 8: SYLVA Low-Dimensional Topology
@@ -100,21 +100,21 @@ theorem loop_theorem : True := trivial
 
 --  **SYLVA Low-Dimensional Topology**: The SYLVA topology principle is richest in dimensions 3 and 4, where geometry and topology deeply interact. 
 
-/-- **Theorem**: Sphere theorem: nontrivial π_2 gives embedded sphere. -/
-theorem sphere_theorem : True := trivial
+-- TODO(doc): **Theorem**: Sphere theorem: nontrivial π_2 gives embedded sphere.
+-- TODO(claim): sphere_theorem — was theorem sphere_theorem : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA Topology: 3- and 4-manifolds are fundamental. -/
-theorem sylva_topology_3_4_manifolds : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Topology: 3- and 4-manifolds are fundamental.
+-- TODO(claim): sylva_topology_3_4_manifolds — was theorem sylva_topology_3_4_manifolds : True := trivial
 
-/-- **Theorem**: SYLVA Geometry: geometrization unifies 3-manifold geometry. -/
-theorem sylva_geometry_geometrization : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Geometry: geometrization unifies 3-manifold geometry.
+-- TODO(claim): sylva_geometry_geometrization — was theorem sylva_geometry_geometrization : True := trivial
 
-/-- **Theorem**: SYLVA Duality: smooth vs topological structures in 4D. -/
-theorem sylva_duality_smooth_topological : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Duality: smooth vs topological structures in 4D.
+-- TODO(claim): sylva_duality_smooth_topological — was theorem sylva_duality_smooth_topological : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

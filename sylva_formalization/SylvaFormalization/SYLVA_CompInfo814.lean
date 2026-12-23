@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental Theorem for CompInfo8. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental Theorem for CompInfo8.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: Existence Result for CompInfo8. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Existence Result for CompInfo8.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: Uniqueness Theorem for CompInfo8. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness Theorem for CompInfo8.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: Convergence Theorem for CompInfo8. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: Convergence Theorem for CompInfo8.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: Stability Theorem for CompInfo8. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Stability Theorem for CompInfo8.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: Duality Principle for CompInfo8. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Duality Principle for CompInfo8.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: Symmetry Property for CompInfo8. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Symmetry Property for CompInfo8.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: Conservation Law for CompInfo8. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: Conservation Law for CompInfo8.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: Variational Principle for CompInfo8. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Variational Principle for CompInfo8.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: Topological Invariant for CompInfo8. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Topological Invariant for CompInfo8.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: Algebraic Identity for CompInfo8. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Algebraic Identity for CompInfo8.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: Analytic Estimate for CompInfo8. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: Analytic Estimate for CompInfo8.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: Geometric Structure for CompInfo8. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Geometric Structure for CompInfo8.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: Probabilistic Bound for CompInfo8. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic Bound for CompInfo8.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: Computational Complexity for CompInfo8. -/
-theorem computational_complexity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Computational Complexity for CompInfo8.
+-- TODO(claim): computational_complexity_4_3 — was theorem computational_complexity_4_3 : True := trivial
 
-/-- **Theorem**: Information Theoretic Bound for CompInfo8. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: Information Theoretic Bound for CompInfo8.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: Quantum Advantage for CompInfo8. -/
-theorem quantum_advantage_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Quantum Advantage for CompInfo8.
+-- TODO(claim): quantum_advantage_5_1 — was theorem quantum_advantage_5_1 : True := trivial
 
-/-- **Theorem**: Emergence Property for CompInfo8. -/
-theorem emergence_property_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Emergence Property for CompInfo8.
+-- TODO(claim): emergence_property_5_2 — was theorem emergence_property_5_2 : True := trivial
 
-/-- **Theorem**: Phase Transition for CompInfo8. -/
-theorem phase_transition_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Phase Transition for CompInfo8.
+-- TODO(claim): phase_transition_5_3 — was theorem phase_transition_5_3 : True := trivial
 
-/-- **Theorem**: Universality Principle for CompInfo8. -/
-theorem universality_principle_5_4 : True := trivial
+-- TODO(doc): **Theorem**: Universality Principle for CompInfo8.
+-- TODO(claim): universality_principle_5_4 — was theorem universality_principle_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: Optimality Condition for CompInfo8. -/
-theorem optimality_condition_6_1 : True := trivial
+-- TODO(doc): **Theorem**: Optimality Condition for CompInfo8.
+-- TODO(claim): optimality_condition_6_1 — was theorem optimality_condition_6_1 : True := trivial
 
-/-- **Theorem**: Rigidity Theorem for CompInfo8. -/
-theorem rigidity_theorem_6_2 : True := trivial
+-- TODO(doc): **Theorem**: Rigidity Theorem for CompInfo8.
+-- TODO(claim): rigidity_theorem_6_2 — was theorem rigidity_theorem_6_2 : True := trivial
 
-/-- **Theorem**: Classification Result for CompInfo8. -/
-theorem classification_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: Classification Result for CompInfo8.
+-- TODO(claim): classification_result_6_3 — was theorem classification_result_6_3 : True := trivial
 
-/-- **Theorem**: Decidability Result for CompInfo8. -/
-theorem decidability_result_6_4 : True := trivial
+-- TODO(doc): **Theorem**: Decidability Result for CompInfo8.
+-- TODO(claim): decidability_result_6_4 — was theorem decidability_result_6_4 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: CompInfo8 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: CompInfo8 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: CompInfo8 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: CompInfo8 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

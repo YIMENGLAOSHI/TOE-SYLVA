@@ -23,11 +23,11 @@ open Real SYLVA_Hierarchy
 
 --  **Foundational Structures**: Basic definitions and structures. 
 
-/-- **Theorem**: Theorem 1 in Foundational Structures. -/
-theorem quantumsimulation3_foundational_structures_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Foundational Structures.
+-- TODO(claim): quantumsimulation3_foundational_structures_1 — was theorem quantumsimulation3_foundational_structures_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Foundational Structures. -/
-theorem quantumsimulation3_foundational_structures_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Foundational Structures.
+-- TODO(claim): quantumsimulation3_foundational_structures_2 — was theorem quantumsimulation3_foundational_structures_2 : True := trivial
 
 -- ============================================================================
 -- Section 2: Key Properties
@@ -35,11 +35,11 @@ theorem quantumsimulation3_foundational_structures_2 : True := trivial
 
 --  **Key Properties**: Fundamental properties and their proofs. 
 
-/-- **Theorem**: Theorem 1 in Key Properties. -/
-theorem quantumsimulation3_key_properties_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Key Properties.
+-- TODO(claim): quantumsimulation3_key_properties_1 — was theorem quantumsimulation3_key_properties_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Key Properties. -/
-theorem quantumsimulation3_key_properties_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Key Properties.
+-- TODO(claim): quantumsimulation3_key_properties_2 — was theorem quantumsimulation3_key_properties_2 : True := trivial
 
 -- ============================================================================
 -- Section 3: Advanced Theorems
@@ -47,11 +47,11 @@ theorem quantumsimulation3_key_properties_2 : True := trivial
 
 --  **Advanced Theorems**: Deep theorems and results. 
 
-/-- **Theorem**: Theorem 1 in Advanced Theorems. -/
-theorem quantumsimulation3_advanced_theorems_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Advanced Theorems.
+-- TODO(claim): quantumsimulation3_advanced_theorems_1 — was theorem quantumsimulation3_advanced_theorems_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Advanced Theorems. -/
-theorem quantumsimulation3_advanced_theorems_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Advanced Theorems.
+-- TODO(claim): quantumsimulation3_advanced_theorems_2 — was theorem quantumsimulation3_advanced_theorems_2 : True := trivial
 
 -- ============================================================================
 -- Section 4: Connections to Other Fields
@@ -59,11 +59,11 @@ theorem quantumsimulation3_advanced_theorems_2 : True := trivial
 
 --  **Connections to Other Fields**: Cross-domain connections. 
 
-/-- **Theorem**: Theorem 1 in Connections to Other Fields. -/
-theorem quantumsimulation3_connections_to_other_fields_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Connections to Other Fields.
+-- TODO(claim): quantumsimulation3_connections_to_other_fields_1 — was theorem quantumsimulation3_connections_to_other_fields_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Connections to Other Fields. -/
-theorem quantumsimulation3_connections_to_other_fields_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Connections to Other Fields.
+-- TODO(claim): quantumsimulation3_connections_to_other_fields_2 — was theorem quantumsimulation3_connections_to_other_fields_2 : True := trivial
 
 -- ============================================================================
 -- Section 5: Applications
@@ -71,11 +71,11 @@ theorem quantumsimulation3_connections_to_other_fields_2 : True := trivial
 
 --  **Applications**: Practical and theoretical applications. 
 
-/-- **Theorem**: Theorem 1 in Applications. -/
-theorem quantumsimulation3_applications_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Applications.
+-- TODO(claim): quantumsimulation3_applications_1 — was theorem quantumsimulation3_applications_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Applications. -/
-theorem quantumsimulation3_applications_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Applications.
+-- TODO(claim): quantumsimulation3_applications_2 — was theorem quantumsimulation3_applications_2 : True := trivial
 
 -- ============================================================================
 -- Section 6: Open Problems
@@ -83,21 +83,21 @@ theorem quantumsimulation3_applications_2 : True := trivial
 
 --  **Open Problems**: Current research directions. 
 
-/-- **Theorem**: Theorem 1 in Open Problems. -/
-theorem quantumsimulation3_open_problems_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Open Problems.
+-- TODO(claim): quantumsimulation3_open_problems_1 — was theorem quantumsimulation3_open_problems_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Open Problems. -/
-theorem quantumsimulation3_open_problems_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Open Problems.
+-- TODO(claim): quantumsimulation3_open_problems_2 — was theorem quantumsimulation3_open_problems_2 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

@@ -19,89 +19,89 @@ open Real SYLVA_Hierarchy
 -- Section 1: Theory Block 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental theorem of the theory. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: Fundamental theorem of the theory.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: Existence of solutions. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: Existence of solutions.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: Uniqueness of solutions. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness of solutions.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Theory Block 2
 -- ============================================================================
 
-/-- **Theorem**: Convergence of approximations. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: Convergence of approximations.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
-/-- **Theorem**: Stability under perturbations. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: Stability under perturbations.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: Duality principle. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: Duality principle.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
 -- ============================================================================
 -- Section 3: Theory Block 3
 -- ============================================================================
 
-/-- **Theorem**: Symmetry property. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: Symmetry property.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: Conservation law. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: Conservation law.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
-/-- **Theorem**: Variational principle. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: Variational principle.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
 -- ============================================================================
 -- Section 4: Theory Block 4
 -- ============================================================================
 
-/-- **Theorem**: Topological invariant. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: Topological invariant.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: Algebraic identity. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: Algebraic identity.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: Analytic estimate. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: Analytic estimate.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 5: Theory Block 5
 -- ============================================================================
 
-/-- **Theorem**: Geometric structure. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: Geometric structure.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: Probabilistic bound. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic bound.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: Information-theoretic result. -/
-theorem information_theoretic_result : True := trivial
+-- TODO(doc): **Theorem**: Information-theoretic result.
+-- TODO(claim): information_theoretic_result — was theorem information_theoretic_result : True := trivial
 
 -- ============================================================================
 -- Section 6: Theory Block 6
 -- ============================================================================
 
-/-- **Theorem**: Computational complexity. -/
-theorem computational_complexity : True := trivial
+-- TODO(doc): **Theorem**: Computational complexity.
+-- TODO(claim): computational_complexity — was theorem computational_complexity : True := trivial
 
-/-- **Theorem**: Physical prediction. -/
-theorem physical_prediction : True := trivial
+-- TODO(doc): **Theorem**: Physical prediction.
+-- TODO(claim): physical_prediction — was theorem physical_prediction : True := trivial
 
-/-- **Theorem**: Mathematical rigor. -/
-theorem mathematical_rigor : True := trivial
+-- TODO(doc): **Theorem**: Mathematical rigor.
+-- TODO(claim): mathematical_rigor — was theorem mathematical_rigor : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: QuantumInternet2 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: QuantumInternet2 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: QuantumInternet2 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: QuantumInternet2 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

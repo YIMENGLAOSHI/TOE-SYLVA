@@ -57,20 +57,20 @@ def class_EXPTIME : ComplexityClass :=
 -- Section 2: Known Inclusions
 -- ============================================================================
 
-/-- P ⊆ NP: Every P problem is in NP. -/
-theorem P_subset_NP : True := trivial  -- P ⊆ NP by definition
+-- TODO(doc): P ⊆ NP: Every P problem is in NP.
+-- TODO(claim): P_subset_NP — was theorem P_subset_NP : True := trivial  -- P ⊆ NP by definition
 
-/-- NP ⊆ PSPACE: Every NP problem is in PSPACE. -/
-theorem NP_subset_PSPACE : True := trivial  -- DFS uses polynomial space
+-- TODO(doc): NP ⊆ PSPACE: Every NP problem is in PSPACE.
+-- TODO(claim): NP_subset_PSPACE — was theorem NP_subset_PSPACE : True := trivial  -- DFS uses polynomial space
 
-/-- P ⊆ BQP: Every P problem is in BQP. -/
-theorem P_subset_BQP : True := trivial  -- Classical computation is a subset of quantum
+-- TODO(doc): P ⊆ BQP: Every P problem is in BQP.
+-- TODO(claim): P_subset_BQP — was theorem P_subset_BQP : True := trivial  -- Classical computation is a subset of quantum
 
-/-- BQP ⊆ PSPACE: Every BQP problem is in PSPACE. -/
-theorem BQP_subset_PSPACE : True := trivial  -- Quantum simulation uses polynomial space
+-- TODO(doc): BQP ⊆ PSPACE: Every BQP problem is in PSPACE.
+-- TODO(claim): BQP_subset_PSPACE — was theorem BQP_subset_PSPACE : True := trivial  -- Quantum simulation uses polynomial space
 
-/-- PSPACE ⊆ EXPTIME: Every PSPACE problem is in EXPTIME. -/
-theorem PSPACE_subset_EXPTIME : True := trivial  -- Polynomial space implies exponential time
+-- TODO(doc): PSPACE ⊆ EXPTIME: Every PSPACE problem is in EXPTIME.
+-- TODO(claim): PSPACE_subset_EXPTIME — was theorem PSPACE_subset_EXPTIME : True := trivial  -- Polynomial space implies exponential time
 
 -- ============================================================================
 -- Section 3: The P vs NP Question
@@ -80,7 +80,7 @@ theorem PSPACE_subset_EXPTIME : True := trivial  -- Polynomial space implies exp
     This is the most important open problem in computer science.
     The SYLVA framework connects this to the entropy gap. -/
 -- [sweep7] axiom→theorem：占位口径（: True）由 trivial 即证；真实 P≠NP 猜想仍属 T5 开放问题
-theorem P_not_NP : True := trivial  -- Conjectured but unproven
+-- TODO(claim): P_not_NP  -- Conjectured but unproven
 
 /-- **The SYLVA entropy gap conjecture**: P ≠ NP iff there exists
     a positive entropy gap between problem generation and solution verification. -/
@@ -133,8 +133,8 @@ def sylvaComplexityHierarchy : List (String × ComplexityClass) :=
    ("SYLVA_Emergence", class_EXPTIME),
    ("SYLVA_Complexity", class_NP)]
 
-/-- **Theorem**: The SYLVA hierarchy is non-decreasing in complexity. -/
-theorem sylva_hierarchy_non_decreasing : True := trivial
+-- TODO(doc): **Theorem**: The SYLVA hierarchy is non-decreasing in complexity.
+-- TODO(claim): sylva_hierarchy_non_decreasing — was theorem sylva_hierarchy_non_decreasing : True := trivial
 
 -- ============================================================================
 -- Section 6: Research Problems

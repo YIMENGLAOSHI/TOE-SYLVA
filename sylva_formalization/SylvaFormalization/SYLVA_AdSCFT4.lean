@@ -36,66 +36,66 @@ structure structure_SYLVA_AdSCFT4_3 where
 -- Section 2: Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 1 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 1 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_2_1 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_2_1
 
-/-- **Theorem**: Key theorem 2 in group 1 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 1 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_2_2 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_2_2
 
-/-- **Theorem**: Key theorem 3 in group 1 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 1 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_2_3 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_2_3
 
 -- ============================================================================
 -- Section 3: Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 2 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 2 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_3_1 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_3_1
 
-/-- **Theorem**: Key theorem 2 in group 2 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 2 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_3_2 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_3_2
 
-/-- **Theorem**: Key theorem 3 in group 2 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 2 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_3_3 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_3_3
 
 -- ============================================================================
 -- Section 4: Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 3 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 3 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_4_1 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_4_1
 
-/-- **Theorem**: Key theorem 2 in group 3 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 3 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_4_2 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_4_2
 
-/-- **Theorem**: Key theorem 3 in group 3 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 3 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_4_3 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_4_3
 
 -- ============================================================================
 -- Section 5: Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 4 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 4 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_5_1 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_5_1
 
-/-- **Theorem**: Key theorem 2 in group 4 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 4 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_5_2 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_5_2
 
-/-- **Theorem**: Key theorem 3 in group 4 of AdS/CFT IV. -/
-theorem theorem_SYLVA_AdSCFT4_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 4 of AdS/CFT IV.
+-- TODO(claim): theorem_SYLVA_AdSCFT4_5_3 — was -- TODO(claim): theorem_SYLVA_AdSCFT4_5_3
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for AdS/CFT IV. -/
-theorem sylva_SYLVA_AdSCFT4_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for AdS/CFT IV.
+-- TODO(claim): sylva_SYLVA_AdSCFT4_1 — was -- TODO(claim): sylva_SYLVA_AdSCFT4_1
 
-/-- **Theorem**: SYLVA connection 2 for AdS/CFT IV. -/
-theorem sylva_SYLVA_AdSCFT4_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for AdS/CFT IV.
+-- TODO(claim): sylva_SYLVA_AdSCFT4_2 — was -- TODO(claim): sylva_SYLVA_AdSCFT4_2
 
-/-- **Theorem**: SYLVA connection 3 for AdS/CFT IV. -/
-theorem sylva_SYLVA_AdSCFT4_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for AdS/CFT IV.
+-- TODO(claim): sylva_SYLVA_AdSCFT4_3 — was -- TODO(claim): sylva_SYLVA_AdSCFT4_3
 
 -- ============================================================================
 -- Section 7: Research Problems

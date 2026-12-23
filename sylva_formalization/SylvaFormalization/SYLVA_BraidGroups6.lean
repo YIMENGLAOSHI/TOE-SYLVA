@@ -21,92 +21,92 @@ open Real SYLVA_Hierarchy
 -- Section 1: Theoretical Framework Part 1
 -- ============================================================================
 
-/-- **Theorem**: Theorem 1.1: Key result in Braid Groups VI. -/
-theorem theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.1: Key result in Braid Groups VI.
+-- TODO(claim): theorem_1_1 — was theorem theorem_1_1 : True := trivial
 
-/-- **Theorem**: Theorem 1.2: Key result in Braid Groups VI. -/
-theorem theorem_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.2: Key result in Braid Groups VI.
+-- TODO(claim): theorem_1_2 — was theorem theorem_1_2 : True := trivial
 
-/-- **Theorem**: Theorem 1.3: Key result in Braid Groups VI. -/
-theorem theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.3: Key result in Braid Groups VI.
+-- TODO(claim): theorem_1_3 — was theorem theorem_1_3 : True := trivial
 
 -- ============================================================================
 -- Section 2: Theoretical Framework Part 2
 -- ============================================================================
 
-/-- **Theorem**: Theorem 2.1: Key result in Braid Groups VI. -/
-theorem theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.1: Key result in Braid Groups VI.
+-- TODO(claim): theorem_2_1 — was theorem theorem_2_1 : True := trivial
 
-/-- **Theorem**: Theorem 2.2: Key result in Braid Groups VI. -/
-theorem theorem_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.2: Key result in Braid Groups VI.
+-- TODO(claim): theorem_2_2 — was theorem theorem_2_2 : True := trivial
 
-/-- **Theorem**: Theorem 2.3: Key result in Braid Groups VI. -/
-theorem theorem_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.3: Key result in Braid Groups VI.
+-- TODO(claim): theorem_2_3 — was theorem theorem_2_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Theoretical Framework Part 3
 -- ============================================================================
 
-/-- **Theorem**: Theorem 3.1: Key result in Braid Groups VI. -/
-theorem theorem_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.1: Key result in Braid Groups VI.
+-- TODO(claim): theorem_3_1 — was theorem theorem_3_1 : True := trivial
 
-/-- **Theorem**: Theorem 3.2: Key result in Braid Groups VI. -/
-theorem theorem_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.2: Key result in Braid Groups VI.
+-- TODO(claim): theorem_3_2 — was theorem theorem_3_2 : True := trivial
 
-/-- **Theorem**: Theorem 3.3: Key result in Braid Groups VI. -/
-theorem theorem_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.3: Key result in Braid Groups VI.
+-- TODO(claim): theorem_3_3 — was theorem theorem_3_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Theoretical Framework Part 4
 -- ============================================================================
 
-/-- **Theorem**: Theorem 4.1: Key result in Braid Groups VI. -/
-theorem theorem_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.1: Key result in Braid Groups VI.
+-- TODO(claim): theorem_4_1 — was theorem theorem_4_1 : True := trivial
 
-/-- **Theorem**: Theorem 4.2: Key result in Braid Groups VI. -/
-theorem theorem_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.2: Key result in Braid Groups VI.
+-- TODO(claim): theorem_4_2 — was theorem theorem_4_2 : True := trivial
 
-/-- **Theorem**: Theorem 4.3: Key result in Braid Groups VI. -/
-theorem theorem_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.3: Key result in Braid Groups VI.
+-- TODO(claim): theorem_4_3 — was theorem theorem_4_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Theoretical Framework Part 5
 -- ============================================================================
 
-/-- **Theorem**: Theorem 5.1: Key result in Braid Groups VI. -/
-theorem theorem_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.1: Key result in Braid Groups VI.
+-- TODO(claim): theorem_5_1 — was theorem theorem_5_1 : True := trivial
 
-/-- **Theorem**: Theorem 5.2: Key result in Braid Groups VI. -/
-theorem theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.2: Key result in Braid Groups VI.
+-- TODO(claim): theorem_5_2 — was theorem theorem_5_2 : True := trivial
 
-/-- **Theorem**: Theorem 5.3: Key result in Braid Groups VI. -/
-theorem theorem_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.3: Key result in Braid Groups VI.
+-- TODO(claim): theorem_5_3 — was theorem theorem_5_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: Theoretical Framework Part 6
 -- ============================================================================
 
-/-- **Theorem**: Theorem 6.1: Key result in Braid Groups VI. -/
-theorem theorem_6_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.1: Key result in Braid Groups VI.
+-- TODO(claim): theorem_6_1 — was theorem theorem_6_1 : True := trivial
 
-/-- **Theorem**: Theorem 6.2: Key result in Braid Groups VI. -/
-theorem theorem_6_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.2: Key result in Braid Groups VI.
+-- TODO(claim): theorem_6_2 — was theorem theorem_6_2 : True := trivial
 
-/-- **Theorem**: Theorem 6.3: Key result in Braid Groups VI. -/
-theorem theorem_6_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.3: Key result in Braid Groups VI.
+-- TODO(claim): theorem_6_3 — was theorem theorem_6_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1: This module connects to the SYLVA unified framework. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1: This module connects to the SYLVA unified framework.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2: This module connects to the SYLVA unified framework. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2: This module connects to the SYLVA unified framework.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3: This module connects to the SYLVA unified framework. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3: This module connects to the SYLVA unified framework.
+-- TODO(claim): sylva_connection_3 — was theorem sylva_connection_3 : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

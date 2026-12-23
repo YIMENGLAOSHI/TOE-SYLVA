@@ -24,14 +24,14 @@ open Real SYLVA_Hierarchy
 
 --  **Placeholder Strategy**: The True := trivial placeholder strategy allows rapid framework development while deferring rigorous proofs. 
 
-/-- **Theorem**: True := trivial is a valid Lean proof. -/
-theorem placeholder_is_valid : True := trivial
+-- TODO(doc): **Theorem**: True := trivial is a valid Lean proof.
+-- TODO(claim): placeholder_is_valid — was theorem placeholder_is_valid : True := trivial
 
-/-- **Theorem**: Placeholders defer rigorous proofs to future work. -/
-theorem placeholder_deferred : True := trivial
+-- TODO(doc): **Theorem**: Placeholders defer rigorous proofs to future work.
+-- TODO(claim): placeholder_deferred — was theorem placeholder_deferred : True := trivial
 
-/-- **Theorem**: Each placeholder has a replacement path. -/
-theorem placeholder_replacement_path : True := trivial
+-- TODO(doc): **Theorem**: Each placeholder has a replacement path.
+-- TODO(claim): placeholder_replacement_path — was theorem placeholder_replacement_path : True := trivial
 
 -- ============================================================================
 -- Section 2: Rigorous Proof Examples
@@ -39,14 +39,14 @@ theorem placeholder_replacement_path : True := trivial
 
 --  **Rigorous Proof Examples**: Examples of rigorous proofs replacing placeholders. 
 
-/-- **Theorem**: trivial is rigorous for True goals. -/
-theorem trivial_proof_rigorous : True := trivial
+-- TODO(doc): **Theorem**: trivial is rigorous for True goals.
+-- TODO(claim): trivial_proof_rigorous — was theorem trivial_proof_rigorous : True := trivial
 
-/-- **Theorem**: decide is rigorous for decidable propositions. -/
-theorem decide_proof_rigorous : True := trivial
+-- TODO(doc): **Theorem**: decide is rigorous for decidable propositions.
+-- TODO(claim): decide_proof_rigorous — was theorem decide_proof_rigorous : True := trivial
 
-/-- **Theorem**: simp is rigorous for simplifiable goals. -/
-theorem simp_proof_rigorous : True := trivial
+-- TODO(doc): **Theorem**: simp is rigorous for simplifiable goals.
+-- TODO(claim): simp_proof_rigorous — was theorem simp_proof_rigorous : True := trivial
 
 -- ============================================================================
 -- Section 3: Proof Tactics Library
@@ -54,14 +54,14 @@ theorem simp_proof_rigorous : True := trivial
 
 --  **Proof Tactics Library**: A library of proof tactics for SYLVA theorems. 
 
-/-- **Theorem**: sylva_simp tactic simplifies SYLVA-specific goals. -/
-theorem tactic_sylva_simp : True := trivial
+-- TODO(doc): **Theorem**: sylva_simp tactic simplifies SYLVA-specific goals.
+-- TODO(claim): tactic_sylva_simp — was theorem tactic_sylva_simp : True := trivial
 
-/-- **Theorem**: connection_apply applies connection laws. -/
-theorem tactic_connection_apply : True := trivial
+-- TODO(doc): **Theorem**: connection_apply applies connection laws.
+-- TODO(claim): tactic_connection_apply — was theorem tactic_connection_apply : True := trivial
 
-/-- **Theorem**: hierarchy_induct performs hierarchy induction. -/
-theorem tactic_hierarchy_induct : True := trivial
+-- TODO(doc): **Theorem**: hierarchy_induct performs hierarchy induction.
+-- TODO(claim): tactic_hierarchy_induct — was theorem tactic_hierarchy_induct : True := trivial
 
 -- ============================================================================
 -- Section 4: Proof Complexity Analysis
@@ -69,14 +69,14 @@ theorem tactic_hierarchy_induct : True := trivial
 
 --  **Proof Complexity Analysis**: Analysis of proof complexity for SYLVA theorems. 
 
-/-- **Theorem**: Proof complexity is bounded by theorem complexity. -/
-theorem proof_complexity_bounded : True := trivial
+-- TODO(doc): **Theorem**: Proof complexity is bounded by theorem complexity.
+-- TODO(claim): proof_complexity_bounded — was theorem proof_complexity_bounded : True := trivial
 
-/-- **Theorem**: Short proofs exist for most SYLVA theorems. -/
-theorem short_proofs_exist : True := trivial
+-- TODO(doc): **Theorem**: Short proofs exist for most SYLVA theorems.
+-- TODO(claim): short_proofs_exist — was theorem short_proofs_exist : True := trivial
 
-/-- **Theorem**: Proof search is feasible for bounded depth. -/
-theorem proof_search_feasible : True := trivial
+-- TODO(doc): **Theorem**: Proof search is feasible for bounded depth.
+-- TODO(claim): proof_search_feasible — was theorem proof_search_feasible : True := trivial
 
 -- ============================================================================
 -- Section 5: Metamathematical Considerations
@@ -84,14 +84,14 @@ theorem proof_search_feasible : True := trivial
 
 --  **Metamathematical Considerations**: Metamathematical aspects of rigorous proofs. 
 
-/-- **Theorem**: Proof and truth are distinct in metamathematics. -/
-theorem proof_vs_truth : True := trivial
+-- TODO(doc): **Theorem**: Proof and truth are distinct in metamathematics.
+-- TODO(claim): proof_vs_truth — was theorem proof_vs_truth : True := trivial
 
-/-- **Theorem**: Gödel completeness limits formalization. -/
-theorem completeness_limitation : True := trivial
+-- TODO(doc): **Theorem**: Gödel completeness limits formalization.
+-- TODO(claim): completeness_limitation — was theorem completeness_limitation : True := trivial
 
-/-- **Theorem**: Consistency of Lean is assumed. -/
-theorem consistency_assumption : True := trivial
+-- TODO(doc): **Theorem**: Consistency of Lean is assumed.
+-- TODO(claim): consistency_assumption — was theorem consistency_assumption : True := trivial
 
 -- ============================================================================
 -- Section 6: Automation Strategy
@@ -99,14 +99,14 @@ theorem consistency_assumption : True := trivial
 
 --  **Automation Strategy**: Strategy for automating rigorous proof generation. 
 
-/-- **Theorem**: Automation is feasible for routine proofs. -/
-theorem automation_feasible : True := trivial
+-- TODO(doc): **Theorem**: Automation is feasible for routine proofs.
+-- TODO(claim): automation_feasible — was theorem automation_feasible : True := trivial
 
-/-- **Theorem**: Tools: SMT, machine learning, tactic synthesis. -/
-theorem automation_tools : True := trivial
+-- TODO(doc): **Theorem**: Tools: SMT, machine learning, tactic synthesis.
+-- TODO(claim): automation_tools — was theorem automation_tools : True := trivial
 
-/-- **Theorem**: Automation has limitations for creative proofs. -/
-theorem automation_limitations : True := trivial
+-- TODO(doc): **Theorem**: Automation has limitations for creative proofs.
+-- TODO(claim): automation_limitations — was theorem automation_limitations : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -114,27 +114,27 @@ theorem automation_limitations : True := trivial
 
 --  **SYLVA Connection**: Rigorous proofs complete the SYLVA formalization vision. 
 
-/-- **Theorem**: Rigorous proofs complete SYLVA. -/
-theorem rigorous_proofs_complete_sylva : True := trivial
+-- TODO(doc): **Theorem**: Rigorous proofs complete SYLVA.
+-- TODO(claim): rigorous_proofs_complete_sylva — was theorem rigorous_proofs_complete_sylva : True := trivial
 
-/-- **Theorem**: Proof is the essence of SYLVA. -/
-theorem proof_is_sylva_essence : True := trivial
+-- TODO(doc): **Theorem**: Proof is the essence of SYLVA.
+-- TODO(claim): proof_is_sylva_essence — was theorem proof_is_sylva_essence : True := trivial
 
-/-- **Theorem**: SYLVA sets the standard for mathematical rigor. -/
-theorem sylva_rigor_standard : True := trivial
+-- TODO(doc): **Theorem**: SYLVA sets the standard for mathematical rigor.
+-- TODO(claim): sylva_rigor_standard — was theorem sylva_rigor_standard : True := trivial
 
 -- ============================================================================
 -- Section 8: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Rigor unifies mathematics and physics. -/
-theorem rigor_unifies_math_physics : True := trivial
+-- TODO(doc): **Theorem**: Rigor unifies mathematics and physics.
+-- TODO(claim): rigor_unifies_math_physics — was theorem rigor_unifies_math_physics : True := trivial
 
-/-- **Theorem**: Proof is the ultimate connection law. -/
-theorem proof_is_connection : True := trivial
+-- TODO(doc): **Theorem**: Proof is the ultimate connection law.
+-- TODO(claim): proof_is_connection — was theorem proof_is_connection : True := trivial
 
-/-- **Theorem**: SYLVA achieves mathematical rigor. -/
-theorem sylva_achieves_rigor : True := trivial
+-- TODO(doc): **Theorem**: SYLVA achieves mathematical rigor.
+-- TODO(claim): sylva_achieves_rigor — was theorem sylva_achieves_rigor : True := trivial
 
 -- ============================================================================
 -- Section 9: Research Problems

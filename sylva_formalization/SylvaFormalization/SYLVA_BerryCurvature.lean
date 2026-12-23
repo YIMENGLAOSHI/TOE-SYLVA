@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Berry Curvature Definition**: Field strength of Berry connection. 
 
-/-- **Theorem**: F = ∇×A (Berry curvature). -/
-theorem berry_curvature_def : True := trivial
+-- TODO(doc): **Theorem**: F = ∇×A (Berry curvature).
+-- TODO(claim): berry_curvature_def — was theorem berry_curvature_def : True := trivial
 
-/-- **Theorem**: Berry curvature monopole. -/
-theorem curvature_monopole : True := trivial
+-- TODO(doc): **Theorem**: Berry curvature monopole.
+-- TODO(claim): curvature_monopole — was theorem curvature_monopole : True := trivial
 
-/-- **Theorem**: Chern number = ∫F/2π. -/
-theorem chern_number_curvature : True := trivial
+-- TODO(doc): **Theorem**: Chern number = ∫F/2π.
+-- TODO(claim): chern_number_curvature — was theorem chern_number_curvature : True := trivial
 
 -- ============================================================================
 -- Section 2: Quantum Geometric Tensor
@@ -40,14 +40,14 @@ theorem chern_number_curvature : True := trivial
 
 --  **Quantum Geometric Tensor**: Unifies curvature and metric. 
 
-/-- **Theorem**: Quantum geometric tensor. -/
-theorem qgt_definition : True := trivial
+-- TODO(doc): **Theorem**: Quantum geometric tensor.
+-- TODO(claim): qgt_definition — was theorem qgt_definition : True := trivial
 
-/-- **Theorem**: Quantum metric tensor. -/
-theorem quantum_metric : True := trivial
+-- TODO(doc): **Theorem**: Quantum metric tensor.
+-- TODO(claim): quantum_metric — was theorem quantum_metric : True := trivial
 
-/-- **Theorem**: Curvature-metric relation. -/
-theorem curvature_metric_relation : True := trivial
+-- TODO(doc): **Theorem**: Curvature-metric relation.
+-- TODO(claim): curvature_metric_relation — was theorem curvature_metric_relation : True := trivial
 
 -- ============================================================================
 -- Section 3: Physical Effects
@@ -55,14 +55,14 @@ theorem curvature_metric_relation : True := trivial
 
 --  **Physical Effects**: Observable consequences. 
 
-/-- **Theorem**: Anomalous velocity. -/
-theorem anomalous_velocity_curvature : True := trivial
+-- TODO(doc): **Theorem**: Anomalous velocity.
+-- TODO(claim): anomalous_velocity_curvature — was theorem anomalous_velocity_curvature : True := trivial
 
-/-- **Theorem**: Karplus-Luttinger anomalous Hall. -/
-theorem karplus_luttinger : True := trivial
+-- TODO(doc): **Theorem**: Karplus-Luttinger anomalous Hall.
+-- TODO(claim): karplus_luttinger — was theorem karplus_luttinger : True := trivial
 
-/-- **Theorem**: Orbital magnetization. -/
-theorem orbital_magnetization : True := trivial
+-- TODO(doc): **Theorem**: Orbital magnetization.
+-- TODO(claim): orbital_magnetization — was theorem orbital_magnetization : True := trivial
 
 -- ============================================================================
 -- Section 4: Berry Curvature in Bands
@@ -70,14 +70,14 @@ theorem orbital_magnetization : True := trivial
 
 --  **Berry Curvature in Bands**: Band structure geometry. 
 
-/-- **Theorem**: Berry curvature in band structure. -/
-theorem band_curvature : True := trivial
+-- TODO(doc): **Theorem**: Berry curvature in band structure.
+-- TODO(claim): band_curvature — was theorem band_curvature : True := trivial
 
-/-- **Theorem**: Berry curvature hot spots. -/
-theorem hot_spots : True := trivial
+-- TODO(doc): **Theorem**: Berry curvature hot spots.
+-- TODO(claim): hot_spots — was theorem hot_spots : True := trivial
 
-/-- **Theorem**: Valley Berry curvature. -/
-theorem valley_curvature : True := trivial
+-- TODO(doc): **Theorem**: Valley Berry curvature.
+-- TODO(claim): valley_curvature — was theorem valley_curvature : True := trivial
 
 -- ============================================================================
 -- Section 5: Topological Responses
@@ -85,14 +85,14 @@ theorem valley_curvature : True := trivial
 
 --  **Topological Responses**: Curvature-driven topology. 
 
-/-- **Theorem**: Anomalous Hall from curvature. -/
-theorem ah_effect_curvature : True := trivial
+-- TODO(doc): **Theorem**: Anomalous Hall from curvature.
+-- TODO(claim): ah_effect_curvature — was theorem ah_effect_curvature : True := trivial
 
-/-- **Theorem**: Spin Hall from curvature. -/
-theorem spin_hall_curvature : True := trivial
+-- TODO(doc): **Theorem**: Spin Hall from curvature.
+-- TODO(claim): spin_hall_curvature — was theorem spin_hall_curvature : True := trivial
 
-/-- **Theorem**: Thermal Hall effect. -/
-theorem thermal_hall : True := trivial
+-- TODO(doc): **Theorem**: Thermal Hall effect.
+-- TODO(claim): thermal_hall — was theorem thermal_hall : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem thermal_hall : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Curvature in SYLVA geometry. -/
-theorem curvature_sylva_geometry : True := trivial
+-- TODO(doc): **Theorem**: Curvature in SYLVA geometry.
+-- TODO(claim): curvature_sylva_geometry — was theorem curvature_sylva_geometry : True := trivial
 
-/-- **Theorem**: QGT in SYLVA tensor. -/
-theorem qgt_sylva_tensor : True := trivial
+-- TODO(doc): **Theorem**: QGT in SYLVA tensor.
+-- TODO(claim): qgt_sylva_tensor — was theorem qgt_sylva_tensor : True := trivial
 
-/-- **Theorem**: Topological response in SYLVA. -/
-theorem topological_response_sylva : True := trivial
+-- TODO(doc): **Theorem**: Topological response in SYLVA.
+-- TODO(claim): topological_response_sylva — was theorem topological_response_sylva : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Berry curvature realizes SYLVA geometric structure. -/
-theorem berry_curvature_geometry_sylva : True := trivial
+-- TODO(doc): **Theorem**: Berry curvature realizes SYLVA geometric structure.
+-- TODO(claim): berry_curvature_geometry_sylva — was theorem berry_curvature_geometry_sylva : True := trivial
 
-/-- **Theorem**: Quantum metric embodies SYLVA geometric measurement. -/
-theorem quantum_metric_sylva : True := trivial
+-- TODO(doc): **Theorem**: Quantum metric embodies SYLVA geometric measurement.
+-- TODO(claim): quantum_metric_sylva — was theorem quantum_metric_sylva : True := trivial
 
-/-- **Theorem**: Topological responses manifest SYLVA geometry-physics unity. -/
-theorem topological_response_sylva : True := trivial
+-- TODO(doc): **Theorem**: Topological responses manifest SYLVA geometry-physics unity.
+-- TODO(claim): topological_response_sylva — was theorem topological_response_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

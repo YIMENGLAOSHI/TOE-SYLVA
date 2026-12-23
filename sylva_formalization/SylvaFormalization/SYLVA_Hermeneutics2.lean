@@ -25,11 +25,11 @@ open Real SYLVA_Hierarchy
 structure Hermeneutics2_1 where
   data : Type
 
-/-- **Theorem**: Theorem 1.1 in Hermeneutics II. -/
-theorem theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.1 in Hermeneutics II.
+-- TODO(claim): theorem_1_1 — was theorem theorem_1_1 : True := trivial
 
-/-- **Theorem**: Theorem 1.2 in Hermeneutics II. -/
-theorem theorem_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.2 in Hermeneutics II.
+-- TODO(claim): theorem_1_2 — was theorem theorem_1_2 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Structures
@@ -39,11 +39,11 @@ theorem theorem_1_2 : True := trivial
 structure Hermeneutics2_2 where
   data : Type
 
-/-- **Theorem**: Theorem 2.1 in Hermeneutics II. -/
-theorem theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.1 in Hermeneutics II.
+-- TODO(claim): theorem_2_1 — was theorem theorem_2_1 : True := trivial
 
-/-- **Theorem**: Theorem 2.2 in Hermeneutics II. -/
-theorem theorem_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.2 in Hermeneutics II.
+-- TODO(claim): theorem_2_2 — was theorem theorem_2_2 : True := trivial
 
 -- ============================================================================
 -- Section 3: Key Theorems
@@ -53,11 +53,11 @@ theorem theorem_2_2 : True := trivial
 structure Hermeneutics2_3 where
   data : Type
 
-/-- **Theorem**: Theorem 3.1 in Hermeneutics II. -/
-theorem theorem_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.1 in Hermeneutics II.
+-- TODO(claim): theorem_3_1 — was theorem theorem_3_1 : True := trivial
 
-/-- **Theorem**: Theorem 3.2 in Hermeneutics II. -/
-theorem theorem_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.2 in Hermeneutics II.
+-- TODO(claim): theorem_3_2 — was theorem theorem_3_2 : True := trivial
 
 -- ============================================================================
 -- Section 4: Advanced Properties
@@ -67,11 +67,11 @@ theorem theorem_3_2 : True := trivial
 structure Hermeneutics2_4 where
   data : Type
 
-/-- **Theorem**: Theorem 4.1 in Hermeneutics II. -/
-theorem theorem_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.1 in Hermeneutics II.
+-- TODO(claim): theorem_4_1 — was theorem theorem_4_1 : True := trivial
 
-/-- **Theorem**: Theorem 4.2 in Hermeneutics II. -/
-theorem theorem_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.2 in Hermeneutics II.
+-- TODO(claim): theorem_4_2 — was theorem theorem_4_2 : True := trivial
 
 -- ============================================================================
 -- Section 5: Computational Aspects
@@ -81,11 +81,11 @@ theorem theorem_4_2 : True := trivial
 structure Hermeneutics2_5 where
   data : Type
 
-/-- **Theorem**: Theorem 5.1 in Hermeneutics II. -/
-theorem theorem_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.1 in Hermeneutics II.
+-- TODO(claim): theorem_5_1 — was theorem theorem_5_1 : True := trivial
 
-/-- **Theorem**: Theorem 5.2 in Hermeneutics II. -/
-theorem theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.2 in Hermeneutics II.
+-- TODO(claim): theorem_5_2 — was theorem theorem_5_2 : True := trivial
 
 -- ============================================================================
 -- Section 6: Connections to Other Fields
@@ -95,11 +95,11 @@ theorem theorem_5_2 : True := trivial
 structure Hermeneutics2_6 where
   data : Type
 
-/-- **Theorem**: Theorem 6.1 in Hermeneutics II. -/
-theorem theorem_6_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.1 in Hermeneutics II.
+-- TODO(claim): theorem_6_1 — was theorem theorem_6_1 : True := trivial
 
-/-- **Theorem**: Theorem 6.2 in Hermeneutics II. -/
-theorem theorem_6_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.2 in Hermeneutics II.
+-- TODO(claim): theorem_6_2 — was theorem theorem_6_2 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -109,11 +109,11 @@ theorem theorem_6_2 : True := trivial
 structure Hermeneutics2_7 where
   data : Type
 
-/-- **Theorem**: Theorem 7.1 in Hermeneutics II. -/
-theorem theorem_7_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 7.1 in Hermeneutics II.
+-- TODO(claim): theorem_7_1 — was theorem theorem_7_1 : True := trivial
 
-/-- **Theorem**: Theorem 7.2 in Hermeneutics II. -/
-theorem theorem_7_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 7.2 in Hermeneutics II.
+-- TODO(claim): theorem_7_2 — was theorem theorem_7_2 : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems
@@ -123,11 +123,11 @@ theorem theorem_7_2 : True := trivial
 structure Hermeneutics2_8 where
   data : Type
 
-/-- **Theorem**: Theorem 8.1 in Hermeneutics II. -/
-theorem theorem_8_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 8.1 in Hermeneutics II.
+-- TODO(claim): theorem_8_1 — was theorem theorem_8_1 : True := trivial
 
-/-- **Theorem**: Theorem 8.2 in Hermeneutics II. -/
-theorem theorem_8_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 8.2 in Hermeneutics II.
+-- TODO(claim): theorem_8_2 — was theorem theorem_8_2 : True := trivial
 
 -- ============================================================================
 -- Section 9: Research Problems

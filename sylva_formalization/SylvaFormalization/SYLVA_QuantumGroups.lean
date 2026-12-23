@@ -32,11 +32,11 @@ structure HopfAlgebra where
   counit : Type
   antipode : Type
 
-/-- **Theorem**: Bialgebra axiom: Δ and ε are algebra homomorphisms. -/
-theorem hopf_bialgebra_axiom : True := trivial
+-- TODO(doc): **Theorem**: Bialgebra axiom: Δ and ε are algebra homomorphisms.
+-- TODO(claim): hopf_bialgebra_axiom — was theorem hopf_bialgebra_axiom : True := trivial
 
-/-- **Theorem**: Antipode satisfies S * id = η * ε (convolution identity). -/
-theorem antipode_property : True := trivial
+-- TODO(doc): **Theorem**: Antipode satisfies S * id = η * ε (convolution identity).
+-- TODO(claim): antipode_property — was theorem antipode_property : True := trivial
 
 -- ============================================================================
 -- Section 2: Drinfeld-Jimbo Quantum Groups
@@ -50,11 +50,11 @@ structure DrinfeldJimbo where
   qParameter : ℝ
   generators : Type
 
-/-- **Theorem**: As q → 1, U_q(g) recovers U(g) (classical limit). -/
-theorem q_deformation_limit : True := trivial
+-- TODO(doc): **Theorem**: As q → 1, U_q(g) recovers U(g) (classical limit).
+-- TODO(claim): q_deformation_limit — was theorem q_deformation_limit : True := trivial
 
-/-- **Theorem**: q-deformed Chevalley-Serre relations hold in U_q(g). -/
-theorem chevalley_relations_q : True := trivial
+-- TODO(doc): **Theorem**: q-deformed Chevalley-Serre relations hold in U_q(g).
+-- TODO(claim): chevalley_relations_q — was theorem chevalley_relations_q : True := trivial
 
 -- ============================================================================
 -- Section 3: R-Matrix and Quasi-Triangular Structure
@@ -67,11 +67,11 @@ structure QuasiTriangular where
   hopfAlgebra : Type
   rMatrix : Type
 
-/-- **Theorem**: Universal R-matrix satisfies the Yang-Baxter equation. -/
-theorem yang_baxter_universal : True := trivial
+-- TODO(doc): **Theorem**: Universal R-matrix satisfies the Yang-Baxter equation.
+-- TODO(claim): yang_baxter_universal — was theorem yang_baxter_universal : True := trivial
 
-/-- **Theorem**: R-matrix defines the braiding in the category of representations. -/
-theorem r_matrix_braiding : True := trivial
+-- TODO(doc): **Theorem**: R-matrix defines the braiding in the category of representations.
+-- TODO(claim): r_matrix_braiding — was theorem r_matrix_braiding : True := trivial
 
 -- ============================================================================
 -- Section 4: Yangian Algebra
@@ -84,11 +84,11 @@ structure Yangian where
   lieAlgebra : Type
   polynomialRing : Type
 
-/-- **Theorem**: Yangian R-matrix solves the rational Yang-Baxter equation. -/
-theorem yangian_rational_ybe : True := trivial
+-- TODO(doc): **Theorem**: Yangian R-matrix solves the rational Yang-Baxter equation.
+-- TODO(claim): yangian_rational_ybe — was theorem yangian_rational_ybe : True := trivial
 
-/-- **Theorem**: Yangian admits a central extension by C[z]. -/
-theorem yangian_central_extension : True := trivial
+-- TODO(doc): **Theorem**: Yangian admits a central extension by C[z].
+-- TODO(claim): yangian_central_extension — was theorem yangian_central_extension : True := trivial
 
 -- ============================================================================
 -- Section 5: Representation Theory
@@ -101,11 +101,11 @@ structure QuantumRepresentation where
   weightSpace : Type
   qDimension : ℝ
 
-/-- **Theorem**: q-dimension: dim_q(V) = Tr(q^{2ρ}) where ρ is the Weyl vector. -/
-theorem q_dimension_formula : True := trivial
+-- TODO(doc): **Theorem**: q-dimension: dim_q(V) = Tr(q^{2ρ}) where ρ is the Weyl vector.
+-- TODO(claim): q_dimension_formula — was theorem q_dimension_formula : True := trivial
 
-/-- **Theorem**: Tensor product of representations is braided (not symmetric). -/
-theorem tensor_product_braided : True := trivial
+-- TODO(doc): **Theorem**: Tensor product of representations is braided (not symmetric).
+-- TODO(claim): tensor_product_braided — was theorem tensor_product_braided : True := trivial
 
 -- ============================================================================
 -- Section 6: Crystal Bases
@@ -119,24 +119,24 @@ structure CrystalBasis where
   arrows : Type
   coloring : Type
 
-/-- **Theorem**: Crystal basis is the q → 0 limit of the quantum representation. -/
-theorem crystal_limit_q0 : True := trivial
+-- TODO(doc): **Theorem**: Crystal basis is the q → 0 limit of the quantum representation.
+-- TODO(claim): crystal_limit_q0 — was theorem crystal_limit_q0 : True := trivial
 
-/-- **Theorem**: Tensor product rule for crystals follows the Kashiwara rule. -/
-theorem tensor_rule_crystal : True := trivial
+-- TODO(doc): **Theorem**: Tensor product rule for crystals follows the Kashiwara rule.
+-- TODO(claim): tensor_rule_crystal — was theorem tensor_rule_crystal : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Quantum groups are q-deformations of the SYLVA symmetry principle. -/
-theorem quantum_group_deforms_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Quantum groups are q-deformations of the SYLVA symmetry principle.
+-- TODO(claim): quantum_group_deforms_symmetry — was theorem quantum_group_deforms_symmetry : True := trivial
 
-/-- **Theorem**: The Yang-Baxter equation is the algebraic form of the 121 SYLVA connection laws. -/
-theorem yang_baxter_connection_law : True := trivial
+-- TODO(doc): **Theorem**: The Yang-Baxter equation is the algebraic form of the 121 SYLVA connection laws.
+-- TODO(claim): yang_baxter_connection_law — was theorem yang_baxter_connection_law : True := trivial
 
-/-- **Theorem**: The braided monoidal category encodes the SYLVA Yin-Yang duality. -/
-theorem braided_category_yin_yang : True := trivial
+-- TODO(doc): **Theorem**: The braided monoidal category encodes the SYLVA Yin-Yang duality.
+-- TODO(claim): braided_category_yin_yang — was theorem braided_category_yin_yang : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

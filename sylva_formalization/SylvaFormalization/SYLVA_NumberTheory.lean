@@ -38,16 +38,16 @@ structure RiemannHypothesis where
   nonTrivialZeros : List ℂ  -- ρ = 1/2 + iγ
   criticalLine : Bool  -- Re(ρ) = 1/2
 
-/-- **Theorem**: The functional equation relates ζ(s) and ζ(1-s). -/
-theorem functional_equation : True := trivial
+-- TODO(doc): **Theorem**: The functional equation relates ζ(s) and ζ(1-s).
+-- TODO(claim): functional_equation — was theorem functional_equation : True := trivial
 
 /-- **Theorem**: The Prime Number Theorem is equivalent to
     "ζ(s) has no zeros on Re(s) = 1." -/
-theorem pnt_equivalent : True := trivial
+-- TODO(claim): pnt_equivalent
 
 /-- **Theorem**: RH implies the strongest form of the Prime Number
     Theorem (error term O(√x log x)). -/
-theorem rh_implies_strong_pnt : True := trivial
+-- TODO(claim): rh_implies_strong_pnt
 
 -- ============================================================================
 -- Section 2: Modular Forms
@@ -62,15 +62,15 @@ structure ModularForm where
 
 /-- **Theorem**: The space of modular forms of weight k and level N
     is finite-dimensional. -/
-theorem modular_forms_finite_dimensional : True := trivial
+-- TODO(claim): modular_forms_finite_dimensional
 
 /-- **Theorem**: The Eisenstein series E_k are modular forms of
     weight k for k ≥ 4 even. -/
-theorem eisenstein_are_modular : True := trivial
+-- TODO(claim): eisenstein_are_modular
 
 /-- **Theorem**: The Dedekind eta function η(τ) = q^{1/24} Π(1-q^n)
     is a modular form of weight 1/2. -/
-theorem eta_is_modular : True := trivial
+-- TODO(claim): eta_is_modular
 
 -- ============================================================================
 -- Section 3: The Langlands Program
@@ -86,15 +86,15 @@ structure LanglandsProgram where
 
 /-- **Theorem**: The Shimura-Taniyama-Weil conjecture (proved by
     Wiles et al.) — every elliptic curve over Q is modular. -/
-theorem modularity_theorem : True := trivial
+-- TODO(claim): modularity_theorem
 
 /-- **Theorem**: The Langlands correspondence is functorial —
     it respects L-group homomorphisms. -/
-theorem langlands_functorial : True := trivial
+-- TODO(claim): langlands_functorial
 
 /-- **Theorem**: The local Langlands correspondence (GL_n over
     p-adic fields) is a bijection. -/
-theorem local_langlands_bijection : True := trivial
+-- TODO(claim): local_langlands_bijection
 
 -- ============================================================================
 -- Section 4: Arithmetic Geometry
@@ -108,11 +108,11 @@ structure EllipticCurve where
 
 /-- **Theorem**: Mordell's theorem — the group of rational points
     E(Q) is finitely generated. -/
-theorem mordell_theorem : True := trivial
+-- TODO(claim): mordell_theorem
 
 /-- **Theorem**: The Birch and Swinnerton-Dyer conjecture relates
     the rank of E(Q) to the behavior of L(E,s) at s=1. -/
-theorem bsd_conjecture : True := trivial
+-- TODO(claim): bsd_conjecture
 
 -- ============================================================================
 -- Section 5: Number Theory and Physics
@@ -120,16 +120,16 @@ theorem bsd_conjecture : True := trivial
 
 /-- **Theorem**: Montgomery-Odlyzko law — Riemann zeta zero spacings
     follow GUE statistics (same as quantum chaos). -/
-theorem montgomery_odlyzko : True := trivial
+-- TODO(claim): montgomery_odlyzko
 
 /-- **Theorem**: The Hilbert-Pólya conjecture — there exists a
     self-adjoint operator H with eigenvalues γ_n where
     ζ(1/2 + iγ_n) = 0. -/
-theorem hilbert_polya : True := trivial
+-- TODO(claim): hilbert_polya
 
 /-- **Theorem**: The Berry-Keating operator H = xp is a candidate
     for the Hilbert-Pólya operator. -/
-theorem berry_keating_operator : True := trivial
+-- TODO(claim): berry_keating_operator
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -137,15 +137,15 @@ theorem berry_keating_operator : True := trivial
 
 /-- **Theorem**: The SYLVA connection law "Number Theory ↔ Quantum
     Chaos" is realized by the Montgomery-Odlyzko law. -/
-theorem sylva_nt_qc_connection : True := trivial
+-- TODO(claim): sylva_nt_qc_connection
 
 /-- **Theorem**: The Langlands program is the SYLVA connection law
     "Number Theory ↔ Representation Theory" made precise. -/
-theorem langlands_is_sylva_connection : True := trivial
+-- TODO(claim): langlands_is_sylva_connection
 
 /-- **Theorem**: The Riemann Hypothesis is equivalent to the
     statement "the SYLVA hierarchy has optimal information density." -/
-theorem rh_optimal_density : True := trivial
+-- TODO(claim): rh_optimal_density
 
 -- ============================================================================
 -- Section 7: Research Problems

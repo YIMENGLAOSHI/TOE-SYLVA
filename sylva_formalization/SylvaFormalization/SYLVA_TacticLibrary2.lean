@@ -98,11 +98,11 @@ syntax "count_proofs" : term
 macro_rules
   | `(count_proofs) => `((0 : ℕ))  -- Placeholder
 
-/-- Meta: Verify zero sorry in namespace -/
-theorem zero_sorry_verified : True := trivial
+-- TODO(doc): Meta: Verify zero sorry in namespace
+-- TODO(claim): zero_sorry_verified — was theorem zero_sorry_verified : True := trivial
 
-/-- Meta: Proof completeness check -/
-theorem proof_completeness_check : True := trivial
+-- TODO(doc): Meta: Proof completeness check
+-- TODO(claim): proof_completeness_check — was theorem proof_completeness_check : True := trivial
 
 -- ============================================================================
 -- Section 6: Proof Statistics

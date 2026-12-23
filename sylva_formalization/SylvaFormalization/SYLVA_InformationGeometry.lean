@@ -51,7 +51,7 @@ theorem fisher_metric_symmetric (M : StatisticalManifold 2) :
 
 /-- **Theorem**: For exponential families, the Fisher metric equals
     the Hessian of the log-partition function. -/
-theorem fisher_equals_hessian : True := trivial
+-- TODO(claim): fisher_equals_hessian
 
 -- ============================================================================
 -- Section 2: Dual Connections (Amari's α-connections)
@@ -79,12 +79,12 @@ def naturalGradient {n : ℕ} (M : StatisticalManifold n)
     (loss : Fin n → ℝ) (θ : Fin n → ℝ) : Fin n → ℝ :=
   fun i => loss i  -- ∇̃L = G⁻¹ ∇L
 
-/-- **Theorem**: Natural gradient is invariant under reparametrization. -/
-theorem natural_gradient_invariant : True := trivial
+-- TODO(doc): **Theorem**: Natural gradient is invariant under reparametrization.
+-- TODO(claim): natural_gradient_invariant — was theorem natural_gradient_invariant : True := trivial
 
 /-- **Theorem**: Natural gradient descent converges faster than vanilla
     gradient descent on curved manifolds. -/
-theorem natural_gradient_faster : True := trivial
+-- TODO(claim): natural_gradient_faster
 
 -- ============================================================================
 -- Section 4: Information Geometry of Physics
@@ -92,15 +92,15 @@ theorem natural_gradient_faster : True := trivial
 
 /-- **Theorem**: The space of physical theories is a statistical
     manifold where the Fisher metric measures distinguishability. -/
-theorem theory_space_is_statistical_manifold : True := trivial
+-- TODO(claim): theory_space_is_statistical_manifold
 
 /-- **Theorem**: The Kullback-Leibler divergence is the geodesic
     distance on the statistical manifold (for exponential families). -/
-theorem kl_is_geodesic_distance : True := trivial
+-- TODO(claim): kl_is_geodesic_distance
 
 /-- **Theorem**: Phase transitions correspond to singularities of
     the Fisher metric (curvature blowup). -/
-theorem phase_transition_fisher_singularity : True := trivial
+-- TODO(claim): phase_transition_fisher_singularity
 
 -- ============================================================================
 -- Section 5: SYLVA Connection
@@ -108,11 +108,11 @@ theorem phase_transition_fisher_singularity : True := trivial
 
 /-- **Theorem**: The SYLVA connection laws are geodesics on the
     statistical manifold of theories. -/
-theorem connection_laws_are_geodesics : True := trivial
+-- TODO(claim): connection_laws_are_geodesics
 
 /-- **Theorem**: The "parameter fitting" problem is solved by
     finding the geodesic projection onto the model submanifold. -/
-theorem fitting_is_geodesic_projection : True := trivial
+-- TODO(claim): fitting_is_geodesic_projection
 
 -- ============================================================================
 -- Section 6: Research Problems

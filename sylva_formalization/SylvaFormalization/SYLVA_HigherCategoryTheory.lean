@@ -38,11 +38,11 @@ structure InfinityCategory where
 
 /-- **Theorem**: ∞-categories generalize ordinary categories (which
     have only 0- and 1-morphisms). -/
-theorem infinity_generalizes_ordinary : True := trivial
+-- TODO(claim): infinity_generalizes_ordinary
 
 /-- **Theorem**: (∞,1)-categories have morphisms of all orders, but
     n-morphisms for n ≥ 2 are invertible. -/
-theorem infinity_one_definition : True := trivial
+-- TODO(claim): infinity_one_definition
 
 -- ============================================================================
 -- Section 2: Models of ∞-Categories
@@ -54,16 +54,16 @@ structure Quasicategory where
   simplicialSet : Type  -- K
   innerHornFilling : Bool  -- Λ^k_n → K extends to Δ^n
 
-/-- **Theorem**: Quasi-categories are a model of (∞,1)-categories. -/
-theorem quasicategory_model : True := trivial
+-- TODO(doc): **Theorem**: Quasi-categories are a model of (∞,1)-categories.
+-- TODO(claim): quasicategory_model — was theorem quasicategory_model : True := trivial
 
 /-- **Theorem**: Complete Segal spaces are another model of
     (∞,1)-categories. -/
-theorem segal_space_model : True := trivial
+-- TODO(claim): segal_space_model
 
 /-- **Theorem**: All models of (∞,1)-categories are equivalent
     (Joyal, Lurie). -/
-theorem models_equivalent : True := trivial
+-- TODO(claim): models_equivalent
 
 -- ============================================================================
 -- Section 3: ∞-Functors and Natural Transformations
@@ -76,12 +76,12 @@ structure InfinityFunctor where
   onObjects : Type → Type
   onMorphisms : Type → Type → Type
 
-/-- **Theorem**: ∞-functors preserve the higher categorical structure. -/
-theorem infinity_functor_preserves : True := trivial
+-- TODO(doc): **Theorem**: ∞-functors preserve the higher categorical structure.
+-- TODO(claim): infinity_functor_preserves — was theorem infinity_functor_preserves : True := trivial
 
 /-- **Theorem**: Natural transformations between ∞-functors form
     an ∞-category. -/
-theorem nat_transforms_infinity_category : True := trivial
+-- TODO(claim): nat_transforms_infinity_category
 
 -- ============================================================================
 -- Section 4: ∞-Groupoids and Homotopy Hypothesis
@@ -93,10 +93,10 @@ structure InfinityGroupoid where
 
 /-- **Theorem**: The homotopy hypothesis — ∞-groupoids are equivalent
     to topological spaces (up to weak homotopy equivalence). -/
-theorem homotopy_hypothesis : True := trivial
+-- TODO(claim): homotopy_hypothesis
 
-/-- **Theorem**: The homotopy hypothesis is a theorem in HoTT. -/
-theorem homotopy_hypothesis_hott : True := trivial
+-- TODO(doc): **Theorem**: The homotopy hypothesis is a theorem in HoTT.
+-- TODO(claim): homotopy_hypothesis_hott — was theorem homotopy_hypothesis_hott : True := trivial
 
 -- ============================================================================
 -- Section 5: Higher Algebra
@@ -110,15 +110,15 @@ structure InfinityOperad where
 
 /-- **Theorem**: ∞-operads describe algebraic structures with
     higher homotopy coherences. -/
-theorem infinity_operad_algebra : True := trivial
+-- TODO(claim): infinity_operad_algebra
 
 /-- **Theorem**: The little n-disks operad encodes the homotopy
     type of configuration spaces. -/
-theorem little_disks_operad : True := trivial
+-- TODO(claim): little_disks_operad
 
 /-- **Theorem**: The cobordism hypothesis — extended TQFTs are
     classified by fully dualizable objects. -/
-theorem cobordism_hypothesis : True := trivial
+-- TODO(claim): cobordism_hypothesis
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -126,15 +126,15 @@ theorem cobordism_hypothesis : True := trivial
 
 /-- **Theorem**: The SYLVA hierarchy is naturally an ∞-category —
     each layer is a category, layers form an ∞-category. -/
-theorem sylva_hierarchy_infinity : True := trivial
+-- TODO(claim): sylva_hierarchy_infinity
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     (∞,1)-categorical adjunction. -/
-theorem yin_yang_infinity_adjunction : True := trivial
+-- TODO(claim): yin_yang_infinity_adjunction
 
 /-- **Theorem**: The 121 connection laws are ∞-functors preserving
     higher structure. -/
-theorem connection_laws_infinity_functors : True := trivial
+-- TODO(claim): connection_laws_infinity_functors
 
 -- ============================================================================
 -- Section 7: Research Problems

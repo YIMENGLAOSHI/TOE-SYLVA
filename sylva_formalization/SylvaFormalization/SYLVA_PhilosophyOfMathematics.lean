@@ -28,8 +28,8 @@ namespace Sylva.PhilosophyOfMathematics
 
 --  Mathematical Platonism: abstract objects exist independently. Gödel's platonism and the access problem. The indispensability argument of Quine-Putnam. 
 
-/-- **Theorem**: Gödel's platonism faces the access problem: how do we perceive abstract objects. -/
-theorem godel_platonism_access : True := trivial
+-- TODO(doc): **Theorem**: Gödel's platonism faces the access problem: how do we perceive abstract objects.
+-- TODO(claim): godel_platonism_access — was theorem godel_platonism_access : True := trivial
 
 -- ============================================================================
 -- Section 2: Formalism
@@ -37,11 +37,11 @@ theorem godel_platonism_access : True := trivial
 
 --  Hilbert's program: mathematics as formal symbol manipulation. The impact of Gödel's incompleteness theorems. Modern formalism and game formalism. 
 
-/-- **Theorem**: Quine-Putnam: mathematics is indispensable to science, hence we should be platonists. -/
-theorem quine_indispensability : True := trivial
+-- TODO(doc): **Theorem**: Quine-Putnam: mathematics is indispensable to science, hence we should be platonists.
+-- TODO(claim): quine_indispensability — was theorem quine_indispensability : True := trivial
 
-/-- **Theorem**: Gödel's second incompleteness theorem defeats Hilbert's finitist program. -/
-theorem hilbert_program_fails : True := trivial
+-- TODO(doc): **Theorem**: Gödel's second incompleteness theorem defeats Hilbert's finitist program.
+-- TODO(claim): hilbert_program_fails — was theorem hilbert_program_fails : True := trivial
 
 -- ============================================================================
 -- Section 3: Intuitionism
@@ -49,11 +49,11 @@ theorem hilbert_program_fails : True := trivial
 
 --  Brouwer's intuitionism: mathematics is mental construction. The rejection of excluded middle. Heyting's intuitionistic logic and Brouwer's continuity principle. 
 
-/-- **Theorem**: Intuitionism rejects the law of excluded middle for infinite domains. -/
-theorem brouwer_rejects_excluded_middle : True := trivial
+-- TODO(doc): **Theorem**: Intuitionism rejects the law of excluded middle for infinite domains.
+-- TODO(claim): brouwer_rejects_excluded_middle — was theorem brouwer_rejects_excluded_middle : True := trivial
 
-/-- **Theorem**: Heyting logic: proof is construction, truth is provability. -/
-theorem heyting_logic_constructive : True := trivial
+-- TODO(doc): **Theorem**: Heyting logic: proof is construction, truth is provability.
+-- TODO(claim): heyting_logic_constructive — was theorem heyting_logic_constructive : True := trivial
 
 -- ============================================================================
 -- Section 4: Structuralism
@@ -61,11 +61,11 @@ theorem heyting_logic_constructive : True := trivial
 
 --  Mathematical structuralism: mathematics studies structures, not objects. ante rem, in re, and post rem structuralism. Category theory as structuralist foundation. 
 
-/-- **Theorem**: Structuralism: mathematical objects are positions in structures. -/
-theorem structuralism_principle : True := trivial
+-- TODO(doc): **Theorem**: Structuralism: mathematical objects are positions in structures.
+-- TODO(claim): structuralism_principle — was theorem structuralism_principle : True := trivial
 
-/-- **Theorem**: Category theory provides structuralist foundation via universal properties. -/
-theorem category_theory_foundation : True := trivial
+-- TODO(doc): **Theorem**: Category theory provides structuralist foundation via universal properties.
+-- TODO(claim): category_theory_foundation — was theorem category_theory_foundation : True := trivial
 
 -- ============================================================================
 -- Section 5: The Nature of Proof
@@ -73,11 +73,11 @@ theorem category_theory_foundation : True := trivial
 
 --  What is a proof? Formal vs. informal proof. The role of diagrams and intuition. The four-color theorem and computer-assisted proof. 
 
-/-- **Theorem**: Formal proof: complete verification possible in principle, impractical in practice. -/
-theorem formal_proof_complete : True := trivial
+-- TODO(doc): **Theorem**: Formal proof: complete verification possible in principle, impractical in practice.
+-- TODO(claim): formal_proof_complete — was theorem formal_proof_complete : True := trivial
 
-/-- **Theorem**: Informal proof: essential for mathematical understanding and communication. -/
-theorem informal_proof_essential : True := trivial
+-- TODO(doc): **Theorem**: Informal proof: essential for mathematical understanding and communication.
+-- TODO(claim): informal_proof_essential — was theorem informal_proof_essential : True := trivial
 
 -- ============================================================================
 -- Section 6: Mathematical Truth
@@ -85,11 +85,11 @@ theorem informal_proof_essential : True := trivial
 
 --  Theories of mathematical truth: correspondence, coherence, and deflationary. Quine's holism and mathematical truth. Mathematical realism vs. anti-realism. 
 
-/-- **Theorem**: Four-color theorem: first major computer-assisted proof raises philosophical questions. -/
-theorem four_color_computer : True := trivial
+-- TODO(doc): **Theorem**: Four-color theorem: first major computer-assisted proof raises philosophical questions.
+-- TODO(claim): four_color_computer — was theorem four_color_computer : True := trivial
 
-/-- **Theorem**: Quine's holism: mathematics and science form a unified web of belief. -/
-theorem quine_holism_mathematics : True := trivial
+-- TODO(doc): **Theorem**: Quine's holism: mathematics and science form a unified web of belief.
+-- TODO(claim): quine_holism_mathematics — was theorem quine_holism_mathematics : True := trivial
 
 -- ============================================================================
 -- Section 7: Set Theory and Foundations
@@ -97,11 +97,11 @@ theorem quine_holism_mathematics : True := trivial
 
 --  ZFC as foundation: the iterative conception of set. Large cardinal axioms and their justifications. Alternative foundations: type theory, category theory, homotopy type theory. 
 
-/-- **Theorem**: Deflationary truth: mathematical truth is transparent, no deep metaphysics needed. -/
-theorem deflationary_truth : True := trivial
+-- TODO(doc): **Theorem**: Deflationary truth: mathematical truth is transparent, no deep metaphysics needed.
+-- TODO(claim): deflationary_truth — was theorem deflationary_truth : True := trivial
 
-/-- **Theorem**: ZFC: iterative conception of set justifies the axioms. -/
-theorem zfc_iterative_conception : True := trivial
+-- TODO(doc): **Theorem**: ZFC: iterative conception of set justifies the axioms.
+-- TODO(claim): zfc_iterative_conception — was theorem zfc_iterative_conception : True := trivial
 
 -- ============================================================================
 -- Section 8: Incompleteness and Limits
@@ -109,24 +109,24 @@ theorem zfc_iterative_conception : True := trivial
 
 --  Gödel's incompleteness theorems: their philosophical implications. The limits of formalization. Tarski's undefinability of truth and its consequences. 
 
-/-- **Theorem**: Large cardinal axioms: strengthen ZFC, justified by reflection principles. -/
-theorem large_cardinals_strength : True := trivial
+-- TODO(doc): **Theorem**: Large cardinal axioms: strengthen ZFC, justified by reflection principles.
+-- TODO(claim): large_cardinals_strength — was theorem large_cardinals_strength : True := trivial
 
-/-- **Theorem**: Univalence: equality is equivalence, a structuralist principle in HoTT. -/
-theorem univalence_axiom : True := trivial
+-- TODO(doc): **Theorem**: Univalence: equality is equivalence, a structuralist principle in HoTT.
+-- TODO(claim): univalence_axiom — was theorem univalence_axiom : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA embodies structuralism: hierarchy of structures with universal symmetry. -/
-theorem sylva_structuralist_foundation : True := trivial
+-- TODO(doc): **Theorem**: SYLVA embodies structuralism: hierarchy of structures with universal symmetry.
+-- TODO(claim): sylva_structuralist_foundation — was theorem sylva_structuralist_foundation : True := trivial
 
-/-- **Theorem**: SYLVA is a formal system in the Hilbert tradition, with type-theoretic foundation. -/
-theorem sylva_formal_system : True := trivial
+-- TODO(doc): **Theorem**: SYLVA is a formal system in the Hilbert tradition, with type-theoretic foundation.
+-- TODO(claim): sylva_formal_system — was theorem sylva_formal_system : True := trivial
 
-/-- **Theorem**: SYLVA acknowledges Gödelian limits: no complete formalization of all truth. -/
-theorem sylva_incompleteness_aware : True := trivial
+-- TODO(doc): **Theorem**: SYLVA acknowledges Gödelian limits: no complete formalization of all truth.
+-- TODO(claim): sylva_incompleteness_aware — was theorem sylva_incompleteness_aware : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

@@ -196,8 +196,8 @@ theorem holographic_bound_info_capacity (A : ℝ) (h_A : A > 0) :
   · exact h_A
   · unfold planckLength; norm_num
 
-/-- **Theorem**: ER=EPR implies non-locality. -/
-theorem er_epr_implies_nonlocal : True := trivial
+-- TODO(doc): **Theorem**: ER=EPR implies non-locality.
+-- TODO(claim): er_epr_implies_nonlocal — was theorem er_epr_implies_nonlocal : True := trivial
 
 /-- **Theorem**: The SYLVA approach is a valid quantum gravity approach. -/
 theorem sylva_approach_valid : sylvaApproach = .sylva := rfl

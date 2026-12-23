@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in ActuarialScience3 module 2. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in ActuarialScience3 module 2.
+-- TODO(claim): fundamental_theorem_1_1 — was -- TODO(claim): fundamental_theorem_1_1
 
-/-- **Theorem**: existence_result in ActuarialScience3 module 2. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: existence_result in ActuarialScience3 module 2.
+-- TODO(claim): existence_result_1_2 — was -- TODO(claim): existence_result_1_2
 
-/-- **Theorem**: uniqueness_theorem in ActuarialScience3 module 2. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in ActuarialScience3 module 2.
+-- TODO(claim): uniqueness_theorem_1_3 — was -- TODO(claim): uniqueness_theorem_1_3
 
-/-- **Theorem**: convergence_theorem in ActuarialScience3 module 2. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in ActuarialScience3 module 2.
+-- TODO(claim): convergence_theorem_1_4 — was -- TODO(claim): convergence_theorem_1_4
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: stability_theorem in ActuarialScience3 module 2. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in ActuarialScience3 module 2.
+-- TODO(claim): stability_theorem_2_1 — was -- TODO(claim): stability_theorem_2_1
 
-/-- **Theorem**: duality_principle in ActuarialScience3 module 2. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in ActuarialScience3 module 2.
+-- TODO(claim): duality_principle_2_2 — was -- TODO(claim): duality_principle_2_2
 
-/-- **Theorem**: symmetry_property in ActuarialScience3 module 2. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in ActuarialScience3 module 2.
+-- TODO(claim): symmetry_property_2_3 — was -- TODO(claim): symmetry_property_2_3
 
-/-- **Theorem**: conservation_law in ActuarialScience3 module 2. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in ActuarialScience3 module 2.
+-- TODO(claim): conservation_law_2_4 — was -- TODO(claim): conservation_law_2_4
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: variational_principle in ActuarialScience3 module 2. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in ActuarialScience3 module 2.
+-- TODO(claim): variational_principle_3_1 — was -- TODO(claim): variational_principle_3_1
 
-/-- **Theorem**: topological_invariant in ActuarialScience3 module 2. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in ActuarialScience3 module 2.
+-- TODO(claim): topological_invariant_3_2 — was -- TODO(claim): topological_invariant_3_2
 
-/-- **Theorem**: algebraic_identity in ActuarialScience3 module 2. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in ActuarialScience3 module 2.
+-- TODO(claim): algebraic_identity_3_3 — was -- TODO(claim): algebraic_identity_3_3
 
-/-- **Theorem**: analytic_estimate in ActuarialScience3 module 2. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in ActuarialScience3 module 2.
+-- TODO(claim): analytic_estimate_3_4 — was -- TODO(claim): analytic_estimate_3_4
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in ActuarialScience3 module 2. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in ActuarialScience3 module 2.
+-- TODO(claim): geometric_structure_4_1 — was -- TODO(claim): geometric_structure_4_1
 
-/-- **Theorem**: probabilistic_bound in ActuarialScience3 module 2. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in ActuarialScience3 module 2.
+-- TODO(claim): probabilistic_bound_4_2 — was -- TODO(claim): probabilistic_bound_4_2
 
-/-- **Theorem**: computational_complexity in ActuarialScience3 module 2. -/
-theorem computational_complexity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: computational_complexity in ActuarialScience3 module 2.
+-- TODO(claim): computational_complexity_4_3 — was -- TODO(claim): computational_complexity_4_3
 
-/-- **Theorem**: information_theoretic_bound in ActuarialScience3 module 2. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: information_theoretic_bound in ActuarialScience3 module 2.
+-- TODO(claim): information_theoretic_bound_4_4 — was -- TODO(claim): information_theoretic_bound_4_4
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: physical_prediction in ActuarialScience3 module 2. -/
-theorem physical_prediction_5_1 : True := trivial
+-- TODO(doc): **Theorem**: physical_prediction in ActuarialScience3 module 2.
+-- TODO(claim): physical_prediction_5_1 — was -- TODO(claim): physical_prediction_5_1
 
-/-- **Theorem**: biological_principle in ActuarialScience3 module 2. -/
-theorem biological_principle_5_2 : True := trivial
+-- TODO(doc): **Theorem**: biological_principle in ActuarialScience3 module 2.
+-- TODO(claim): biological_principle_5_2 — was -- TODO(claim): biological_principle_5_2
 
-/-- **Theorem**: economic_equilibrium in ActuarialScience3 module 2. -/
-theorem economic_equilibrium_5_3 : True := trivial
+-- TODO(doc): **Theorem**: economic_equilibrium in ActuarialScience3 module 2.
+-- TODO(claim): economic_equilibrium_5_3 — was -- TODO(claim): economic_equilibrium_5_3
 
-/-- **Theorem**: engineering_constraint in ActuarialScience3 module 2. -/
-theorem engineering_constraint_5_4 : True := trivial
+-- TODO(doc): **Theorem**: engineering_constraint in ActuarialScience3 module 2.
+-- TODO(claim): engineering_constraint_5_4 — was -- TODO(claim): engineering_constraint_5_4
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: optimality_condition in ActuarialScience3 module 2. -/
-theorem optimality_condition_6_1 : True := trivial
+-- TODO(doc): **Theorem**: optimality_condition in ActuarialScience3 module 2.
+-- TODO(claim): optimality_condition_6_1 — was -- TODO(claim): optimality_condition_6_1
 
-/-- **Theorem**: robustness_property in ActuarialScience3 module 2. -/
-theorem robustness_property_6_2 : True := trivial
+-- TODO(doc): **Theorem**: robustness_property in ActuarialScience3 module 2.
+-- TODO(claim): robustness_property_6_2 — was -- TODO(claim): robustness_property_6_2
 
-/-- **Theorem**: scalability_result in ActuarialScience3 module 2. -/
-theorem scalability_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: scalability_result in ActuarialScience3 module 2.
+-- TODO(claim): scalability_result_6_3 — was -- TODO(claim): scalability_result_6_3
 
-/-- **Theorem**: modularity_principle in ActuarialScience3 module 2. -/
-theorem modularity_principle_6_4 : True := trivial
+-- TODO(doc): **Theorem**: modularity_principle in ActuarialScience3 module 2.
+-- TODO(claim): modularity_principle_6_4 — was -- TODO(claim): modularity_principle_6_4
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: ActuarialScience3 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: ActuarialScience3 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was -- TODO(claim): yin_yang_duality
 
-/-- **Theorem**: ActuarialScience3 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: ActuarialScience3 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was -- TODO(claim): hierarchical_emergence
 
 -- ============================================================================
 -- Section 8: Research Problems

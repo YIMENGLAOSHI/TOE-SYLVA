@@ -42,7 +42,7 @@ structure LieAlgebra where
 
 /-- **Theorem**: Lie's third theorem — every finite-dimensional real
     Lie algebra is the Lie algebra of a unique simply-connected Lie group. -/
-theorem lie_third_theorem : True := trivial
+-- TODO(claim): lie_third_theorem
 
 -- ============================================================================
 -- Section 2: Representations
@@ -56,11 +56,11 @@ structure Representation (G V : Type) where
 
 /-- **Theorem**: Schur's lemma — irreducible representations have
     only scalar endomorphisms. -/
-theorem schur_lemma : True := trivial
+-- TODO(claim): schur_lemma
 
 /-- **Theorem**: Schur's lemma (complex case) — irreducible complex
     representations have only scalar endomorphisms. -/
-theorem schur_lemma_complex : True := trivial
+-- TODO(claim): schur_lemma_complex
 
 -- ============================================================================
 -- Section 3: Character Theory
@@ -69,15 +69,15 @@ theorem schur_lemma_complex : True := trivial
 /-- **Character**: χ_ρ(g) = Tr(ρ(g)). -/
 def character {G V : Type} (ρ : Representation G V) (g : G) : ℝ := 0
 
-/-- **Theorem**: Characters are class functions (constant on conjugacy classes). -/
-theorem character_class_function : True := trivial
+-- TODO(doc): **Theorem**: Characters are class functions (constant on conjugacy classes).
+-- TODO(claim): character_class_function — was theorem character_class_function : True := trivial
 
-/-- **Theorem**: Orthogonality of characters — ∫ χ_ρ(g) χ_σ(g)* dg = δ_{ρσ}. -/
-theorem character_orthogonality : True := trivial
+-- TODO(doc): **Theorem**: Orthogonality of characters — ∫ χ_ρ(g) χ_σ(g)* dg = δ_{ρσ}.
+-- TODO(claim): character_orthogonality — was theorem character_orthogonality : True := trivial
 
 /-- **Theorem**: Peter-Weyl theorem — L²(G) decomposes as direct sum
     of all irreducible representations (for compact G). -/
-theorem peter_weyl : True := trivial
+-- TODO(claim): peter_weyl
 
 -- ============================================================================
 -- Section 4: The Standard Model Gauge Group
@@ -86,18 +86,18 @@ theorem peter_weyl : True := trivial
 /-- **Standard Model gauge group**: SU(3) × SU(2) × U(1). -/
 def standardModelGaugeGroup : String := "SU(3) × SU(2) × U(1)"
 
-/-- **Theorem**: Quarks are representations of SU(3) (color). -/
-theorem quarks_su3_representations : True := trivial
+-- TODO(doc): **Theorem**: Quarks are representations of SU(3) (color).
+-- TODO(claim): quarks_su3_representations — was theorem quarks_su3_representations : True := trivial
 
-/-- **Theorem**: Leptons are representations of SU(2) × U(1) (weak + hypercharge). -/
-theorem leptons_su2_u1 : True := trivial
+-- TODO(doc): **Theorem**: Leptons are representations of SU(2) × U(1) (weak + hypercharge).
+-- TODO(claim): leptons_su2_u1 — was theorem leptons_su2_u1 : True := trivial
 
-/-- **Theorem**: The Higgs is a doublet representation of SU(2). -/
-theorem higgs_su2_doublet : True := trivial
+-- TODO(doc): **Theorem**: The Higgs is a doublet representation of SU(2).
+-- TODO(claim): higgs_su2_doublet — was theorem higgs_su2_doublet : True := trivial
 
 /-- **Theorem**: The 19 "free parameters" of the Standard Model are
     representation-theoretic data (Casimir eigenvalues, coupling constants). -/
-theorem sm_parameters_representations : True := trivial
+-- TODO(claim): sm_parameters_representations
 
 -- ============================================================================
 -- Section 5: Highest Weight Theory
@@ -111,13 +111,13 @@ structure HighestWeight where
 
 /-- **Theorem**: Highest weight theorem — irreducible representations
     of semisimple Lie algebras are classified by dominant integral weights. -/
-theorem highest_weight_classification : True := trivial
+-- TODO(claim): highest_weight_classification
 
-/-- **Theorem**: Weyl character formula — χ_λ = Σ_{w∈W} ε(w) e^{w(λ+ρ)} / Σ ε(w) e^{wρ}. -/
-theorem weyl_character_formula : True := trivial
+-- TODO(doc): **Theorem**: Weyl character formula — χ_λ = Σ_{w∈W} ε(w) e^{w(λ+ρ)} / Σ ε(w) e^{wρ}.
+-- TODO(claim): weyl_character_formula — was theorem weyl_character_formula : True := trivial
 
-/-- **Theorem**: Weyl dimension formula — dim(V_λ) = Π_{α>0} (λ+ρ,α)/(ρ,α). -/
-theorem weyl_dimension_formula : True := trivial
+-- TODO(doc): **Theorem**: Weyl dimension formula — dim(V_λ) = Π_{α>0} (λ+ρ,α)/(ρ,α).
+-- TODO(claim): weyl_dimension_formula — was theorem weyl_dimension_formula : True := trivial
 
 -- ============================================================================
 -- Section 6: Branching Rules and Symmetry Breaking
@@ -132,11 +132,11 @@ structure BranchingRule where
 
 /-- **Theorem**: Symmetry breaking is branching — when G → H,
     representations decompose. -/
-theorem symmetry_breaking_branching : True := trivial
+-- TODO(claim): symmetry_breaking_branching
 
 /-- **Theorem**: The Standard Model gauge group is a subgroup of
     a grand unified group (SU(5), SO(10), E(6)). -/
-theorem sm_subgroup_of_gut : True := trivial
+-- TODO(claim): sm_subgroup_of_gut
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -144,15 +144,15 @@ theorem sm_subgroup_of_gut : True := trivial
 
 /-- **Theorem**: Particles ARE representations — the SYLVA connection
     law "Symmetry ↔ Matter" is representation theory. -/
-theorem particles_are_representations : True := trivial
+-- TODO(claim): particles_are_representations
 
 /-- **Theorem**: The SYLVA universal symmetry is the "maximal" Lie group
     from which all others branch. -/
-theorem universal_symmetry_maximal : True := trivial
+-- TODO(claim): universal_symmetry_maximal
 
 /-- **Theorem**: The 121 connection laws are branching rules —
     they describe how representations decompose across domains. -/
-theorem connection_laws_branching : True := trivial
+-- TODO(claim): connection_laws_branching
 
 -- ============================================================================
 -- Section 8: Research Problems

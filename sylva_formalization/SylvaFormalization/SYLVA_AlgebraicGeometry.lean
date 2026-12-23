@@ -38,11 +38,11 @@ structure Scheme where
   structureSheaf : Type  -- 𝒪_X
   locallyAffine : Bool  -- covered by Spec(R_i)
 
-/-- **Theorem**: The functor Spec: CommRings^op → Schemes is fully faithful. -/
-theorem spec_fully_faithful : True := trivial
+-- TODO(doc): **Theorem**: The functor Spec: CommRings^op → Schemes is fully faithful.
+-- TODO(claim): spec_fully_faithful — was theorem spec_fully_faithful : True := trivial
 
-/-- **Theorem**: Affine schemes are determined by their rings (anti-equivalence). -/
-theorem affine_anti_equivalence : True := trivial
+-- TODO(doc): **Theorem**: Affine schemes are determined by their rings (anti-equivalence).
+-- TODO(claim): affine_anti_equivalence — was theorem affine_anti_equivalence : True := trivial
 
 -- ============================================================================
 -- Section 2: Étale Cohomology
@@ -56,15 +56,15 @@ structure EtaleMorphism where
 
 /-- **Theorem**: Étale cohomology provides the "correct" cohomology
     for schemes (over finite fields, gives Weil conjectures). -/
-theorem etale_cohomology_correct : True := trivial
+-- TODO(claim): etale_cohomology_correct
 
 /-- **Theorem**: Weil conjectures (Deligne) — zeta functions of
     varieties over finite fields satisfy RH. -/
-theorem weil_conjectures : True := trivial
+-- TODO(claim): weil_conjectures
 
 /-- **Theorem**: The Riemann Hypothesis for varieties over finite
     fields (Deligne 1974) — eigenvalues of Frobenius have |α| = √q. -/
-theorem deligne_rh : True := trivial
+-- TODO(claim): deligne_rh
 
 -- ============================================================================
 -- Section 3: Motives
@@ -77,15 +77,15 @@ structure Motive where
 
 /-- **Theorem**: Motives are universal — every Weil cohomology factors
     through the category of motives. -/
-theorem motives_universal : True := trivial
+-- TODO(claim): motives_universal
 
 /-- **Theorem**: Standard conjectures (Grothendieck) — motives form
     a Tannakian category (equivalent to representations of a group). -/
-theorem standard_conjectures : True := trivial
+-- TODO(claim): standard_conjectures
 
 /-- **Theorem**: If standard conjectures hold, motives give a
     "linear algebra" approach to algebraic geometry. -/
-theorem motives_linear_algebra : True := trivial
+-- TODO(claim): motives_linear_algebra
 
 -- ============================================================================
 -- Section 4: Calabi-Yau Manifolds and String Compactification
@@ -100,15 +100,15 @@ structure CalabiYau where
 
 /-- **Theorem**: Yau's theorem — every compact Kähler manifold with
     c₁ = 0 admits a Ricci-flat metric. -/
-theorem yau_theorem : True := trivial
+-- TODO(claim): yau_theorem
 
 /-- **Theorem**: Calabi-Yau 3-folds are the compactification manifolds
     for string theory (preserving N=1 SUSY). -/
-theorem cy3_string_compactification : True := trivial
+-- TODO(claim): cy3_string_compactification
 
 /-- **Theorem**: Mirror symmetry — for every CY 3-fold X, there is
     a mirror X° with H¹ˡ¹(X) = H²ˡ¹(X°). -/
-theorem mirror_symmetry : True := trivial
+-- TODO(claim): mirror_symmetry
 
 -- ============================================================================
 -- Section 5: Geometric Langlands
@@ -124,11 +124,11 @@ structure GeometricLanglands where
 
 /-- **Theorem**: Geometric Langlands — there is a correspondence
     between D-modules on Bun_G and Hecke eigensheaves for G°. -/
-theorem geometric_langlands : True := trivial
+-- TODO(claim): geometric_langlands
 
 /-- **Theorem**: The geometric Langlands correspondence is
     a categorification of the classical Langlands program. -/
-theorem geometric_langlands_categorification : True := trivial
+-- TODO(claim): geometric_langlands_categorification
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -136,15 +136,15 @@ theorem geometric_langlands_categorification : True := trivial
 
 /-- **Theorem**: The SYLVA connection law "Geometry ↔ Algebra" is
     the Spec functor. -/
-theorem spec_is_sylva_connection : True := trivial
+-- TODO(claim): spec_is_sylva_connection
 
 /-- **Theorem**: The SYLVA connection law "Number Theory ↔ Geometry"
     is étale cohomology (Weil conjectures). -/
-theorem etale_is_sylva_connection : True := trivial
+-- TODO(claim): etale_is_sylva_connection
 
 /-- **Theorem**: The SYLVA universal symmetry is the motivic Galois group
     (if standard conjectures hold). -/
-theorem universal_symmetry_motivic_galois : True := trivial
+-- TODO(claim): universal_symmetry_motivic_galois
 
 -- ============================================================================
 -- Section 7: Research Problems

@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **Riemann Zeta Function**: The zeta function encodes prime distribution. 
 
-/-- **Theorem**: zeta(s) = sum 1/n^s for Re(s) > 1. -/
-theorem zeta_definition : True := trivial
+-- TODO(doc): **Theorem**: zeta(s) = sum 1/n^s for Re(s) > 1.
+-- TODO(claim): zeta_definition — was theorem zeta_definition : True := trivial
 
-/-- **Theorem**: Euler product: zeta(s) = prod_p 1/(1-p^{-s}). -/
-theorem euler_product : True := trivial
+-- TODO(doc): **Theorem**: Euler product: zeta(s) = prod_p 1/(1-p^{-s}).
+-- TODO(claim): euler_product — was theorem euler_product : True := trivial
 
-/-- **Theorem**: zeta(s) has meromorphic continuation to C with a simple pole at s=1. -/
-theorem analytic_continuation : True := trivial
+-- TODO(doc): **Theorem**: zeta(s) has meromorphic continuation to C with a simple pole at s=1.
+-- TODO(claim): analytic_continuation — was theorem analytic_continuation : True := trivial
 
-/-- **Theorem**: Functional equation relates zeta(s) to zeta(1-s). -/
-theorem functional_equation : True := trivial
+-- TODO(doc): **Theorem**: Functional equation relates zeta(s) to zeta(1-s).
+-- TODO(claim): functional_equation — was theorem functional_equation : True := trivial
 
 -- ============================================================================
 -- Section 2: Zeros of Zeta
@@ -42,17 +42,17 @@ theorem functional_equation : True := trivial
 
 --  **Zeros of Zeta**: The zeros of zeta encode deep arithmetic information. 
 
-/-- **Theorem**: Trivial zeros at s = -2, -4, -6, .... -/
-theorem trivial_zeros : True := trivial
+-- TODO(doc): **Theorem**: Trivial zeros at s = -2, -4, -6, ....
+-- TODO(claim): trivial_zeros — was theorem trivial_zeros : True := trivial
 
-/-- **Theorem**: Non-trivial zeros lie in the critical strip 0 < Re(s) < 1. -/
-theorem nontrivial_zeros : True := trivial
+-- TODO(doc): **Theorem**: Non-trivial zeros lie in the critical strip 0 < Re(s) < 1.
+-- TODO(claim): nontrivial_zeros — was theorem nontrivial_zeros : True := trivial
 
-/-- **Theorem**: Critical line: Re(s) = 1/2. -/
-theorem critical_line : True := trivial
+-- TODO(doc): **Theorem**: Critical line: Re(s) = 1/2.
+-- TODO(claim): critical_line — was theorem critical_line : True := trivial
 
-/-- **Theorem**: RH: all non-trivial zeros lie on the critical line. -/
-theorem rh_statement : True := trivial
+-- TODO(doc): **Theorem**: RH: all non-trivial zeros lie on the critical line.
+-- TODO(claim): rh_statement — was theorem rh_statement : True := trivial
 
 -- ============================================================================
 -- Section 3: Equivalent Formulations
@@ -60,17 +60,17 @@ theorem rh_statement : True := trivial
 
 --  **Equivalent Formulations**: RH has many equivalent formulations. 
 
-/-- **Theorem**: RH equivalent to tight bounds on pi(x) - Li(x). -/
-theorem rh_prime_counting : True := trivial
+-- TODO(doc): **Theorem**: RH equivalent to tight bounds on pi(x) - Li(x).
+-- TODO(claim): rh_prime_counting — was theorem rh_prime_counting : True := trivial
 
-/-- **Theorem**: RH equivalent to Mertens function bound M(n) = O(n^{1/2+epsilon}). -/
-theorem rh_mertens : True := trivial
+-- TODO(doc): **Theorem**: RH equivalent to Mertens function bound M(n) = O(n^{1/2+epsilon}).
+-- TODO(claim): rh_mertens — was theorem rh_mertens : True := trivial
 
-/-- **Theorem**: RH equivalent to Liouville function partial sums bound. -/
-theorem rh_liouville : True := trivial
+-- TODO(doc): **Theorem**: RH equivalent to Liouville function partial sums bound.
+-- TODO(claim): rh_liouville — was theorem rh_liouville : True := trivial
 
-/-- **Theorem**: RH connected to eigenvalues of random matrices. -/
-theorem rh_hermite_polynomials : True := trivial
+-- TODO(doc): **Theorem**: RH connected to eigenvalues of random matrices.
+-- TODO(claim): rh_hermite_polynomials — was theorem rh_hermite_polynomials : True := trivial
 
 -- ============================================================================
 -- Section 4: Partial Results
@@ -78,17 +78,17 @@ theorem rh_hermite_polynomials : True := trivial
 
 --  **Partial Results**: Many partial results are known. 
 
-/-- **Theorem**: Hardy: infinitely many zeros on critical line. -/
-theorem hardy_zeta : True := trivial
+-- TODO(doc): **Theorem**: Hardy: infinitely many zeros on critical line.
+-- TODO(claim): hardy_zeta — was theorem hardy_zeta : True := trivial
 
-/-- **Theorem**: Selberg: positive proportion of zeros on critical line. -/
-theorem selberg_theorem : True := trivial
+-- TODO(doc): **Theorem**: Selberg: positive proportion of zeros on critical line.
+-- TODO(claim): selberg_theorem — was theorem selberg_theorem : True := trivial
 
-/-- **Theorem**: Conrey: at least 2/5 of zeros on critical line. -/
-theorem conrey_result : True := trivial
+-- TODO(doc): **Theorem**: Conrey: at least 2/5 of zeros on critical line.
+-- TODO(claim): conrey_result — was theorem conrey_result : True := trivial
 
-/-- **Theorem**: Gonek-Ng-Rodriguez: conditional improvements. -/
-theorem gmr_result : True := trivial
+-- TODO(doc): **Theorem**: Gonek-Ng-Rodriguez: conditional improvements.
+-- TODO(claim): gmr_result — was theorem gmr_result : True := trivial
 
 -- ============================================================================
 -- Section 5: Generalized RH
@@ -96,30 +96,30 @@ theorem gmr_result : True := trivial
 
 --  **Generalized RH**: Generalized RH extends to Dirichlet L-functions. 
 
-/-- **Theorem**: GRH: RH for all Dirichlet L-functions. -/
-theorem grh_statement : True := trivial
+-- TODO(doc): **Theorem**: GRH: RH for all Dirichlet L-functions.
+-- TODO(claim): grh_statement — was theorem grh_statement : True := trivial
 
-/-- **Theorem**: GRH implies efficient primality testing. -/
-theorem grh_consequences : True := trivial
+-- TODO(doc): **Theorem**: GRH implies efficient primality testing.
+-- TODO(claim): grh_consequences — was theorem grh_consequences : True := trivial
 
-/-- **Theorem**: Extended RH for Hecke L-functions. -/
-theorem extended_rh : True := trivial
+-- TODO(doc): **Theorem**: Extended RH for Hecke L-functions.
+-- TODO(claim): extended_rh — was theorem extended_rh : True := trivial
 
-/-- **Theorem**: Grand RH for all automorphic L-functions. -/
-theorem grand_rh : True := trivial
+-- TODO(doc): **Theorem**: Grand RH for all automorphic L-functions.
+-- TODO(claim): grand_rh — was theorem grand_rh : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: RH governs prime distribution — SYLVA information principle. -/
-theorem rh_prime_distribution : True := trivial
+-- TODO(doc): **Theorem**: RH governs prime distribution — SYLVA information principle.
+-- TODO(claim): rh_prime_distribution — was theorem rh_prime_distribution : True := trivial
 
-/-- **Theorem**: RH connected to random matrix theory — SYLVA universality. -/
-theorem rh_random_matrix : True := trivial
+-- TODO(doc): **Theorem**: RH connected to random matrix theory — SYLVA universality.
+-- TODO(claim): rh_random_matrix — was theorem rh_random_matrix : True := trivial
 
-/-- **Theorem**: RH is a Millennium Prize Problem — SYLVA mathematical depth. -/
-theorem rh_millennium : True := trivial
+-- TODO(doc): **Theorem**: RH is a Millennium Prize Problem — SYLVA mathematical depth.
+-- TODO(claim): rh_millennium — was theorem rh_millennium : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

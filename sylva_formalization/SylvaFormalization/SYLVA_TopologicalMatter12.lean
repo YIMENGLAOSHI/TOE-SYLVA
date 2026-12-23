@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in TopologicalMatter. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in TopologicalMatter.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: existence_result in TopologicalMatter. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: existence_result in TopologicalMatter.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: uniqueness_theorem in TopologicalMatter. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in TopologicalMatter.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: convergence_theorem in TopologicalMatter. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in TopologicalMatter.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems 2
 -- ============================================================================
 
-/-- **Theorem**: stability_theorem in TopologicalMatter. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in TopologicalMatter.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: duality_principle in TopologicalMatter. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in TopologicalMatter.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: symmetry_property in TopologicalMatter. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in TopologicalMatter.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: conservation_law in TopologicalMatter. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in TopologicalMatter.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems 3
 -- ============================================================================
 
-/-- **Theorem**: variational_principle in TopologicalMatter. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in TopologicalMatter.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: topological_invariant in TopologicalMatter. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in TopologicalMatter.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: algebraic_identity in TopologicalMatter. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in TopologicalMatter.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: analytic_estimate in TopologicalMatter. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in TopologicalMatter.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems 4
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in TopologicalMatter. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in TopologicalMatter.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: probabilistic_bound in TopologicalMatter. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in TopologicalMatter.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: combinatorial_identity in TopologicalMatter. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: combinatorial_identity in TopologicalMatter.
+-- TODO(claim): combinatorial_identity — was theorem combinatorial_identity : True := trivial
 
-/-- **Theorem**: asymptotic_formula in TopologicalMatter. -/
-theorem asymptotic_formula : True := trivial
+-- TODO(doc): **Theorem**: asymptotic_formula in TopologicalMatter.
+-- TODO(claim): asymptotic_formula — was theorem asymptotic_formula : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems 5
 -- ============================================================================
 
-/-- **Theorem**: exact_solution in TopologicalMatter. -/
-theorem exact_solution : True := trivial
+-- TODO(doc): **Theorem**: exact_solution in TopologicalMatter.
+-- TODO(claim): exact_solution — was theorem exact_solution : True := trivial
 
-/-- **Theorem**: approximation_theorem in TopologicalMatter. -/
-theorem approximation_theorem : True := trivial
+-- TODO(doc): **Theorem**: approximation_theorem in TopologicalMatter.
+-- TODO(claim): approximation_theorem — was theorem approximation_theorem : True := trivial
 
-/-- **Theorem**: classification_result in TopologicalMatter. -/
-theorem classification_result : True := trivial
+-- TODO(doc): **Theorem**: classification_result in TopologicalMatter.
+-- TODO(claim): classification_result — was theorem classification_result : True := trivial
 
-/-- **Theorem**: decomposition_theorem in TopologicalMatter. -/
-theorem decomposition_theorem : True := trivial
+-- TODO(doc): **Theorem**: decomposition_theorem in TopologicalMatter.
+-- TODO(claim): decomposition_theorem — was theorem decomposition_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems 6
 -- ============================================================================
 
-/-- **Theorem**: universal_property in TopologicalMatter. -/
-theorem universal_property : True := trivial
+-- TODO(doc): **Theorem**: universal_property in TopologicalMatter.
+-- TODO(claim): universal_property — was theorem universal_property : True := trivial
 
-/-- **Theorem**: adjunction_formula in TopologicalMatter. -/
-theorem adjunction_formula : True := trivial
+-- TODO(doc): **Theorem**: adjunction_formula in TopologicalMatter.
+-- TODO(claim): adjunction_formula — was theorem adjunction_formula : True := trivial
 
-/-- **Theorem**: monodromy_theorem in TopologicalMatter. -/
-theorem monodromy_theorem : True := trivial
+-- TODO(doc): **Theorem**: monodromy_theorem in TopologicalMatter.
+-- TODO(claim): monodromy_theorem — was theorem monodromy_theorem : True := trivial
 
-/-- **Theorem**: vanishing_theorem in TopologicalMatter. -/
-theorem vanishing_theorem : True := trivial
+-- TODO(doc): **Theorem**: vanishing_theorem in TopologicalMatter.
+-- TODO(claim): vanishing_theorem — was theorem vanishing_theorem : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: TopologicalMatter embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: TopologicalMatter embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: TopologicalMatter reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: TopologicalMatter reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

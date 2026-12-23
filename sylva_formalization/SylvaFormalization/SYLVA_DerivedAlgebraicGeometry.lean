@@ -23,14 +23,14 @@ open Real SYLVA_Hierarchy
 
 --  **Foundations**: Basic definitions and structures. 
 
-/-- **Theorem**: Foundations result 1 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_foundations_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 1 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_foundations_1 — was theorem derivedalgebraicgeometry_foundations_1 : True := trivial
 
-/-- **Theorem**: Foundations result 2 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_foundations_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 2 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_foundations_2 — was theorem derivedalgebraicgeometry_foundations_2 : True := trivial
 
-/-- **Theorem**: Foundations result 3 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_foundations_3 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 3 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_foundations_3 — was theorem derivedalgebraicgeometry_foundations_3 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theory
@@ -38,14 +38,14 @@ theorem derivedalgebraicgeometry_foundations_3 : True := trivial
 
 --  **Core Theory**: Central theoretical results. 
 
-/-- **Theorem**: Core Theory result 1 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_core_theory_1 : True := trivial
+-- TODO(doc): **Theorem**: Core Theory result 1 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_core_theory_1 — was theorem derivedalgebraicgeometry_core_theory_1 : True := trivial
 
-/-- **Theorem**: Core Theory result 2 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_core_theory_2 : True := trivial
+-- TODO(doc): **Theorem**: Core Theory result 2 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_core_theory_2 — was theorem derivedalgebraicgeometry_core_theory_2 : True := trivial
 
-/-- **Theorem**: Core Theory result 3 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_core_theory_3 : True := trivial
+-- TODO(doc): **Theorem**: Core Theory result 3 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_core_theory_3 — was theorem derivedalgebraicgeometry_core_theory_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Key Theorems
@@ -53,14 +53,14 @@ theorem derivedalgebraicgeometry_core_theory_3 : True := trivial
 
 --  **Key Theorems**: Fundamental theorems. 
 
-/-- **Theorem**: Key Theorems result 1 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_key_theorems_1 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 1 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_key_theorems_1 — was theorem derivedalgebraicgeometry_key_theorems_1 : True := trivial
 
-/-- **Theorem**: Key Theorems result 2 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_key_theorems_2 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 2 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_key_theorems_2 — was theorem derivedalgebraicgeometry_key_theorems_2 : True := trivial
 
-/-- **Theorem**: Key Theorems result 3 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_key_theorems_3 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 3 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_key_theorems_3 — was theorem derivedalgebraicgeometry_key_theorems_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Applications
@@ -68,14 +68,14 @@ theorem derivedalgebraicgeometry_key_theorems_3 : True := trivial
 
 --  **Applications**: Practical applications. 
 
-/-- **Theorem**: Applications result 1 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_applications_1 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 1 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_applications_1 — was theorem derivedalgebraicgeometry_applications_1 : True := trivial
 
-/-- **Theorem**: Applications result 2 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_applications_2 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 2 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_applications_2 — was theorem derivedalgebraicgeometry_applications_2 : True := trivial
 
-/-- **Theorem**: Applications result 3 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_applications_3 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 3 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_applications_3 — was theorem derivedalgebraicgeometry_applications_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Modern Developments
@@ -83,14 +83,14 @@ theorem derivedalgebraicgeometry_applications_3 : True := trivial
 
 --  **Modern Developments**: Recent advances. 
 
-/-- **Theorem**: Modern Developments result 1 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_modern_developments_1 : True := trivial
+-- TODO(doc): **Theorem**: Modern Developments result 1 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_modern_developments_1 — was theorem derivedalgebraicgeometry_modern_developments_1 : True := trivial
 
-/-- **Theorem**: Modern Developments result 2 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_modern_developments_2 : True := trivial
+-- TODO(doc): **Theorem**: Modern Developments result 2 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_modern_developments_2 — was theorem derivedalgebraicgeometry_modern_developments_2 : True := trivial
 
-/-- **Theorem**: Modern Developments result 3 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_modern_developments_3 : True := trivial
+-- TODO(doc): **Theorem**: Modern Developments result 3 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_modern_developments_3 — was theorem derivedalgebraicgeometry_modern_developments_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: Connections
@@ -98,27 +98,27 @@ theorem derivedalgebraicgeometry_modern_developments_3 : True := trivial
 
 --  **Connections**: Relations to other fields. 
 
-/-- **Theorem**: Connections result 1 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_connections_1 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 1 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_connections_1 — was theorem derivedalgebraicgeometry_connections_1 : True := trivial
 
-/-- **Theorem**: Connections result 2 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_connections_2 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 2 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_connections_2 — was theorem derivedalgebraicgeometry_connections_2 : True := trivial
 
-/-- **Theorem**: Connections result 3 in Derived Algebraic Geometry. -/
-theorem derivedalgebraicgeometry_connections_3 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 3 in Derived Algebraic Geometry.
+-- TODO(claim): derivedalgebraicgeometry_connections_3 — was theorem derivedalgebraicgeometry_connections_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Derived Algebraic Geometry. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Derived Algebraic Geometry.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 for Derived Algebraic Geometry. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Derived Algebraic Geometry.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 for Derived Algebraic Geometry. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Derived Algebraic Geometry.
+-- TODO(claim): sylva_connection_3 — was theorem sylva_connection_3 : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

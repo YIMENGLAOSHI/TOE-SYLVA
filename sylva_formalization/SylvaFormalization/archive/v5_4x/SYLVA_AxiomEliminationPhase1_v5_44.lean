@@ -21,38 +21,38 @@ set_option autoImplicit true
 
 namespace AxiomEliminationPhase1
 
-/-- 第一阶段目标：Cook-Levin 定理 -/
-theorem cookLevin_target : True := trivial
+-- TODO(doc): 第一阶段目标：Cook-Levin 定理
+-- TODO(claim): cookLevin_target — was theorem cookLevin_target : True := trivial
 
-/-- 第一阶段目标：SAT NP Complete -/
-theorem satNPComplete_target : True := trivial
+-- TODO(doc): 第一阶段目标：SAT NP Complete
+-- TODO(claim): satNPComplete_target — was theorem satNPComplete_target : True := trivial
 
-/-- 第一阶段目标：Polynomial Time 定义 -/
-theorem polynomialTime_target : True := trivial
+-- TODO(doc): 第一阶段目标：Polynomial Time 定义
+-- TODO(claim): polynomialTime_target — was theorem polynomialTime_target : True := trivial
 
-/-- 第一阶段目标：TM 模拟 -/
-theorem tmSimulation_target : True := trivial
+-- TODO(doc): 第一阶段目标：TM 模拟
+-- TODO(claim): tmSimulation_target — was theorem tmSimulation_target : True := trivial
 
-/-- 第一阶段目标：Bellman 方程 -/
-theorem bellman_target : True := trivial
+-- TODO(doc): 第一阶段目标：Bellman 方程
+-- TODO(claim): bellman_target — was theorem bellman_target : True := trivial
 
-/-- 第一阶段目标：Information Geometry -/
-theorem informationGeometry_target : True := trivial
+-- TODO(doc): 第一阶段目标：Information Geometry
+-- TODO(claim): informationGeometry_target — was theorem informationGeometry_target : True := trivial
 
-/-- 第一阶段目标：Berry Connection -/
-theorem berryConnection_target : True := trivial
+-- TODO(doc): 第一阶段目标：Berry Connection
+-- TODO(claim): berryConnection_target — was theorem berryConnection_target : True := trivial
 
-/-- 第一阶段目标：Berry Curvature -/
-theorem berryCurvature_target : True := trivial
+-- TODO(doc): 第一阶段目标：Berry Curvature
+-- TODO(claim): berryCurvature_target — was theorem berryCurvature_target : True := trivial
 
-/-- 第一阶段目标：Chern Number -/
-theorem chernNumber_target : True := trivial
+-- TODO(doc): 第一阶段目标：Chern Number
+-- TODO(claim): chernNumber_target — was theorem chernNumber_target : True := trivial
 
-/-- 第一阶段目标：Higgs 基础 -/
-theorem higgsBasis_target : True := trivial
+-- TODO(doc): 第一阶段目标：Higgs 基础
+-- TODO(claim): higgsBasis_target — was theorem higgsBasis_target : True := trivial
 
-/-- 第一阶段目标：SM 基础 -/
-theorem smBasis_target : True := trivial
+-- TODO(doc): 第一阶段目标：SM 基础
+-- TODO(claim): smBasis_target — was theorem smBasis_target : True := trivial
 
 -- ============================================================================
 -- §2. 消除策略

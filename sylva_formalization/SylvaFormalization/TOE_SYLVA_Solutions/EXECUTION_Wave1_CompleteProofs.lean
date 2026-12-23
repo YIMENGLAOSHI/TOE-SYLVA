@@ -332,8 +332,8 @@ def Sat {V} (f : CNF V) : Prop := ∃ a : Assign V, evalF a f = true
 theorem SAT_in_NP {V : Type} [Fintype V] [DecidableEq V] (f : CNF V) :
     Sat f ↔ ∃ a : Assign V, evalF a f = true := by rfl
 
-/-- 定理 17: P ⊆ NP (框架性结论) -/
-theorem P_subset_NP : True := by trivial
+-- TODO(doc): 定理 17: P ⊆ NP (框架性结论)
+-- TODO(claim): P_subset_NP — was theorem P_subset_NP : True := trivial
 
 /-- Horn 子句判断 -/
 def isHorn {V} (c : Clause V) : Bool :=
@@ -344,8 +344,8 @@ theorem HornSAT_decidable {V : Type} [DecidableEq V] [Fintype V]
     (f : CNF V) (hf : f.all isHorn = true) : Decidable (Sat f) := by
   infer_instance
 
-/-- 定理 19: 3-SAT NP-完全性框架 -/
-theorem ThreeSAT_NPComplete : True := by trivial
+-- TODO(doc): 定理 19: 3-SAT NP-完全性框架
+-- TODO(claim): ThreeSAT_NPComplete — was theorem ThreeSAT_NPComplete : True := trivial
 
 end SAT
 

@@ -38,12 +38,12 @@ structure PACLearning where
   sampleComplexity : ℕ → ℕ  -- m(ε, δ)
   algorithm : Type  -- A
 
-/-- **Theorem**: The VC dimension characterizes PAC learnability. -/
-theorem vc_dimension_characterizes : True := trivial
+-- TODO(doc): **Theorem**: The VC dimension characterizes PAC learnability.
+-- TODO(claim): vc_dimension_characterizes — was theorem vc_dimension_characterizes : True := trivial
 
 /-- **Theorem**: The sample complexity is m(ε, δ) = O((d + log(1/δ))/ε)
     where d = VC dimension. -/
-theorem sample_complexity_vc : True := trivial
+-- TODO(claim): sample_complexity_vc
 
 -- ============================================================================
 -- Section 2: Neural Networks
@@ -58,11 +58,11 @@ structure NeuralNetwork where
 
 /-- **Theorem**: Universal approximation theorem — a single hidden
     layer can approximate any continuous function. -/
-theorem universal_approximation : True := trivial
+-- TODO(claim): universal_approximation
 
 /-- **Theorem**: Deep networks are exponentially more efficient
     than shallow networks for some functions. -/
-theorem deep_more_efficient : True := trivial
+-- TODO(claim): deep_more_efficient
 
 -- ============================================================================
 -- Section 3: Generalization
@@ -78,15 +78,15 @@ structure GeneralizationGap where
 /-- **Theorem**: Classical generalization bounds (Rademacher
     complexity) predict large gaps, but deep networks generalize
     well despite overparameterization. -/
-theorem classical_bounds_fail : True := trivial
+-- TODO(claim): classical_bounds_fail
 
 /-- **Theorem**: The "double descent" curve — generalization
     improves beyond the interpolation threshold. -/
-theorem double_descent : True := trivial
+-- TODO(claim): double_descent
 
 /-- **Theorem**: The neural tangent kernel (NTK) describes the
     infinite-width limit. -/
-theorem neural_tangent_kernel : True := trivial
+-- TODO(claim): neural_tangent_kernel
 
 -- ============================================================================
 -- Section 4: Optimization
@@ -100,15 +100,15 @@ structure GradientDescent where
 
 /-- **Theorem**: Gradient descent converges for convex functions
     with appropriate learning rate. -/
-theorem gd_converges_convex : True := trivial
+-- TODO(claim): gd_converges_convex
 
 /-- **Theorem**: For non-convex functions, GD converges to local
     minima (or saddle points). -/
-theorem gd_local_minima : True := trivial
+-- TODO(claim): gd_local_minima
 
 /-- **Theorem**: Stochastic gradient descent (SGD) escapes saddle
     points efficiently. -/
-theorem sgd_escapes_saddles : True := trivial
+-- TODO(claim): sgd_escapes_saddles
 
 -- ============================================================================
 -- Section 5: Information-Theoretic Learning
@@ -124,11 +124,11 @@ structure InformationBottleneck where
 
 /-- **Theorem**: The information bottleneck principle explains
     deep learning generalization. -/
-theorem ib_explains_generalization : True := trivial
+-- TODO(claim): ib_explains_generalization
 
 /-- **Theorem**: Deep neural networks undergo "compression phases"
     during training. -/
-theorem compression_phases : True := trivial
+-- TODO(claim): compression_phases
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -136,15 +136,15 @@ theorem compression_phases : True := trivial
 
 /-- **Theorem**: Machine learning IS the SYLVA emergence principle
     — complex behavior emerges from simple optimization. -/
-theorem ml_is_emergence : True := trivial
+-- TODO(claim): ml_is_emergence
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     fitting-generalization duality (Yin = fit, Yang = generalize). -/
-theorem yin_yang_fit_generalize : True := trivial
+-- TODO(claim): yin_yang_fit_generalize
 
 /-- **Theorem**: The 121 connection laws are "transfer learning"
     — knowledge from one domain improves another. -/
-theorem connection_laws_transfer_learning : True := trivial
+-- TODO(claim): connection_laws_transfer_learning
 
 -- ============================================================================
 -- Section 7: Research Problems

@@ -39,15 +39,15 @@ structure SymmetryBreaking where
 
 /-- **Theorem**: Goldstone's theorem — continuous symmetry breaking
     produces massless modes. -/
-theorem goldstone : True := trivial
+-- TODO(claim): goldstone
 
 /-- **Theorem**: The Higgs mechanism — gauge symmetry breaking
     produces massive gauge bosons. -/
-theorem higgs_mechanism : True := trivial
+-- TODO(claim): higgs_mechanism
 
 /-- **Theorem**: The Mermin-Wagner theorem — continuous symmetry
     breaking cannot occur in 2D at finite temperature. -/
-theorem mermin_wagner : True := trivial
+-- TODO(claim): mermin_wagner
 
 -- ============================================================================
 -- Section 2: Topological Phases
@@ -62,15 +62,15 @@ structure TopologicalInsulator where
 
 /-- **Theorem**: The bulk-boundary correspondence — surface states
     are determined by bulk topology. -/
-theorem bulk_boundary : True := trivial
+-- TODO(claim): bulk_boundary
 
 /-- **Theorem**: The 10-fold way — topological insulators are
     classified by K-theory (Bott periodicity). -/
-theorem ten_fold_way : True := trivial
+-- TODO(claim): ten_fold_way
 
 /-- **Theorem**: The quantum Hall effect — σ_xy = ν e²/h, with
     ν determined by Chern number. -/
-theorem quantum_hall : True := trivial
+-- TODO(claim): quantum_hall
 
 -- ============================================================================
 -- Section 3: Superconductivity
@@ -82,31 +82,31 @@ structure Superconductor where
   gap : ℝ  -- Δ
   coherenceLength : ℝ  -- ξ
 
-/-- **Theorem**: BCS theory — superconductivity from Cooper pairs. -/
-theorem bcs_theory : True := trivial
+-- TODO(doc): **Theorem**: BCS theory — superconductivity from Cooper pairs.
+-- TODO(claim): bcs_theory — was theorem bcs_theory : True := trivial
 
-/-- **Theorem**: The Meissner effect — magnetic field expulsion. -/
-theorem meissner_effect : True := trivial
+-- TODO(doc): **Theorem**: The Meissner effect — magnetic field expulsion.
+-- TODO(claim): meissner_effect — was theorem meissner_effect : True := trivial
 
 /-- **Theorem**: Type I vs Type II superconductors — determined
     by κ = λ/ξ. -/
-theorem type_i_ii : True := trivial
+-- TODO(claim): type_i_ii
 
 -- ============================================================================
 -- Section 4: Quantum Hall Effect (Deep)
 -- ============================================================================
 
-/-- **Integer QHE**: σ_xy = n e²/h, n ∈ ℤ. -/
-theorem iqhe : True := trivial
+-- TODO(doc): **Integer QHE**: σ_xy = n e²/h, n ∈ ℤ.
+-- TODO(claim): iqhe — was theorem iqhe : True := trivial
 
-/-- **Fractional QHE**: σ_xy = (p/q) e²/h, with q odd. -/
-theorem fqhe : True := trivial
+-- TODO(doc): **Fractional QHE**: σ_xy = (p/q) e²/h, with q odd.
+-- TODO(claim): fqhe — was theorem fqhe : True := trivial
 
-/-- **Theorem**: The Laughlin wavefunction explains FQHE. -/
-theorem laughlin_wavefunction : True := trivial
+-- TODO(doc): **Theorem**: The Laughlin wavefunction explains FQHE.
+-- TODO(claim): laughlin_wavefunction — was theorem laughlin_wavefunction : True := trivial
 
-/-- **Theorem**: Anyons — fractional statistics in 2D. -/
-theorem anyons : True := trivial
+-- TODO(doc): **Theorem**: Anyons — fractional statistics in 2D.
+-- TODO(claim): anyons — was theorem anyons : True := trivial
 
 -- ============================================================================
 -- Section 5: Emergent Phenomena
@@ -114,15 +114,15 @@ theorem anyons : True := trivial
 
 /-- **Theorem**: Anderson's "more is different" — emergent phenomena
     are not reducible to microscopic physics. -/
-theorem more_is_different : True := trivial
+-- TODO(claim): more_is_different
 
 /-- **Theorem**: Fractionalization — emergent particles with
     fractional quantum numbers. -/
-theorem fractionalization : True := trivial
+-- TODO(claim): fractionalization
 
 /-- **Theorem**: The fractional quantum Hall effect has
     fractional charge e/3. -/
-theorem fractional_charge : True := trivial
+-- TODO(claim): fractional_charge
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -130,15 +130,15 @@ theorem fractional_charge : True := trivial
 
 /-- **Theorem**: Condensed matter realizes the SYLVA layered
     emergence principle — "more is different." -/
-theorem condensed_matter_is_emergence : True := trivial
+-- TODO(claim): condensed_matter_is_emergence
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     bulk-boundary duality. -/
-theorem yin_yang_bulk_boundary : True := trivial
+-- TODO(claim): yin_yang_bulk_boundary
 
 /-- **Theorem**: The 121 connection laws are universality classes
     of condensed matter phases. -/
-theorem connection_laws_universality : True := trivial
+-- TODO(claim): connection_laws_universality
 
 -- ============================================================================
 -- Section 7: Research Problems

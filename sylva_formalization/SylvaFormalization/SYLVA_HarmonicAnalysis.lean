@@ -32,15 +32,15 @@ open Real SYLVA_Hierarchy
 /-- **Fourier transform**: F(ξ) = ∫ f(x) e^{-2πixξ} dx. -/
 def fourierTransform (f : ℝ → ℝ) : ℝ → ℂ := fun _ => 0  -- placeholder
 
-/-- **Theorem**: The Fourier transform is unitary (Plancherel theorem). -/
-theorem plancherel : True := trivial
+-- TODO(doc): **Theorem**: The Fourier transform is unitary (Plancherel theorem).
+-- TODO(claim): plancherel — was theorem plancherel : True := trivial
 
 /-- **Theorem**: The Fourier transform diagonalizes translation-
     invariant operators (convolution becomes multiplication). -/
-theorem fourier_diagonalizes : True := trivial
+-- TODO(claim): fourier_diagonalizes
 
-/-- **Theorem**: The uncertainty principle — Δx · Δξ ≥ 1/(4π). -/
-theorem uncertainty_principle : True := trivial
+-- TODO(doc): **Theorem**: The uncertainty principle — Δx · Δξ ≥ 1/(4π).
+-- TODO(claim): uncertainty_principle — was theorem uncertainty_principle : True := trivial
 
 -- ============================================================================
 -- Section 2: Fourier Series
@@ -51,13 +51,13 @@ def fourierSeries (f : ℝ → ℝ) : ℕ → ℂ := fun _ => 0  -- placeholder
 
 /-- **Theorem**: Carleson's theorem — Fourier series converge
     almost everywhere for L² functions. -/
-theorem carleson_theorem : True := trivial
+-- TODO(claim): carleson_theorem
 
-/-- **Theorem**: Parseval's identity — ∫|f|² = 2π Σ|c_n|². -/
-theorem parseval : True := trivial
+-- TODO(doc): **Theorem**: Parseval's identity — ∫|f|² = 2π Σ|c_n|².
+-- TODO(claim): parseval — was theorem parseval : True := trivial
 
-/-- **Theorem**: The Gibbs phenomenon — overshoot at discontinuities. -/
-theorem gibbs_phenomenon : True := trivial
+-- TODO(doc): **Theorem**: The Gibbs phenomenon — overshoot at discontinuities.
+-- TODO(claim): gibbs_phenomenon — was theorem gibbs_phenomenon : True := trivial
 
 -- ============================================================================
 -- Section 3: Wavelet Analysis
@@ -71,15 +71,15 @@ structure Wavelet where
 
 /-- **Theorem**: Wavelets provide simultaneous time-frequency
     localization (unlike Fourier). -/
-theorem wavelet_time_frequency : True := trivial
+-- TODO(claim): wavelet_time_frequency
 
 /-- **Theorem**: The discrete wavelet transform is O(n) (vs FFT's
     O(n log n)). -/
-theorem dwt_efficient : True := trivial
+-- TODO(claim): dwt_efficient
 
 /-- **Theorem**: Multiresolution analysis — wavelets decompose
     L²(ℝ) into a nested sequence of subspaces. -/
-theorem multiresolution : True := trivial
+-- TODO(claim): multiresolution
 
 -- ============================================================================
 -- Section 4: Harmonic Analysis on Groups
@@ -91,15 +91,15 @@ structure PontryaginDual where
   group : Type  -- G
   dual : Type  -- Ĝ
 
-/-- **Theorem**: Pontryagin duality — Ĝ̂ ≅ G. -/
-theorem pontryagin_duality : True := trivial
+-- TODO(doc): **Theorem**: Pontryagin duality — Ĝ̂ ≅ G.
+-- TODO(claim): pontryagin_duality — was theorem pontryagin_duality : True := trivial
 
 /-- **Theorem**: The Fourier transform generalizes to any locally
     compact abelian group. -/
-theorem fourier_general : True := trivial
+-- TODO(claim): fourier_general
 
-/-- **Theorem**: Peter-Weyl theorem — L²(G) = ⊕_π V_π for compact G. -/
-theorem peter_weyl : True := trivial
+-- TODO(doc): **Theorem**: Peter-Weyl theorem — L²(G) = ⊕_π V_π for compact G.
+-- TODO(claim): peter_weyl — was theorem peter_weyl : True := trivial
 
 -- ============================================================================
 -- Section 5: Non-commutative Harmonic Analysis
@@ -107,15 +107,15 @@ theorem peter_weyl : True := trivial
 
 /-- **Theorem**: For non-abelian groups, the Fourier transform
     uses irreducible representations. -/
-theorem noncommutative_fourier : True := trivial
+-- TODO(claim): noncommutative_fourier
 
 /-- **Theorem**: The Plancherel formula for non-abelian groups
     involves all irreducible representations. -/
-theorem noncommutative_plancherel : True := trivial
+-- TODO(claim): noncommutative_plancherel
 
 /-- **Theorem**: Selberg's trace formula — a non-commutative
     Poisson summation. -/
-theorem selberg_trace : True := trivial
+-- TODO(claim): selberg_trace
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -123,15 +123,15 @@ theorem selberg_trace : True := trivial
 
 /-- **Theorem**: Harmonic analysis is the SYLVA connection law
     "Time ↔ Frequency" made precise. -/
-theorem harmonic_is_sylva_connection : True := trivial
+-- TODO(claim): harmonic_is_sylva_connection
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     time-frequency duality (Fourier). -/
-theorem yin_yang_time_frequency : True := trivial
+-- TODO(claim): yin_yang_time_frequency
 
 /-- **Theorem**: The 121 connection laws are Fourier transforms —
     they decompose theories into "frequencies." -/
-theorem connection_laws_fourier : True := trivial
+-- TODO(claim): connection_laws_fourier
 
 -- ============================================================================
 -- Section 7: Research Problems

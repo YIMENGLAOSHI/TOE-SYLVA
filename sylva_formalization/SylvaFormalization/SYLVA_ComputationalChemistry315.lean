@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in ComputationalChemistry3 module 15. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in ComputationalChemistry3 module 15.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: existence_result in ComputationalChemistry3 module 15. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: existence_result in ComputationalChemistry3 module 15.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: uniqueness_theorem in ComputationalChemistry3 module 15. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in ComputationalChemistry3 module 15.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: convergence_theorem in ComputationalChemistry3 module 15. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in ComputationalChemistry3 module 15.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: stability_theorem in ComputationalChemistry3 module 15. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in ComputationalChemistry3 module 15.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: duality_principle in ComputationalChemistry3 module 15. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in ComputationalChemistry3 module 15.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: symmetry_property in ComputationalChemistry3 module 15. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in ComputationalChemistry3 module 15.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: conservation_law in ComputationalChemistry3 module 15. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in ComputationalChemistry3 module 15.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: variational_principle in ComputationalChemistry3 module 15. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in ComputationalChemistry3 module 15.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: topological_invariant in ComputationalChemistry3 module 15. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in ComputationalChemistry3 module 15.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: algebraic_identity in ComputationalChemistry3 module 15. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in ComputationalChemistry3 module 15.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: analytic_estimate in ComputationalChemistry3 module 15. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in ComputationalChemistry3 module 15.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in ComputationalChemistry3 module 15. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in ComputationalChemistry3 module 15.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: probabilistic_bound in ComputationalChemistry3 module 15. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in ComputationalChemistry3 module 15.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: computational_complexity in ComputationalChemistry3 module 15. -/
-theorem computational_complexity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: computational_complexity in ComputationalChemistry3 module 15.
+-- TODO(claim): computational_complexity_4_3 — was theorem computational_complexity_4_3 : True := trivial
 
-/-- **Theorem**: information_theoretic_bound in ComputationalChemistry3 module 15. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: information_theoretic_bound in ComputationalChemistry3 module 15.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: physical_prediction in ComputationalChemistry3 module 15. -/
-theorem physical_prediction_5_1 : True := trivial
+-- TODO(doc): **Theorem**: physical_prediction in ComputationalChemistry3 module 15.
+-- TODO(claim): physical_prediction_5_1 — was theorem physical_prediction_5_1 : True := trivial
 
-/-- **Theorem**: biological_principle in ComputationalChemistry3 module 15. -/
-theorem biological_principle_5_2 : True := trivial
+-- TODO(doc): **Theorem**: biological_principle in ComputationalChemistry3 module 15.
+-- TODO(claim): biological_principle_5_2 — was theorem biological_principle_5_2 : True := trivial
 
-/-- **Theorem**: economic_equilibrium in ComputationalChemistry3 module 15. -/
-theorem economic_equilibrium_5_3 : True := trivial
+-- TODO(doc): **Theorem**: economic_equilibrium in ComputationalChemistry3 module 15.
+-- TODO(claim): economic_equilibrium_5_3 — was theorem economic_equilibrium_5_3 : True := trivial
 
-/-- **Theorem**: engineering_constraint in ComputationalChemistry3 module 15. -/
-theorem engineering_constraint_5_4 : True := trivial
+-- TODO(doc): **Theorem**: engineering_constraint in ComputationalChemistry3 module 15.
+-- TODO(claim): engineering_constraint_5_4 — was theorem engineering_constraint_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: optimality_condition in ComputationalChemistry3 module 15. -/
-theorem optimality_condition_6_1 : True := trivial
+-- TODO(doc): **Theorem**: optimality_condition in ComputationalChemistry3 module 15.
+-- TODO(claim): optimality_condition_6_1 — was theorem optimality_condition_6_1 : True := trivial
 
-/-- **Theorem**: robustness_property in ComputationalChemistry3 module 15. -/
-theorem robustness_property_6_2 : True := trivial
+-- TODO(doc): **Theorem**: robustness_property in ComputationalChemistry3 module 15.
+-- TODO(claim): robustness_property_6_2 — was theorem robustness_property_6_2 : True := trivial
 
-/-- **Theorem**: scalability_result in ComputationalChemistry3 module 15. -/
-theorem scalability_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: scalability_result in ComputationalChemistry3 module 15.
+-- TODO(claim): scalability_result_6_3 — was theorem scalability_result_6_3 : True := trivial
 
-/-- **Theorem**: modularity_principle in ComputationalChemistry3 module 15. -/
-theorem modularity_principle_6_4 : True := trivial
+-- TODO(doc): **Theorem**: modularity_principle in ComputationalChemistry3 module 15.
+-- TODO(claim): modularity_principle_6_4 — was theorem modularity_principle_6_4 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: ComputationalChemistry3 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: ComputationalChemistry3 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: ComputationalChemistry3 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: ComputationalChemistry3 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

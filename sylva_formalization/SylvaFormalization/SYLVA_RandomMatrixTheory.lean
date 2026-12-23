@@ -50,7 +50,7 @@ structure GSE where
 
 /-- **Theorem**: The three Gaussian ensembles correspond to the three
     Dyson classes (β = 1, 2, 4). -/
-theorem three_dyson_classes : True := trivial
+-- TODO(claim): three_dyson_classes
 
 -- ============================================================================
 -- Section 2: Eigenvalue Statistics
@@ -58,19 +58,19 @@ theorem three_dyson_classes : True := trivial
 
 /-- **Wigner semicircle law**: The eigenvalue density of large GOE
     matrices follows a semicircle. -/
-theorem wigner_semicircle : True := trivial
+-- TODO(claim): wigner_semicircle
 
 /-- **Theorem**: The level spacing distribution follows the Wigner-Dyson
     surmise. -/
-theorem wigner_dyson_spacing : True := trivial
+-- TODO(claim): wigner_dyson_spacing
 
 /-- **Theorem**: The spectral rigidity Δ₃(L) follows the Dyson-Mehta
     formula. -/
-theorem dyson_mehta_rigidity : True := trivial
+-- TODO(claim): dyson_mehta_rigidity
 
 /-- **Theorem**: The number variance Σ²(L) follows the logarithmic
     growth. -/
-theorem number_variance_log : True := trivial
+-- TODO(claim): number_variance_log
 
 -- ============================================================================
 -- Section 3: Universality
@@ -78,15 +78,15 @@ theorem number_variance_log : True := trivial
 
 /-- **Universality**: The eigenvalue statistics depend only on the
     symmetry class, not the entry distribution. -/
-theorem rmt_universality : True := trivial
+-- TODO(claim): rmt_universality
 
 /-- **Theorem**: The Wigner-Dyson statistics are universal for
     non-Gaussian ensembles (under mild conditions). -/
-theorem wigner_dyson_universal : True := trivial
+-- TODO(claim): wigner_dyson_universal
 
 /-- **Theorem**: The universality breaks down at the "edge" (largest
     eigenvalue follows Tracy-Widom). -/
-theorem tracy_widom_edge : True := trivial
+-- TODO(claim): tracy_widom_edge
 
 -- ============================================================================
 -- Section 4: Circular Ensembles
@@ -98,16 +98,16 @@ structure CUE where
   matrix : Type  -- U ∈ U(N)
   haar : Bool  -- Haar measure
 
-/-- **Theorem**: The eigenvalues of CUE matrices lie on the unit circle. -/
-theorem cue_eigenvalues_circle : True := trivial
+-- TODO(doc): **Theorem**: The eigenvalues of CUE matrices lie on the unit circle.
+-- TODO(claim): cue_eigenvalues_circle — was theorem cue_eigenvalues_circle : True := trivial
 
 /-- **Theorem**: The CUE eigenvalue statistics match the GUE
     statistics (in the large N limit). -/
-theorem cue_gue_match : True := trivial
+-- TODO(claim): cue_gue_match
 
 /-- **Theorem**: The two-point correlation function of CUE matches
     the Riemann zeta zeros (Montgomery-Odlyzko). -/
-theorem cue_zeta_match : True := trivial
+-- TODO(claim): cue_zeta_match
 
 -- ============================================================================
 -- Section 5: Free Probability
@@ -122,13 +122,13 @@ structure FreeProbability where
 
 /-- **Theorem**: Voiculescu's free central limit theorem — large
     free random variables converge to a semicircular distribution. -/
-theorem voiculescu_free_clt : True := trivial
+-- TODO(claim): voiculescu_free_clt
 
-/-- **Theorem**: The R-transform linearizes free convolution. -/
-theorem r_transform : True := trivial
+-- TODO(doc): **Theorem**: The R-transform linearizes free convolution.
+-- TODO(claim): r_transform — was theorem r_transform : True := trivial
 
-/-- **Theorem**: The S-transform linearizes free multiplication. -/
-theorem s_transform : True := trivial
+-- TODO(doc): **Theorem**: The S-transform linearizes free multiplication.
+-- TODO(claim): s_transform — was theorem s_transform : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -136,14 +136,14 @@ theorem s_transform : True := trivial
 
 /-- **Theorem**: RMT universality is the SYLVA universal symmetry
     principle in action. -/
-theorem rmt_is_universal_symmetry : True := trivial
+-- TODO(claim): rmt_is_universal_symmetry
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     orthogonal-unitary duality (GOE vs GUE). -/
-theorem yin_yang_orthogonal_unitary : True := trivial
+-- TODO(claim): yin_yang_orthogonal_unitary
 
-/-- **Theorem**: The 121 connection laws are RMT universality classes. -/
-theorem connection_laws_rmt_universality : True := trivial
+-- TODO(doc): **Theorem**: The 121 connection laws are RMT universality classes.
+-- TODO(claim): connection_laws_rmt_universality — was theorem connection_laws_rmt_universality : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

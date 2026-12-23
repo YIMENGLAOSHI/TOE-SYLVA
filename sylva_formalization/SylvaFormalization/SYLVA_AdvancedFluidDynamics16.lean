@@ -40,78 +40,78 @@ structure Def3 where
 -- Section 2: Fundamental Theorems
 -- ============================================================================
 
-/-- **Theorem 1**: Fundamental theorem 1 in AdvancedFluidDynamics. -/
-theorem fundamental_theorem_1 : True := trivial
+-- TODO(doc): **Theorem 1**: Fundamental theorem 1 in AdvancedFluidDynamics.
+-- TODO(claim): fundamental_theorem_1 — was theorem fundamental_theorem_1 : True := trivial
 
-/-- **Theorem 2**: Fundamental theorem 2 in AdvancedFluidDynamics. -/
-theorem fundamental_theorem_2 : True := trivial
+-- TODO(doc): **Theorem 2**: Fundamental theorem 2 in AdvancedFluidDynamics.
+-- TODO(claim): fundamental_theorem_2 — was theorem fundamental_theorem_2 : True := trivial
 
-/-- **Theorem 3**: Fundamental theorem 3 in AdvancedFluidDynamics. -/
-theorem fundamental_theorem_3 : True := trivial
+-- TODO(doc): **Theorem 3**: Fundamental theorem 3 in AdvancedFluidDynamics.
+-- TODO(claim): fundamental_theorem_3 — was theorem fundamental_theorem_3 : True := trivial
 
-/-- **Theorem 4**: Fundamental theorem 4 in AdvancedFluidDynamics. -/
-theorem fundamental_theorem_4 : True := trivial
+-- TODO(doc): **Theorem 4**: Fundamental theorem 4 in AdvancedFluidDynamics.
+-- TODO(claim): fundamental_theorem_4 — was theorem fundamental_theorem_4 : True := trivial
 
-/-- **Theorem 5**: Fundamental theorem 5 in AdvancedFluidDynamics. -/
-theorem fundamental_theorem_5 : True := trivial
+-- TODO(doc): **Theorem 5**: Fundamental theorem 5 in AdvancedFluidDynamics.
+-- TODO(claim): fundamental_theorem_5 — was theorem fundamental_theorem_5 : True := trivial
 
 -- ============================================================================
 -- Section 3: Advanced Results
 -- ============================================================================
 
-/-- **Theorem**: Advanced result 1 in AdvancedFluidDynamics. -/
-theorem advanced_result_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced result 1 in AdvancedFluidDynamics.
+-- TODO(claim): advanced_result_1 — was theorem advanced_result_1 : True := trivial
 
-/-- **Theorem**: Advanced result 2 in AdvancedFluidDynamics. -/
-theorem advanced_result_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced result 2 in AdvancedFluidDynamics.
+-- TODO(claim): advanced_result_2 — was theorem advanced_result_2 : True := trivial
 
-/-- **Theorem**: Advanced result 3 in AdvancedFluidDynamics. -/
-theorem advanced_result_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced result 3 in AdvancedFluidDynamics.
+-- TODO(claim): advanced_result_3 — was theorem advanced_result_3 : True := trivial
 
-/-- **Theorem**: Advanced result 4 in AdvancedFluidDynamics. -/
-theorem advanced_result_4 : True := trivial
+-- TODO(doc): **Theorem**: Advanced result 4 in AdvancedFluidDynamics.
+-- TODO(claim): advanced_result_4 — was theorem advanced_result_4 : True := trivial
 
-/-- **Theorem**: Advanced result 5 in AdvancedFluidDynamics. -/
-theorem advanced_result_5 : True := trivial
+-- TODO(doc): **Theorem**: Advanced result 5 in AdvancedFluidDynamics.
+-- TODO(claim): advanced_result_5 — was theorem advanced_result_5 : True := trivial
 
 -- ============================================================================
 -- Section 4: Computational Aspects
 -- ============================================================================
 
-/-- **Theorem**: Computational property 1. -/
-theorem computational_property_1 : True := trivial
+-- TODO(doc): **Theorem**: Computational property 1.
+-- TODO(claim): computational_property_1 — was theorem computational_property_1 : True := trivial
 
-/-- **Theorem**: Computational property 2. -/
-theorem computational_property_2 : True := trivial
+-- TODO(doc): **Theorem**: Computational property 2.
+-- TODO(claim): computational_property_2 — was theorem computational_property_2 : True := trivial
 
-/-- **Theorem**: Computational property 3. -/
-theorem computational_property_3 : True := trivial
+-- TODO(doc): **Theorem**: Computational property 3.
+-- TODO(claim): computational_property_3 — was theorem computational_property_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Cross-Domain Connections
 -- ============================================================================
 
-/-- **Theorem**: Cross-domain connection 1. -/
-theorem cross_domain_1 : True := trivial
+-- TODO(doc): **Theorem**: Cross-domain connection 1.
+-- TODO(claim): cross_domain_1 — was theorem cross_domain_1 : True := trivial
 
-/-- **Theorem**: Cross-domain connection 2. -/
-theorem cross_domain_2 : True := trivial
+-- TODO(doc): **Theorem**: Cross-domain connection 2.
+-- TODO(claim): cross_domain_2 — was theorem cross_domain_2 : True := trivial
 
-/-- **Theorem**: Cross-domain connection 3. -/
-theorem cross_domain_3 : True := trivial
+-- TODO(doc): **Theorem**: Cross-domain connection 3.
+-- TODO(claim): cross_domain_3 — was theorem cross_domain_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: This module embodies the SYLVA unity principle. -/
-theorem sylva_unity : True := trivial
+-- TODO(doc): **Theorem**: This module embodies the SYLVA unity principle.
+-- TODO(claim): sylva_unity — was theorem sylva_unity : True := trivial
 
-/-- **Theorem**: The Yin-Yang duality appears in AdvancedFluidDynamics. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: The Yin-Yang duality appears in AdvancedFluidDynamics.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: Hierarchical emergence structures this domain. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: Hierarchical emergence structures this domain.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

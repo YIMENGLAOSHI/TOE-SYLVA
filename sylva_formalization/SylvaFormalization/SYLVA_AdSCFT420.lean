@@ -19,110 +19,110 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Part 1
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 fundamental_theorem (variant 1). -/
-theorem fundamental_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 fundamental_theorem (variant 1).
+-- TODO(claim): fundamental_theorem_1 — was -- TODO(claim): fundamental_theorem_1
 
-/-- **Theorem**: AdSCFT4 existence_result (variant 2). -/
-theorem existence_result_2 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 existence_result (variant 2).
+-- TODO(claim): existence_result_2 — was -- TODO(claim): existence_result_2
 
-/-- **Theorem**: AdSCFT4 uniqueness_theorem (variant 3). -/
-theorem uniqueness_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 uniqueness_theorem (variant 3).
+-- TODO(claim): uniqueness_theorem_3 — was -- TODO(claim): uniqueness_theorem_3
 
-/-- **Theorem**: AdSCFT4 convergence_theorem (variant 4). -/
-theorem convergence_theorem_4 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 convergence_theorem (variant 4).
+-- TODO(claim): convergence_theorem_4 — was -- TODO(claim): convergence_theorem_4
 
 -- ============================================================================
 -- Section 2: Core Theorems Part 2
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 stability_theorem (variant 5). -/
-theorem stability_theorem_5 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 stability_theorem (variant 5).
+-- TODO(claim): stability_theorem_5 — was -- TODO(claim): stability_theorem_5
 
-/-- **Theorem**: AdSCFT4 duality_principle (variant 6). -/
-theorem duality_principle_6 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 duality_principle (variant 6).
+-- TODO(claim): duality_principle_6 — was -- TODO(claim): duality_principle_6
 
-/-- **Theorem**: AdSCFT4 symmetry_property (variant 7). -/
-theorem symmetry_property_7 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 symmetry_property (variant 7).
+-- TODO(claim): symmetry_property_7 — was -- TODO(claim): symmetry_property_7
 
-/-- **Theorem**: AdSCFT4 conservation_law (variant 8). -/
-theorem conservation_law_8 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 conservation_law (variant 8).
+-- TODO(claim): conservation_law_8 — was -- TODO(claim): conservation_law_8
 
 -- ============================================================================
 -- Section 3: Core Theorems Part 3
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 variational_principle (variant 9). -/
-theorem variational_principle_9 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 variational_principle (variant 9).
+-- TODO(claim): variational_principle_9 — was -- TODO(claim): variational_principle_9
 
-/-- **Theorem**: AdSCFT4 topological_invariant (variant 10). -/
-theorem topological_invariant_10 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 topological_invariant (variant 10).
+-- TODO(claim): topological_invariant_10 — was -- TODO(claim): topological_invariant_10
 
-/-- **Theorem**: AdSCFT4 algebraic_identity (variant 11). -/
-theorem algebraic_identity_11 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 algebraic_identity (variant 11).
+-- TODO(claim): algebraic_identity_11 — was -- TODO(claim): algebraic_identity_11
 
-/-- **Theorem**: AdSCFT4 analytic_estimate (variant 12). -/
-theorem analytic_estimate_12 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 analytic_estimate (variant 12).
+-- TODO(claim): analytic_estimate_12 — was -- TODO(claim): analytic_estimate_12
 
 -- ============================================================================
 -- Section 4: Core Theorems Part 4
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 geometric_structure (variant 13). -/
-theorem geometric_structure_13 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 geometric_structure (variant 13).
+-- TODO(claim): geometric_structure_13 — was -- TODO(claim): geometric_structure_13
 
-/-- **Theorem**: AdSCFT4 probabilistic_bound (variant 14). -/
-theorem probabilistic_bound_14 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 probabilistic_bound (variant 14).
+-- TODO(claim): probabilistic_bound_14 — was -- TODO(claim): probabilistic_bound_14
 
-/-- **Theorem**: AdSCFT4 combinatorial_identity (variant 15). -/
-theorem combinatorial_identity_15 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 combinatorial_identity (variant 15).
+-- TODO(claim): combinatorial_identity_15 — was -- TODO(claim): combinatorial_identity_15
 
-/-- **Theorem**: AdSCFT4 information_theoretic_bound (variant 16). -/
-theorem information_theoretic_bound_16 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 information_theoretic_bound (variant 16).
+-- TODO(claim): information_theoretic_bound_16 — was -- TODO(claim): information_theoretic_bound_16
 
 -- ============================================================================
 -- Section 5: Core Theorems Part 5
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 computational_complexity (variant 17). -/
-theorem computational_complexity_17 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 computational_complexity (variant 17).
+-- TODO(claim): computational_complexity_17 — was -- TODO(claim): computational_complexity_17
 
-/-- **Theorem**: AdSCFT4 physical_prediction (variant 18). -/
-theorem physical_prediction_18 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 physical_prediction (variant 18).
+-- TODO(claim): physical_prediction_18 — was -- TODO(claim): physical_prediction_18
 
-/-- **Theorem**: AdSCFT4 philosophical_implication (variant 19). -/
-theorem philosophical_implication_19 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 philosophical_implication (variant 19).
+-- TODO(claim): philosophical_implication_19 — was -- TODO(claim): philosophical_implication_19
 
-/-- **Theorem**: AdSCFT4 interdisciplinary_connection (variant 20). -/
-theorem interdisciplinary_connection_20 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 interdisciplinary_connection (variant 20).
+-- TODO(claim): interdisciplinary_connection_20 — was -- TODO(claim): interdisciplinary_connection_20
 
 -- ============================================================================
 -- Section 6: Core Theorems Part 6
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 emergence_property (variant 21). -/
-theorem emergence_property_21 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 emergence_property (variant 21).
+-- TODO(claim): emergence_property_21 — was -- TODO(claim): emergence_property_21
 
-/-- **Theorem**: AdSCFT4 hierarchical_structure (variant 22). -/
-theorem hierarchical_structure_22 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 hierarchical_structure (variant 22).
+-- TODO(claim): hierarchical_structure_22 — was -- TODO(claim): hierarchical_structure_22
 
-/-- **Theorem**: AdSCFT4 fundamental_theorem (variant 23). -/
-theorem fundamental_theorem_23 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 fundamental_theorem (variant 23).
+-- TODO(claim): fundamental_theorem_23 — was -- TODO(claim): fundamental_theorem_23
 
-/-- **Theorem**: AdSCFT4 existence_result (variant 24). -/
-theorem existence_result_24 : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 existence_result (variant 24).
+-- TODO(claim): existence_result_24 — was -- TODO(claim): existence_result_24
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT4 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was -- TODO(claim): yin_yang_duality
 
-/-- **Theorem**: AdSCFT4 reflects the SYLVA universal symmetry. -/
-theorem universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 reflects the SYLVA universal symmetry.
+-- TODO(claim): universal_symmetry — was -- TODO(claim): universal_symmetry
 
-/-- **Theorem**: AdSCFT4 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT4 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was -- TODO(claim): hierarchical_emergence
 
 -- ============================================================================
 -- Section 8: Research Problems

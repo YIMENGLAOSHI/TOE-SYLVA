@@ -28,8 +28,8 @@ namespace Sylva.PhilosophyOfScience
 
 --  What distinguishes science from non-science? Popper's falsifiability, Lakatos' research programs, and Feyerabend's methodological anarchism. 
 
-/-- **Theorem**: Popper: scientific theories must be falsifiable; confirmation is not demarcation. -/
-theorem popper_falsifiability : True := trivial
+-- TODO(doc): **Theorem**: Popper: scientific theories must be falsifiable; confirmation is not demarcation.
+-- TODO(claim): popper_falsifiability — was theorem popper_falsifiability : True := trivial
 
 -- ============================================================================
 -- Section 2: Theory Change
@@ -37,11 +37,11 @@ theorem popper_falsifiability : True := trivial
 
 --  Kuhn's paradigms and scientific revolutions. Normal science vs. revolutionary science. Incommensurability of paradigms. 
 
-/-- **Theorem**: Lakatos: research programs have hard core and protective belt of auxiliary hypotheses. -/
-theorem lakatos_research_programs : True := trivial
+-- TODO(doc): **Theorem**: Lakatos: research programs have hard core and protective belt of auxiliary hypotheses.
+-- TODO(claim): lakatos_research_programs — was theorem lakatos_research_programs : True := trivial
 
-/-- **Theorem**: Kuhn: scientific revolutions involve paradigm shifts with incommensurable worldviews. -/
-theorem kuhn_paradigm_shift : True := trivial
+-- TODO(doc): **Theorem**: Kuhn: scientific revolutions involve paradigm shifts with incommensurable worldviews.
+-- TODO(claim): kuhn_paradigm_shift — was theorem kuhn_paradigm_shift : True := trivial
 
 -- ============================================================================
 -- Section 3: Scientific Realism
@@ -49,11 +49,11 @@ theorem kuhn_paradigm_shift : True := trivial
 
 --  Realism vs. anti-realism: do successful theories describe reality? The no miracles argument and the pessimistic meta-induction. 
 
-/-- **Theorem**: No miracles: scientific realism best explains the success of science. -/
-theorem no_miracles_argument : True := trivial
+-- TODO(doc): **Theorem**: No miracles: scientific realism best explains the success of science.
+-- TODO(claim): no_miracles_argument — was theorem no_miracles_argument : True := trivial
 
-/-- **Theorem**: Pessimistic meta-induction: past successful theories were false, so current ones may be too. -/
-theorem pessimistic_meta_induction : True := trivial
+-- TODO(doc): **Theorem**: Pessimistic meta-induction: past successful theories were false, so current ones may be too.
+-- TODO(claim): pessimistic_meta_induction — was theorem pessimistic_meta_induction : True := trivial
 
 -- ============================================================================
 -- Section 4: Explanation and Understanding
@@ -61,11 +61,11 @@ theorem pessimistic_meta_induction : True := trivial
 
 --  Hempel's covering law model. Causal-mechanical explanation (Salmon). Unificationist explanation (Friedman, Kitcher). 
 
-/-- **Theorem**: Hempel: explanation is deduction from laws and initial conditions. -/
-theorem hempel_covering_law : True := trivial
+-- TODO(doc): **Theorem**: Hempel: explanation is deduction from laws and initial conditions.
+-- TODO(claim): hempel_covering_law — was theorem hempel_covering_law : True := trivial
 
-/-- **Theorem**: Salmon: explanation traces causal mechanisms underlying phenomena. -/
-theorem salmon_causal_mechanism : True := trivial
+-- TODO(doc): **Theorem**: Salmon: explanation traces causal mechanisms underlying phenomena.
+-- TODO(claim): salmon_causal_mechanism — was theorem salmon_causal_mechanism : True := trivial
 
 -- ============================================================================
 -- Section 5: Confirmation and Evidence
@@ -73,11 +73,11 @@ theorem salmon_causal_mechanism : True := trivial
 
 --  The ravens paradox. Bayesian confirmation theory. The problem of old evidence. Underdetermination of theory by data. 
 
-/-- **Theorem**: Kitcher: explanation unifies diverse phenomena under common patterns. -/
-theorem kitcher_unification : True := trivial
+-- TODO(doc): **Theorem**: Kitcher: explanation unifies diverse phenomena under common patterns.
+-- TODO(claim): kitcher_unification — was theorem kitcher_unification : True := trivial
 
-/-- **Theorem**: Ravens paradox: confirmation has counterintuitive consequences for Hempel's theory. -/
-theorem ravens_paradox : True := trivial
+-- TODO(doc): **Theorem**: Ravens paradox: confirmation has counterintuitive consequences for Hempel's theory.
+-- TODO(claim): ravens_paradox — was theorem ravens_paradox : True := trivial
 
 -- ============================================================================
 -- Section 6: Reduction and Emergence
@@ -85,11 +85,11 @@ theorem ravens_paradox : True := trivial
 
 --  Nagel's model of reduction. Multiple realizability and anti-reductionism. The autonomy of special sciences. 
 
-/-- **Theorem**: Bayesian: confirmation updates prior probabilities via conditionalization. -/
-theorem bayesian_confirmation : True := trivial
+-- TODO(doc): **Theorem**: Bayesian: confirmation updates prior probabilities via conditionalization.
+-- TODO(claim): bayesian_confirmation — was theorem bayesian_confirmation : True := trivial
 
-/-- **Theorem**: Quine: theory underdetermined by evidence; multiple theories fit same data. -/
-theorem underdetermination_quine : True := trivial
+-- TODO(doc): **Theorem**: Quine: theory underdetermined by evidence; multiple theories fit same data.
+-- TODO(claim): underdetermination_quine — was theorem underdetermination_quine : True := trivial
 
 -- ============================================================================
 -- Section 7: Values in Science
@@ -97,11 +97,11 @@ theorem underdetermination_quine : True := trivial
 
 --  The value-free ideal and its critics. Epistemic vs. non-epistemic values. Feminist philosophy of science and standpoint theory. 
 
-/-- **Theorem**: Nagel: reduction requires bridge laws connecting reduced and reducing theories. -/
-theorem nagel_reduction_bridge : True := trivial
+-- TODO(doc): **Theorem**: Nagel: reduction requires bridge laws connecting reduced and reducing theories.
+-- TODO(claim): nagel_reduction_bridge — was theorem nagel_reduction_bridge : True := trivial
 
-/-- **Theorem**: Multiple realizability: special sciences are autonomous from physics. -/
-theorem multiple_realizability_autonomy : True := trivial
+-- TODO(doc): **Theorem**: Multiple realizability: special sciences are autonomous from physics.
+-- TODO(claim): multiple_realizability_autonomy — was theorem multiple_realizability_autonomy : True := trivial
 
 -- ============================================================================
 -- Section 8: Scientific Practice
@@ -109,24 +109,24 @@ theorem multiple_realizability_autonomy : True := trivial
 
 --  The philosophy of experiment: intervention, measurement, and instrumentation. Model-based science and idealization. 
 
-/-- **Theorem**: Science is value-laden: non-epistemic values influence theory choice. -/
-theorem value_laden_science : True := trivial
+-- TODO(doc): **Theorem**: Science is value-laden: non-epistemic values influence theory choice.
+-- TODO(claim): value_laden_science — was theorem value_laden_science : True := trivial
 
-/-- **Theorem**: Models involve idealization: deliberately false assumptions for tractability. -/
-theorem model_based_idealization : True := trivial
+-- TODO(doc): **Theorem**: Models involve idealization: deliberately false assumptions for tractability.
+-- TODO(claim): model_based_idealization — was theorem model_based_idealization : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA hierarchy: scientific theories form a hierarchy of structures. -/
-theorem sylva_hierarchical_science : True := trivial
+-- TODO(doc): **Theorem**: SYLVA hierarchy: scientific theories form a hierarchy of structures.
+-- TODO(claim): sylva_hierarchical_science — was theorem sylva_hierarchical_science : True := trivial
 
-/-- **Theorem**: SYLVA unification: explanation reduces diversity to underlying symmetry. -/
-theorem sylva_unification_explanation : True := trivial
+-- TODO(doc): **Theorem**: SYLVA unification: explanation reduces diversity to underlying symmetry.
+-- TODO(claim): sylva_unification_explanation — was theorem sylva_unification_explanation : True := trivial
 
-/-- **Theorem**: SYLVA emergence: justifies autonomy of special sciences. -/
-theorem sylva_emergence_autonomy : True := trivial
+-- TODO(doc): **Theorem**: SYLVA emergence: justifies autonomy of special sciences.
+-- TODO(claim): sylva_emergence_autonomy — was theorem sylva_emergence_autonomy : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

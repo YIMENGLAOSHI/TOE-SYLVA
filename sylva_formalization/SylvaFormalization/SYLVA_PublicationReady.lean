@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **Publication Criteria**: Criteria for publication-ready results. 
 
-/-- **Theorem**: Rigor requirement. -/
-theorem RigorRequirement : True := trivial
+-- TODO(doc): **Theorem**: Rigor requirement.
+-- TODO(claim): RigorRequirement — was theorem RigorRequirement : True := trivial
 
-/-- **Theorem**: Novelty requirement. -/
-theorem NoveltyRequirement : True := trivial
+-- TODO(doc): **Theorem**: Novelty requirement.
+-- TODO(claim): NoveltyRequirement — was theorem NoveltyRequirement : True := trivial
 
-/-- **Theorem**: Significance requirement. -/
-theorem SignificanceRequirement : True := trivial
+-- TODO(doc): **Theorem**: Significance requirement.
+-- TODO(claim): SignificanceRequirement — was theorem SignificanceRequirement : True := trivial
 
-/-- **Theorem**: Reproducibility requirement. -/
-theorem ReproducibilityRequirement : True := trivial
+-- TODO(doc): **Theorem**: Reproducibility requirement.
+-- TODO(claim): ReproducibilityRequirement — was theorem ReproducibilityRequirement : True := trivial
 
 -- ============================================================================
 -- Section 2: Manuscript Preparation
@@ -42,17 +42,17 @@ theorem ReproducibilityRequirement : True := trivial
 
 --  **Manuscript Preparation**: Manuscript preparation guidelines. 
 
-/-- **Theorem**: Structure guidelines. -/
-theorem StructureGuidelines : True := trivial
+-- TODO(doc): **Theorem**: Structure guidelines.
+-- TODO(claim): StructureGuidelines — was theorem StructureGuidelines : True := trivial
 
-/-- **Theorem**: Writing standards. -/
-theorem WritingStandards : True := trivial
+-- TODO(doc): **Theorem**: Writing standards.
+-- TODO(claim): WritingStandards — was theorem WritingStandards : True := trivial
 
-/-- **Theorem**: Figure preparation. -/
-theorem FigurePreparation : True := trivial
+-- TODO(doc): **Theorem**: Figure preparation.
+-- TODO(claim): FigurePreparation — was theorem FigurePreparation : True := trivial
 
-/-- **Theorem**: Reference formatting. -/
-theorem ReferenceFormatting : True := trivial
+-- TODO(doc): **Theorem**: Reference formatting.
+-- TODO(claim): ReferenceFormatting — was theorem ReferenceFormatting : True := trivial
 
 -- ============================================================================
 -- Section 3: Peer Review Process
@@ -60,17 +60,17 @@ theorem ReferenceFormatting : True := trivial
 
 --  **Peer Review Process**: Peer review process formalization. 
 
-/-- **Theorem**: Reviewer selection criteria. -/
-theorem ReviewerSelection : True := trivial
+-- TODO(doc): **Theorem**: Reviewer selection criteria.
+-- TODO(claim): ReviewerSelection — was theorem ReviewerSelection : True := trivial
 
-/-- **Theorem**: Review criteria. -/
-theorem ReviewCriteria : True := trivial
+-- TODO(doc): **Theorem**: Review criteria.
+-- TODO(claim): ReviewCriteria — was theorem ReviewCriteria : True := trivial
 
-/-- **Theorem**: Response to reviewers. -/
-theorem ResponseToReviewers : True := trivial
+-- TODO(doc): **Theorem**: Response to reviewers.
+-- TODO(claim): ResponseToReviewers — was theorem ResponseToReviewers : True := trivial
 
-/-- **Theorem**: Revision process. -/
-theorem RevisionProcess : True := trivial
+-- TODO(doc): **Theorem**: Revision process.
+-- TODO(claim): RevisionProcess — was theorem RevisionProcess : True := trivial
 
 -- ============================================================================
 -- Section 4: Reproducibility
@@ -78,17 +78,17 @@ theorem RevisionProcess : True := trivial
 
 --  **Reproducibility**: Reproducibility requirements. 
 
-/-- **Theorem**: Code availability. -/
-theorem CodeAvailability : True := trivial
+-- TODO(doc): **Theorem**: Code availability.
+-- TODO(claim): CodeAvailability — was theorem CodeAvailability : True := trivial
 
-/-- **Theorem**: Data availability. -/
-theorem DataAvailability : True := trivial
+-- TODO(doc): **Theorem**: Data availability.
+-- TODO(claim): DataAvailability — was theorem DataAvailability : True := trivial
 
-/-- **Theorem**: Build instructions. -/
-theorem BuildInstructions : True := trivial
+-- TODO(doc): **Theorem**: Build instructions.
+-- TODO(claim): BuildInstructions — was theorem BuildInstructions : True := trivial
 
-/-- **Theorem**: Verification steps. -/
-theorem VerificationSteps : True := trivial
+-- TODO(doc): **Theorem**: Verification steps.
+-- TODO(claim): VerificationSteps — was theorem VerificationSteps : True := trivial
 
 -- ============================================================================
 -- Section 5: Publication Venues
@@ -96,17 +96,17 @@ theorem VerificationSteps : True := trivial
 
 --  **Publication Venues**: Appropriate publication venues. 
 
-/-- **Theorem**: Mathematics journals. -/
-theorem MathJournals : True := trivial
+-- TODO(doc): **Theorem**: Mathematics journals.
+-- TODO(claim): MathJournals — was theorem MathJournals : True := trivial
 
-/-- **Theorem**: Physics journals. -/
-theorem PhysicsJournals : True := trivial
+-- TODO(doc): **Theorem**: Physics journals.
+-- TODO(claim): PhysicsJournals — was theorem PhysicsJournals : True := trivial
 
-/-- **Theorem**: Computer science conferences. -/
-theorem CS_Conferences : True := trivial
+-- TODO(doc): **Theorem**: Computer science conferences.
+-- TODO(claim): CS_Conferences — was theorem CS_Conferences : True := trivial
 
-/-- **Theorem**: Interdisciplinary journals. -/
-theorem InterdisciplinaryJournals : True := trivial
+-- TODO(doc): **Theorem**: Interdisciplinary journals.
+-- TODO(claim): InterdisciplinaryJournals — was theorem InterdisciplinaryJournals : True := trivial
 
 -- ============================================================================
 -- Section 6: Citation and Impact
@@ -114,17 +114,17 @@ theorem InterdisciplinaryJournals : True := trivial
 
 --  **Citation and Impact**: Citation and impact tracking. 
 
-/-- **Theorem**: Citation tracking. -/
-theorem CitationTracking : True := trivial
+-- TODO(doc): **Theorem**: Citation tracking.
+-- TODO(claim): CitationTracking — was theorem CitationTracking : True := trivial
 
-/-- **Theorem**: Impact metrics. -/
-theorem ImpactMetrics : True := trivial
+-- TODO(doc): **Theorem**: Impact metrics.
+-- TODO(claim): ImpactMetrics — was theorem ImpactMetrics : True := trivial
 
-/-- **Theorem**: Alternative metrics. -/
-theorem Altmetrics : True := trivial
+-- TODO(doc): **Theorem**: Alternative metrics.
+-- TODO(claim): Altmetrics — was theorem Altmetrics : True := trivial
 
-/-- **Theorem**: Long-term impact. -/
-theorem LongTermImpact : True := trivial
+-- TODO(doc): **Theorem**: Long-term impact.
+-- TODO(claim): LongTermImpact — was theorem LongTermImpact : True := trivial
 
 -- ============================================================================
 -- Section 7: Open Science
@@ -132,17 +132,17 @@ theorem LongTermImpact : True := trivial
 
 --  **Open Science**: Open science practices. 
 
-/-- **Theorem**: Open access publishing. -/
-theorem OpenAccess : True := trivial
+-- TODO(doc): **Theorem**: Open access publishing.
+-- TODO(claim): OpenAccess — was theorem OpenAccess : True := trivial
 
-/-- **Theorem**: Preprint servers (arXiv). -/
-theorem PreprintServers : True := trivial
+-- TODO(doc): **Theorem**: Preprint servers (arXiv).
+-- TODO(claim): PreprintServers — was theorem PreprintServers : True := trivial
 
-/-- **Theorem**: Open data. -/
-theorem OpenData : True := trivial
+-- TODO(doc): **Theorem**: Open data.
+-- TODO(claim): OpenData — was theorem OpenData : True := trivial
 
-/-- **Theorem**: Open source code. -/
-theorem OpenSource : True := trivial
+-- TODO(doc): **Theorem**: Open source code.
+-- TODO(claim): OpenSource — was theorem OpenSource : True := trivial
 
 -- ============================================================================
 -- Section 8: Publication Pipeline
@@ -150,30 +150,30 @@ theorem OpenSource : True := trivial
 
 --  **Publication Pipeline**: Pipeline from research to publication. 
 
-/-- **Theorem**: Research to draft. -/
-theorem ResearchToDraft : True := trivial
+-- TODO(doc): **Theorem**: Research to draft.
+-- TODO(claim): ResearchToDraft — was theorem ResearchToDraft : True := trivial
 
-/-- **Theorem**: Draft to submission. -/
-theorem DraftToSubmission : True := trivial
+-- TODO(doc): **Theorem**: Draft to submission.
+-- TODO(claim): DraftToSubmission — was theorem DraftToSubmission : True := trivial
 
-/-- **Theorem**: Submission to publication. -/
-theorem SubmissionToPublication : True := trivial
+-- TODO(doc): **Theorem**: Submission to publication.
+-- TODO(claim): SubmissionToPublication — was theorem SubmissionToPublication : True := trivial
 
-/-- **Theorem**: Publication to impact. -/
-theorem PublicationToImpact : True := trivial
+-- TODO(doc): **Theorem**: Publication to impact.
+-- TODO(claim): PublicationToImpact — was theorem PublicationToImpact : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Publication validates SYLVA. -/
-theorem publication_validates_sylva : True := trivial
+-- TODO(doc): **Theorem**: Publication validates SYLVA.
+-- TODO(claim): publication_validates_sylva — was theorem publication_validates_sylva : True := trivial
 
-/-- **Theorem**: The hierarchy provides structure for publication. -/
-theorem hierarchy_provides_structure_for_publication : True := trivial
+-- TODO(doc): **Theorem**: The hierarchy provides structure for publication.
+-- TODO(claim): hierarchy_provides_structure_for_publication — was theorem hierarchy_provides_structure_for_publication : True := trivial
 
-/-- **Theorem**: Open science aligns with SYLVA principles. -/
-theorem open_science_aligns_with_sylva : True := trivial
+-- TODO(doc): **Theorem**: Open science aligns with SYLVA principles.
+-- TODO(claim): open_science_aligns_with_sylva — was theorem open_science_aligns_with_sylva : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

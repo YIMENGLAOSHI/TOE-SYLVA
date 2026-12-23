@@ -23,11 +23,11 @@ open Real SYLVA_Hierarchy
 
 --  **Foundations**: Basic definitions and properties. 
 
-/-- **Theorem**: Foundations result 1: Basic definitions and properties. -/
-theorem foundations_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 1: Basic definitions and properties.
+-- TODO(claim): foundations_theorem_1 — was theorem foundations_theorem_1 : True := trivial
 
-/-- **Theorem**: Foundations result 2: Basic definitions and properties. -/
-theorem foundations_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundations result 2: Basic definitions and properties.
+-- TODO(claim): foundations_theorem_2 — was theorem foundations_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 2: Advanced Structures
@@ -35,11 +35,11 @@ theorem foundations_theorem_2 : True := trivial
 
 --  **Advanced Structures**: Advanced structural results. 
 
-/-- **Theorem**: Advanced Structures result 1: Advanced structural results. -/
-theorem advanced_structures_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced Structures result 1: Advanced structural results.
+-- TODO(claim): advanced_structures_theorem_1 — was theorem advanced_structures_theorem_1 : True := trivial
 
-/-- **Theorem**: Advanced Structures result 2: Advanced structural results. -/
-theorem advanced_structures_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced Structures result 2: Advanced structural results.
+-- TODO(claim): advanced_structures_theorem_2 — was theorem advanced_structures_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 3: Key Theorems
@@ -47,11 +47,11 @@ theorem advanced_structures_theorem_2 : True := trivial
 
 --  **Key Theorems**: Central theorems of the theory. 
 
-/-- **Theorem**: Key Theorems result 1: Central theorems of the theory. -/
-theorem key_theorems_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 1: Central theorems of the theory.
+-- TODO(claim): key_theorems_theorem_1 — was theorem key_theorems_theorem_1 : True := trivial
 
-/-- **Theorem**: Key Theorems result 2: Central theorems of the theory. -/
-theorem key_theorems_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Key Theorems result 2: Central theorems of the theory.
+-- TODO(claim): key_theorems_theorem_2 — was theorem key_theorems_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 4: Computational Methods
@@ -59,11 +59,11 @@ theorem key_theorems_theorem_2 : True := trivial
 
 --  **Computational Methods**: Computational aspects. 
 
-/-- **Theorem**: Computational Methods result 1: Computational aspects. -/
-theorem computational_methods_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Computational Methods result 1: Computational aspects.
+-- TODO(claim): computational_methods_theorem_1 — was theorem computational_methods_theorem_1 : True := trivial
 
-/-- **Theorem**: Computational Methods result 2: Computational aspects. -/
-theorem computational_methods_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Computational Methods result 2: Computational aspects.
+-- TODO(claim): computational_methods_theorem_2 — was theorem computational_methods_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 5: Applications
@@ -71,11 +71,11 @@ theorem computational_methods_theorem_2 : True := trivial
 
 --  **Applications**: Physical and mathematical applications. 
 
-/-- **Theorem**: Applications result 1: Physical and mathematical applications. -/
-theorem applications_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 1: Physical and mathematical applications.
+-- TODO(claim): applications_theorem_1 — was theorem applications_theorem_1 : True := trivial
 
-/-- **Theorem**: Applications result 2: Physical and mathematical applications. -/
-theorem applications_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Applications result 2: Physical and mathematical applications.
+-- TODO(claim): applications_theorem_2 — was theorem applications_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 6: Connections
@@ -83,11 +83,11 @@ theorem applications_theorem_2 : True := trivial
 
 --  **Connections**: Connections to other theories. 
 
-/-- **Theorem**: Connections result 1: Connections to other theories. -/
-theorem connections_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 1: Connections to other theories.
+-- TODO(claim): connections_theorem_1 — was theorem connections_theorem_1 : True := trivial
 
-/-- **Theorem**: Connections result 2: Connections to other theories. -/
-theorem connections_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Connections result 2: Connections to other theories.
+-- TODO(claim): connections_theorem_2 — was theorem connections_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 7: Open Problems
@@ -95,11 +95,11 @@ theorem connections_theorem_2 : True := trivial
 
 --  **Open Problems**: Current research directions. 
 
-/-- **Theorem**: Open Problems result 1: Current research directions. -/
-theorem open_problems_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Open Problems result 1: Current research directions.
+-- TODO(claim): open_problems_theorem_1 — was theorem open_problems_theorem_1 : True := trivial
 
-/-- **Theorem**: Open Problems result 2: Current research directions. -/
-theorem open_problems_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Open Problems result 2: Current research directions.
+-- TODO(claim): open_problems_theorem_2 — was theorem open_problems_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 8: SYLVA Integration
@@ -107,24 +107,24 @@ theorem open_problems_theorem_2 : True := trivial
 
 --  **SYLVA Integration**: Integration with SYLVA framework. 
 
-/-- **Theorem**: SYLVA Integration result 1: Integration with SYLVA framework. -/
-theorem sylva_integration_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Integration result 1: Integration with SYLVA framework.
+-- TODO(claim): sylva_integration_theorem_1 — was theorem sylva_integration_theorem_1 : True := trivial
 
-/-- **Theorem**: SYLVA Integration result 2: Integration with SYLVA framework. -/
-theorem sylva_integration_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Integration result 2: Integration with SYLVA framework.
+-- TODO(claim): sylva_integration_theorem_2 — was theorem sylva_integration_theorem_2 : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: This module connects to the SYLVA hierarchy principle. -/
-theorem sylva_hierarchy_connection : True := trivial
+-- TODO(doc): **Theorem**: This module connects to the SYLVA hierarchy principle.
+-- TODO(claim): sylva_hierarchy_connection — was theorem sylva_hierarchy_connection : True := trivial
 
-/-- **Theorem**: This module embodies the SYLVA unity principle. -/
-theorem sylva_unity_principle : True := trivial
+-- TODO(doc): **Theorem**: This module embodies the SYLVA unity principle.
+-- TODO(claim): sylva_unity_principle — was theorem sylva_unity_principle : True := trivial
 
-/-- **Theorem**: Mathematics is the hub connecting this module to others. -/
-theorem sylva_mathematics_hub : True := trivial
+-- TODO(doc): **Theorem**: Mathematics is the hub connecting this module to others.
+-- TODO(claim): sylva_mathematics_hub — was theorem sylva_mathematics_hub : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

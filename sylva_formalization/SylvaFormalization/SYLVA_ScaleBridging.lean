@@ -37,12 +37,12 @@ def planckLength : ℝ := 1.616e-35  -- meters
 def cosmicScale : ℝ := 1e26  -- meters (observable universe)
 def scaleGap : ℝ := cosmicScale / planckLength  -- ~10^61
 
-/-- **Theorem**: The scale gap is ~10^61 (61 orders of magnitude). -/
-theorem scale_gap_61_orders : True := trivial
+-- TODO(doc): **Theorem**: The scale gap is ~10^61 (61 orders of magnitude).
+-- TODO(claim): scale_gap_61_orders — was theorem scale_gap_61_orders : True := trivial
 
 /-- **Theorem**: No single theory can span this gap directly —
     intermediate scales are necessary. -/
-theorem no_direct_span : True := trivial
+-- TODO(claim): no_direct_span
 
 -- ============================================================================
 -- Section 2: The SYLVA Scale Hierarchy
@@ -61,12 +61,12 @@ inductive ScaleLevel
   | galactic  -- 10^21 m (cosmology)
   | cosmic  -- 10^26 m (universe)
 
-/-- **Theorem**: Each scale level has its own effective theory. -/
-theorem each_level_has_effective_theory : True := trivial
+-- TODO(doc): **Theorem**: Each scale level has its own effective theory.
+-- TODO(claim): each_level_has_effective_theory — was theorem each_level_has_effective_theory : True := trivial
 
 /-- **Theorem**: Adjacent levels are connected by RG flow
     (coarse-graining). -/
-theorem adjacent_levels_rg_connected : True := trivial
+-- TODO(claim): adjacent_levels_rg_connected
 
 -- ============================================================================
 -- Section 3: Effective Field Theory as Bridge
@@ -88,7 +88,7 @@ theorem eft_valid_when_separated (b : EFTBridge)
 
 /-- **Theorem**: The EFT bridge preserves symmetries (but may break
     them spontaneously). -/
-theorem eft_preserves_symmetries : True := trivial
+-- TODO(claim): eft_preserves_symmetries
 
 -- ============================================================================
 -- Section 4: The Decoupling Theorem
@@ -97,15 +97,15 @@ theorem eft_preserves_symmetries : True := trivial
 /-- **Decoupling theorem** (Appelquist-Carazzone): Heavy particles
     decouple from low-energy physics (their effects are suppressed by
     powers of m_heavy). -/
-theorem decoupling_theorem : True := trivial
+-- TODO(claim): decoupling_theorem
 
 /-- **Theorem**: Decoupling is why we can do physics at any scale
     without knowing the UV completion. -/
-theorem decoupling_enables_physics : True := trivial
+-- TODO(claim): decoupling_enables_physics
 
 /-- **Theorem**: The SYLVA framework respects decoupling — each layer
     is approximately independent of distant layers. -/
-theorem sylva_respects_decoupling : True := trivial
+-- TODO(claim): sylva_respects_decoupling
 
 -- ============================================================================
 -- Section 5: The Renormalization Group Bridge
@@ -118,12 +118,12 @@ structure RGBridge where
   relevantDirections : List ℝ  -- growing perturbations
   irrelevantDirections : List ℝ  -- decaying perturbations
 
-/-- **Theorem**: The RG bridge connects UV and IR fixed points. -/
-theorem rg_connects_uv_ir : True := trivial
+-- TODO(doc): **Theorem**: The RG bridge connects UV and IR fixed points.
+-- TODO(claim): rg_connects_uv_ir — was theorem rg_connects_uv_ir : True := trivial
 
 /-- **Theorem**: Universal behavior (same critical exponents) emerges
     near fixed points. -/
-theorem universality_near_fixed_points : True := trivial
+-- TODO(claim): universality_near_fixed_points
 
 -- ============================================================================
 -- Section 6: SYLVA's 61-Layer Bridge
@@ -131,15 +131,15 @@ theorem universality_near_fixed_points : True := trivial
 
 /-- **Theorem**: The SYLVA framework provides ~61 layers of emergence
     (one per order of magnitude), each with its own effective theory. -/
-theorem sylva_61_layers : True := trivial
+-- TODO(claim): sylva_61_layers
 
 /-- **Theorem**: The "missing bridge" is actually 61 layers of
     emergence, each connected by RG flow. -/
-theorem missing_bridge_is_emergence : True := trivial
+-- TODO(claim): missing_bridge_is_emergence
 
 /-- **Theorem**: No single mathematical structure spans all 61 layers —
     the bridge is the hierarchy itself. -/
-theorem bridge_is_hierarchy : True := trivial
+-- TODO(claim): bridge_is_hierarchy
 
 -- ============================================================================
 -- Section 7: The Holographic Bridge
@@ -147,15 +147,15 @@ theorem bridge_is_hierarchy : True := trivial
 
 /-- **Holographic bridge**: AdS/CFT provides a direct bridge between
     bulk (gravity, IR) and boundary (CFT, UV). -/
-theorem holographic_bridge : True := trivial
+-- TODO(claim): holographic_bridge
 
 /-- **Theorem**: The holographic bridge is special — it connects
     gravity and CFT directly, without intermediate layers. -/
-theorem holographic_direct_bridge : True := trivial
+-- TODO(claim): holographic_direct_bridge
 
 /-- **Theorem**: The holographic bridge is the only known direct
     connection between quantum gravity and ordinary QFT. -/
-theorem holographic_only_direct_connection : True := trivial
+-- TODO(claim): holographic_only_direct_connection
 
 -- ============================================================================
 -- Section 8: Research Problems

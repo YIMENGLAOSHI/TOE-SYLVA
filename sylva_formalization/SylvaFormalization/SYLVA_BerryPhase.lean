@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Berry Phase Definition**: Geometric phase from adiabatic evolution. 
 
-/-- **Theorem**: Berry phase = ∮A·dk. -/
-theorem berry_phase_definition : True := trivial
+-- TODO(doc): **Theorem**: Berry phase = ∮A·dk.
+-- TODO(claim): berry_phase_definition — was theorem berry_phase_definition : True := trivial
 
-/-- **Theorem**: Berry connection A = i⟨u|∇u⟩. -/
-theorem berry_connection : True := trivial
+-- TODO(doc): **Theorem**: Berry connection A = i⟨u|∇u⟩.
+-- TODO(claim): berry_connection — was theorem berry_connection : True := trivial
 
-/-- **Theorem**: Berry curvature F = ∇×A. -/
-theorem berry_curvature : True := trivial
+-- TODO(doc): **Theorem**: Berry curvature F = ∇×A.
+-- TODO(claim): berry_curvature — was theorem berry_curvature : True := trivial
 
 -- ============================================================================
 -- Section 2: Geometric Interpretation
@@ -40,14 +40,14 @@ theorem berry_curvature : True := trivial
 
 --  **Geometric Interpretation**: Berry phase as holonomy. 
 
-/-- **Theorem**: Berry phase as fiber bundle holonomy. -/
-theorem berry_holonomy : True := trivial
+-- TODO(doc): **Theorem**: Berry phase as fiber bundle holonomy.
+-- TODO(claim): berry_holonomy — was theorem berry_holonomy : True := trivial
 
-/-- **Theorem**: Chern number from Berry curvature. -/
-theorem chern_number_berry : True := trivial
+-- TODO(doc): **Theorem**: Chern number from Berry curvature.
+-- TODO(claim): chern_number_berry — was theorem chern_number_berry : True := trivial
 
-/-- **Theorem**: First Chern class = ∫F/2π. -/
-theorem first_chern_class : True := trivial
+-- TODO(doc): **Theorem**: First Chern class = ∫F/2π.
+-- TODO(claim): first_chern_class — was theorem first_chern_class : True := trivial
 
 -- ============================================================================
 -- Section 3: Physical Consequences
@@ -55,14 +55,14 @@ theorem first_chern_class : True := trivial
 
 --  **Physical Consequences**: Observable effects. 
 
-/-- **Theorem**: Aharonov-Anandan non-adiabatic phase. -/
-theorem aharonov_anandan : True := trivial
+-- TODO(doc): **Theorem**: Aharonov-Anandan non-adiabatic phase.
+-- TODO(claim): aharonov_anandan — was theorem aharonov_anandan : True := trivial
 
-/-- **Theorem**: Pancharatnam-Berry phase in optics. -/
-theorem pancharatnam_phase : True := trivial
+-- TODO(doc): **Theorem**: Pancharatnam-Berry phase in optics.
+-- TODO(claim): pancharatnam_phase — was theorem pancharatnam_phase : True := trivial
 
-/-- **Theorem**: Geometric phase in molecular dynamics. -/
-theorem geometric_phase_chemistry : True := trivial
+-- TODO(doc): **Theorem**: Geometric phase in molecular dynamics.
+-- TODO(claim): geometric_phase_chemistry — was theorem geometric_phase_chemistry : True := trivial
 
 -- ============================================================================
 -- Section 4: Berry Phase in Solids
@@ -70,14 +70,14 @@ theorem geometric_phase_chemistry : True := trivial
 
 --  **Berry Phase in Solids**: Berry phase in condensed matter. 
 
-/-- **Theorem**: Berry phase in band structure. -/
-theorem berry_solid : True := trivial
+-- TODO(doc): **Theorem**: Berry phase in band structure.
+-- TODO(claim): berry_solid — was theorem berry_solid : True := trivial
 
-/-- **Theorem**: Anomalous velocity from Berry curvature. -/
-theorem anomalous_velocity : True := trivial
+-- TODO(doc): **Theorem**: Anomalous velocity from Berry curvature.
+-- TODO(claim): anomalous_velocity — was theorem anomalous_velocity : True := trivial
 
-/-- **Theorem**: Orbital magnetization from Berry. -/
-theorem berry_magnetism : True := trivial
+-- TODO(doc): **Theorem**: Orbital magnetization from Berry.
+-- TODO(claim): berry_magnetism — was theorem berry_magnetism : True := trivial
 
 -- ============================================================================
 -- Section 5: Modern Developments
@@ -85,14 +85,14 @@ theorem berry_magnetism : True := trivial
 
 --  **Modern Developments**: Recent advances. 
 
-/-- **Theorem**: Non-abelian Berry phase. -/
-theorem non_abelian_berry : True := trivial
+-- TODO(doc): **Theorem**: Non-abelian Berry phase.
+-- TODO(claim): non_abelian_berry — was theorem non_abelian_berry : True := trivial
 
-/-- **Theorem**: Wilson loop formulation. -/
-theorem berry_wilson : True := trivial
+-- TODO(doc): **Theorem**: Wilson loop formulation.
+-- TODO(claim): berry_wilson — was theorem berry_wilson : True := trivial
 
-/-- **Theorem**: Quantum metric tensor. -/
-theorem quantum_metric : True := trivial
+-- TODO(doc): **Theorem**: Quantum metric tensor.
+-- TODO(claim): quantum_metric — was theorem quantum_metric : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem quantum_metric : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Berry phase realizes SYLVA geometry. -/
-theorem berry_sylva_geometry : True := trivial
+-- TODO(doc): **Theorem**: Berry phase realizes SYLVA geometry.
+-- TODO(claim): berry_sylva_geometry — was theorem berry_sylva_geometry : True := trivial
 
-/-- **Theorem**: Holonomy as SYLVA connection. -/
-theorem holonomy_sylva_connection : True := trivial
+-- TODO(doc): **Theorem**: Holonomy as SYLVA connection.
+-- TODO(claim): holonomy_sylva_connection — was theorem holonomy_sylva_connection : True := trivial
 
-/-- **Theorem**: Chern number as SYLVA topology. -/
-theorem chern_sylva_topology : True := trivial
+-- TODO(doc): **Theorem**: Chern number as SYLVA topology.
+-- TODO(claim): chern_sylva_topology — was theorem chern_sylva_topology : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Berry phase embodies SYLVA geometry-physics unity. -/
-theorem berry_geometry_sylva : True := trivial
+-- TODO(doc): **Theorem**: Berry phase embodies SYLVA geometry-physics unity.
+-- TODO(claim): berry_geometry_sylva — was theorem berry_geometry_sylva : True := trivial
 
-/-- **Theorem**: Berry holonomy realizes SYLVA connection law. -/
-theorem holonomy_connection_sylva : True := trivial
+-- TODO(doc): **Theorem**: Berry holonomy realizes SYLVA connection law.
+-- TODO(claim): holonomy_connection_sylva — was theorem holonomy_connection_sylva : True := trivial
 
-/-- **Theorem**: Chern number manifests SYLVA topological invariant. -/
-theorem chern_topological_sylva : True := trivial
+-- TODO(doc): **Theorem**: Chern number manifests SYLVA topological invariant.
+-- TODO(claim): chern_topological_sylva — was theorem chern_topological_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

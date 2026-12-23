@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Spin-Statistics in 2D**: 2D allows fractional spin. 
 
-/-- **Theorem**: 2D spin-statistics theorem. -/
-theorem 2d_spin_statistics : True := trivial
+-- TODO(doc): **Theorem**: 2D spin-statistics theorem.
+-- TODO(claim): 2d_spin_statistics — was theorem 2d_spin_statistics : True := trivial
 
-/-- **Theorem**: Braid group replaces symmetric group. -/
-theorem braid_group_2d : True := trivial
+-- TODO(doc): **Theorem**: Braid group replaces symmetric group.
+-- TODO(claim): braid_group_2d — was theorem braid_group_2d : True := trivial
 
-/-- **Theorem**: Fractional spin in 2D. -/
-theorem fractional_spin : True := trivial
+-- TODO(doc): **Theorem**: Fractional spin in 2D.
+-- TODO(claim): fractional_spin — was theorem fractional_spin : True := trivial
 
 -- ============================================================================
 -- Section 2: Abelian Fractional Statistics
@@ -40,14 +40,14 @@ theorem fractional_spin : True := trivial
 
 --  **Abelian Fractional Statistics**: Phase under exchange. 
 
-/-- **Theorem**: Abelian: ψ → e^{iθ}ψ. -/
-theorem abelian_exchange : True := trivial
+-- TODO(doc): **Theorem**: Abelian: ψ → e^{iθ}ψ.
+-- TODO(claim): abelian_exchange — was theorem abelian_exchange : True := trivial
 
-/-- **Theorem**: Anyon phase θ ∈ [0,π]. -/
-theorem anyon_phase : True := trivial
+-- TODO(doc): **Theorem**: Anyon phase θ ∈ [0,π].
+-- TODO(claim): anyon_phase — was theorem anyon_phase : True := trivial
 
-/-- **Theorem**: Laughlin quasiparticle statistics. -/
-theorem laughlin_statistics : True := trivial
+-- TODO(doc): **Theorem**: Laughlin quasiparticle statistics.
+-- TODO(claim): laughlin_statistics — was theorem laughlin_statistics : True := trivial
 
 -- ============================================================================
 -- Section 3: Non-Abelian Statistics
@@ -55,14 +55,14 @@ theorem laughlin_statistics : True := trivial
 
 --  **Non-Abelian Statistics**: Matrix under exchange. 
 
-/-- **Theorem**: Non-abelian: ψ → M·ψ. -/
-theorem non_abelian_exchange : True := trivial
+-- TODO(doc): **Theorem**: Non-abelian: ψ → M·ψ.
+-- TODO(claim): non_abelian_exchange — was theorem non_abelian_exchange : True := trivial
 
-/-- **Theorem**: Degenerate ground state space. -/
-theorem degenerate_ground_state : True := trivial
+-- TODO(doc): **Theorem**: Degenerate ground state space.
+-- TODO(claim): degenerate_ground_state — was theorem degenerate_ground_state : True := trivial
 
-/-- **Theorem**: Fusion space as representation. -/
-theorem fusion_space : True := trivial
+-- TODO(doc): **Theorem**: Fusion space as representation.
+-- TODO(claim): fusion_space — was theorem fusion_space : True := trivial
 
 -- ============================================================================
 -- Section 4: Chern-Simons Realization
@@ -70,14 +70,14 @@ theorem fusion_space : True := trivial
 
 --  **Chern-Simons Realization**: CS theory gives fractional stats. 
 
-/-- **Theorem**: Chern-Simons realizes fractional stats. -/
-theorem cs_fractional : True := trivial
+-- TODO(doc): **Theorem**: Chern-Simons realizes fractional stats.
+-- TODO(claim): cs_fractional — was theorem cs_fractional : True := trivial
 
-/-- **Theorem**: Wilson line statistics. -/
-theorem wilson_line_stats : True := trivial
+-- TODO(doc): **Theorem**: Wilson line statistics.
+-- TODO(claim): wilson_line_stats — was theorem wilson_line_stats : True := trivial
 
-/-- **Theorem**: Linking number and statistics. -/
-theorem linking_number : True := trivial
+-- TODO(doc): **Theorem**: Linking number and statistics.
+-- TODO(claim): linking_number — was theorem linking_number : True := trivial
 
 -- ============================================================================
 -- Section 5: Experimental Signatures
@@ -85,14 +85,14 @@ theorem linking_number : True := trivial
 
 --  **Experimental Signatures**: Detecting fractional stats. 
 
-/-- **Theorem**: Anyon interferometry. -/
-theorem interferometry : True := trivial
+-- TODO(doc): **Theorem**: Anyon interferometry.
+-- TODO(claim): interferometry — was theorem interferometry : True := trivial
 
-/-- **Theorem**: Fractional charge detection. -/
-theorem fractional_charge : True := trivial
+-- TODO(doc): **Theorem**: Fractional charge detection.
+-- TODO(claim): fractional_charge — was theorem fractional_charge : True := trivial
 
-/-- **Theorem**: Braiding experiments. -/
-theorem braiding_experiment : True := trivial
+-- TODO(doc): **Theorem**: Braiding experiments.
+-- TODO(claim): braiding_experiment — was theorem braiding_experiment : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem braiding_experiment : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Fractional stats in SYLVA duality. -/
-theorem fractional_sylva_duality : True := trivial
+-- TODO(doc): **Theorem**: Fractional stats in SYLVA duality.
+-- TODO(claim): fractional_sylva_duality — was theorem fractional_sylva_duality : True := trivial
 
-/-- **Theorem**: Braid in SYLVA topology. -/
-theorem braid_sylva_topology : True := trivial
+-- TODO(doc): **Theorem**: Braid in SYLVA topology.
+-- TODO(claim): braid_sylva_topology — was theorem braid_sylva_topology : True := trivial
 
-/-- **Theorem**: CS in SYLVA field theory. -/
-theorem cs_sylva_field : True := trivial
+-- TODO(doc): **Theorem**: CS in SYLVA field theory.
+-- TODO(claim): cs_sylva_field — was theorem cs_sylva_field : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Fractional statistics generalizes SYLVA duality. -/
-theorem fractional_statistics_sylva : True := trivial
+-- TODO(doc): **Theorem**: Fractional statistics generalizes SYLVA duality.
+-- TODO(claim): fractional_statistics_sylva — was theorem fractional_statistics_sylva : True := trivial
 
-/-- **Theorem**: 2D braid group realizes SYLVA topological structure. -/
-theorem braid_2d_sylva : True := trivial
+-- TODO(doc): **Theorem**: 2D braid group realizes SYLVA topological structure.
+-- TODO(claim): braid_2d_sylva — was theorem braid_2d_sylva : True := trivial
 
-/-- **Theorem**: Chern-Simons embodies SYLVA field-statistics unity. -/
-theorem cs_statistics_sylva : True := trivial
+-- TODO(doc): **Theorem**: Chern-Simons embodies SYLVA field-statistics unity.
+-- TODO(claim): cs_statistics_sylva — was theorem cs_statistics_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

@@ -487,7 +487,7 @@ noncomputable def u1PhaseRotation (Δ : PairingAmplitude) (θ : ℝ) : PairingAm
 
 abbrev orderParameterManifold : Type := {x : ℝ × ℝ // x.1 ^ 2 + x.2 ^ 2 = 1}
 
-theorem goldstoneModeExistence : True := trivial
+-- TODO(claim): goldstoneModeExistence
 
 theorem higgsModeExistence
     (Δ : BCSGap)

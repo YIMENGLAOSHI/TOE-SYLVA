@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Part 1
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge fundamental theorem result. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge fundamental theorem result.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge existence result result. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge existence result result.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: MixedHodge uniqueness theorem result. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge uniqueness theorem result.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge convergence theorem result. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge convergence theorem result.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Part 2
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge stability theorem result. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge stability theorem result.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge duality principle result. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge duality principle result.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: MixedHodge symmetry property result. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge symmetry property result.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: MixedHodge conservation law result. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge conservation law result.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Part 3
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge variational principle result. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge variational principle result.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: MixedHodge topological invariant result. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge topological invariant result.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: MixedHodge algebraic identity result. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge algebraic identity result.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: MixedHodge analytic estimate result. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge analytic estimate result.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Part 4
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge geometric structure result. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge geometric structure result.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: MixedHodge probabilistic bound result. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge probabilistic bound result.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: MixedHodge combinatorial identity result. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge combinatorial identity result.
+-- TODO(claim): combinatorial_identity — was theorem combinatorial_identity : True := trivial
 
-/-- **Theorem**: MixedHodge dynamical equation result. -/
-theorem dynamical_equation : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge dynamical equation result.
+-- TODO(claim): dynamical_equation — was theorem dynamical_equation : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Part 5
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge optimality condition result. -/
-theorem optimality_condition : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge optimality condition result.
+-- TODO(claim): optimality_condition — was theorem optimality_condition : True := trivial
 
-/-- **Theorem**: MixedHodge rigidity result result. -/
-theorem rigidity_result : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge rigidity result result.
+-- TODO(claim): rigidity_result — was theorem rigidity_result : True := trivial
 
-/-- **Theorem**: MixedHodge classification theorem result. -/
-theorem classification_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge classification theorem result.
+-- TODO(claim): classification_theorem — was theorem classification_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge density theorem result. -/
-theorem density_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge density theorem result.
+-- TODO(claim): density_theorem — was theorem density_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Part 6
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge approximation theorem result. -/
-theorem approximation_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge approximation theorem result.
+-- TODO(claim): approximation_theorem — was theorem approximation_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge embedding theorem result. -/
-theorem embedding_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge embedding theorem result.
+-- TODO(claim): embedding_theorem — was theorem embedding_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge decomposition theorem result. -/
-theorem decomposition_theorem : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge decomposition theorem result.
+-- TODO(claim): decomposition_theorem — was theorem decomposition_theorem : True := trivial
 
-/-- **Theorem**: MixedHodge localization principle result. -/
-theorem localization_principle : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge localization principle result.
+-- TODO(claim): localization_principle — was theorem localization_principle : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: MixedHodge embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: MixedHodge reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: MixedHodge reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

@@ -19,87 +19,87 @@ open Real SYLVA_Hierarchy
 -- Section 1
 -- ============================================================================
 
-/-- **Theorem**: DeepMath7 theorem 1. -/
-theorem fundamental_theorem_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 1.
+-- TODO(claim): fundamental_theorem_9 — was theorem fundamental_theorem_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 2. -/
-theorem existence_result_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 2.
+-- TODO(claim): existence_result_9 — was theorem existence_result_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 3. -/
-theorem uniqueness_theorem_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 3.
+-- TODO(claim): uniqueness_theorem_9 — was theorem uniqueness_theorem_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 4. -/
-theorem convergence_theorem_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 4.
+-- TODO(claim): convergence_theorem_9 — was theorem convergence_theorem_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 5. -/
-theorem stability_theorem_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 5.
+-- TODO(claim): stability_theorem_9 — was theorem stability_theorem_9 : True := trivial
 
 -- ============================================================================
 -- Section 2
 -- ============================================================================
 
-/-- **Theorem**: DeepMath7 theorem 6. -/
-theorem duality_principle_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 6.
+-- TODO(claim): duality_principle_9 — was theorem duality_principle_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 7. -/
-theorem symmetry_property_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 7.
+-- TODO(claim): symmetry_property_9 — was theorem symmetry_property_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 8. -/
-theorem conservation_law_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 8.
+-- TODO(claim): conservation_law_9 — was theorem conservation_law_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 9. -/
-theorem variational_principle_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 9.
+-- TODO(claim): variational_principle_9 — was theorem variational_principle_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 10. -/
-theorem topological_invariant_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 10.
+-- TODO(claim): topological_invariant_9 — was theorem topological_invariant_9 : True := trivial
 
 -- ============================================================================
 -- Section 3
 -- ============================================================================
 
-/-- **Theorem**: DeepMath7 theorem 11. -/
-theorem algebraic_identity_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 11.
+-- TODO(claim): algebraic_identity_9 — was theorem algebraic_identity_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 12. -/
-theorem analytic_estimate_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 12.
+-- TODO(claim): analytic_estimate_9 — was theorem analytic_estimate_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 13. -/
-theorem geometric_structure_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 13.
+-- TODO(claim): geometric_structure_9 — was theorem geometric_structure_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 14. -/
-theorem probabilistic_bound_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 14.
+-- TODO(claim): probabilistic_bound_9 — was theorem probabilistic_bound_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 15. -/
-theorem spectral_property_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 15.
+-- TODO(claim): spectral_property_9 — was theorem spectral_property_9 : True := trivial
 
 -- ============================================================================
 -- Section 4
 -- ============================================================================
 
-/-- **Theorem**: DeepMath7 theorem 16. -/
-theorem category_theoretic_result_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 16.
+-- TODO(claim): category_theoretic_result_9 — was theorem category_theoretic_result_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 17. -/
-theorem information_theoretic_bound_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 17.
+-- TODO(claim): information_theoretic_bound_9 — was theorem information_theoretic_bound_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 18. -/
-theorem computational_complexity_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 18.
+-- TODO(claim): computational_complexity_9 — was theorem computational_complexity_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 19. -/
-theorem ergodic_property_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 19.
+-- TODO(claim): ergodic_property_9 — was theorem ergodic_property_9 : True := trivial
 
-/-- **Theorem**: DeepMath7 theorem 20. -/
-theorem asymptotic_behavior_9 : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 theorem 20.
+-- TODO(claim): asymptotic_behavior_9 — was theorem asymptotic_behavior_9 : True := trivial
 
 -- ============================================================================
 -- Section 5: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: DeepMath7 reflects SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 reflects SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: DeepMath7 reflects SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: DeepMath7 reflects SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 6: Research Problems

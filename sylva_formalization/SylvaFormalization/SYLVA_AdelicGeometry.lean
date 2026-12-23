@@ -21,59 +21,59 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundations
 -- ============================================================================
 
-/-- **Theorem**: Foundation theorem 1 of Adelic Geometry. -/
-theorem foundation_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 1 of Adelic Geometry.
+-- TODO(claim): foundation_1 — was -- TODO(claim): foundation_1
 
-/-- **Theorem**: Foundation theorem 2 of Adelic Geometry. -/
-theorem foundation_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 2 of Adelic Geometry.
+-- TODO(claim): foundation_2 — was -- TODO(claim): foundation_2
 
-/-- **Theorem**: Foundation theorem 3 of Adelic Geometry. -/
-theorem foundation_3 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 3 of Adelic Geometry.
+-- TODO(claim): foundation_3 — was -- TODO(claim): foundation_3
 
-/-- **Theorem**: Foundation theorem 4 of Adelic Geometry. -/
-theorem foundation_4 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 4 of Adelic Geometry.
+-- TODO(claim): foundation_4 — was -- TODO(claim): foundation_4
 
 -- ============================================================================
 -- Section 2: Core Theory
 -- ============================================================================
 
-/-- **Theorem**: Core theorem 1 of Adelic Geometry. -/
-theorem core_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 1 of Adelic Geometry.
+-- TODO(claim): core_theorem_1 — was -- TODO(claim): core_theorem_1
 
-/-- **Theorem**: Core theorem 2 of Adelic Geometry. -/
-theorem core_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 2 of Adelic Geometry.
+-- TODO(claim): core_theorem_2 — was -- TODO(claim): core_theorem_2
 
-/-- **Theorem**: Core theorem 3 of Adelic Geometry. -/
-theorem core_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 3 of Adelic Geometry.
+-- TODO(claim): core_theorem_3 — was -- TODO(claim): core_theorem_3
 
-/-- **Theorem**: Core theorem 4 of Adelic Geometry. -/
-theorem core_theorem_4 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 4 of Adelic Geometry.
+-- TODO(claim): core_theorem_4 — was -- TODO(claim): core_theorem_4
 
 -- ============================================================================
 -- Section 3: Advanced Topics
 -- ============================================================================
 
-/-- **Theorem**: Advanced theorem 1 of Adelic Geometry. -/
-theorem advanced_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 1 of Adelic Geometry.
+-- TODO(claim): advanced_theorem_1 — was -- TODO(claim): advanced_theorem_1
 
-/-- **Theorem**: Advanced theorem 2 of Adelic Geometry. -/
-theorem advanced_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 2 of Adelic Geometry.
+-- TODO(claim): advanced_theorem_2 — was -- TODO(claim): advanced_theorem_2
 
-/-- **Theorem**: Advanced theorem 3 of Adelic Geometry. -/
-theorem advanced_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 3 of Adelic Geometry.
+-- TODO(claim): advanced_theorem_3 — was -- TODO(claim): advanced_theorem_3
 
 -- ============================================================================
 -- Section 4: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Adelic Geometry. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Adelic Geometry.
+-- TODO(claim): sylva_connection_1 — was -- TODO(claim): sylva_connection_1
 
-/-- **Theorem**: SYLVA connection 2 for Adelic Geometry. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Adelic Geometry.
+-- TODO(claim): sylva_connection_2 — was -- TODO(claim): sylva_connection_2
 
-/-- **Theorem**: SYLVA connection 3 for Adelic Geometry. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Adelic Geometry.
+-- TODO(claim): sylva_connection_3 — was -- TODO(claim): sylva_connection_3
 
 -- ============================================================================
 -- Section 5: Research Problems

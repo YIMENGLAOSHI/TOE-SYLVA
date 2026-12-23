@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **Prediction Types**: Types of predictions in the SYLVA framework. 
 
-/-- **Theorem**: Exact numerical prediction. -/
-theorem ExactPrediction : True := trivial
+-- TODO(doc): **Theorem**: Exact numerical prediction.
+-- TODO(claim): ExactPrediction — was theorem ExactPrediction : True := trivial
 
-/-- **Theorem**: Order of magnitude prediction. -/
-theorem OrderOfMagnitude : True := trivial
+-- TODO(doc): **Theorem**: Order of magnitude prediction.
+-- TODO(claim): OrderOfMagnitude — was theorem OrderOfMagnitude : True := trivial
 
-/-- **Theorem**: Sign prediction. -/
-theorem SignPrediction : True := trivial
+-- TODO(doc): **Theorem**: Sign prediction.
+-- TODO(claim): SignPrediction — was theorem SignPrediction : True := trivial
 
-/-- **Theorem**: Scaling law prediction. -/
-theorem ScalingLaw : True := trivial
+-- TODO(doc): **Theorem**: Scaling law prediction.
+-- TODO(claim): ScalingLaw — was theorem ScalingLaw : True := trivial
 
 -- ============================================================================
 -- Section 2: Prediction Composition
@@ -42,17 +42,17 @@ theorem ScalingLaw : True := trivial
 
 --  **Prediction Composition**: Rules for composing predictions. 
 
-/-- **Theorem**: Product of predictions. -/
-theorem PredictionProduct : True := trivial
+-- TODO(doc): **Theorem**: Product of predictions.
+-- TODO(claim): PredictionProduct — was theorem PredictionProduct : True := trivial
 
-/-- **Theorem**: Sum of predictions. -/
-theorem PredictionSum : True := trivial
+-- TODO(doc): **Theorem**: Sum of predictions.
+-- TODO(claim): PredictionSum — was theorem PredictionSum : True := trivial
 
-/-- **Theorem**: Quotient of predictions. -/
-theorem PredictionQuotient : True := trivial
+-- TODO(doc): **Theorem**: Quotient of predictions.
+-- TODO(claim): PredictionQuotient — was theorem PredictionQuotient : True := trivial
 
-/-- **Theorem**: Limit of predictions. -/
-theorem PredictionLimit : True := trivial
+-- TODO(doc): **Theorem**: Limit of predictions.
+-- TODO(claim): PredictionLimit — was theorem PredictionLimit : True := trivial
 
 -- ============================================================================
 -- Section 3: Error Propagation
@@ -60,17 +60,17 @@ theorem PredictionLimit : True := trivial
 
 --  **Error Propagation**: Error propagation in prediction calculus. 
 
-/-- **Theorem**: Gaussian error propagation. -/
-theorem GaussianError : True := trivial
+-- TODO(doc): **Theorem**: Gaussian error propagation.
+-- TODO(claim): GaussianError — was theorem GaussianError : True := trivial
 
-/-- **Theorem**: Systematic error propagation. -/
-theorem SystematicError : True := trivial
+-- TODO(doc): **Theorem**: Systematic error propagation.
+-- TODO(claim): SystematicError — was theorem SystematicError : True := trivial
 
-/-- **Theorem**: Correlated errors. -/
-theorem CorrelatedErrors : True := trivial
+-- TODO(doc): **Theorem**: Correlated errors.
+-- TODO(claim): CorrelatedErrors — was theorem CorrelatedErrors : True := trivial
 
-/-- **Theorem**: Error budget analysis. -/
-theorem ErrorBudget : True := trivial
+-- TODO(doc): **Theorem**: Error budget analysis.
+-- TODO(claim): ErrorBudget — was theorem ErrorBudget : True := trivial
 
 -- ============================================================================
 -- Section 4: Prediction Refinement
@@ -78,17 +78,17 @@ theorem ErrorBudget : True := trivial
 
 --  **Prediction Refinement**: Methods for refining predictions. 
 
-/-- **Theorem**: Higher-order corrections. -/
-theorem HigherOrder : True := trivial
+-- TODO(doc): **Theorem**: Higher-order corrections.
+-- TODO(claim): HigherOrder — was theorem HigherOrder : True := trivial
 
-/-- **Theorem**: Loop corrections. -/
-theorem LoopCorrections : True := trivial
+-- TODO(doc): **Theorem**: Loop corrections.
+-- TODO(claim): LoopCorrections — was theorem LoopCorrections : True := trivial
 
-/-- **Theorem**: Non-perturbative effects. -/
-theorem NonPerturbative : True := trivial
+-- TODO(doc): **Theorem**: Non-perturbative effects.
+-- TODO(claim): NonPerturbative — was theorem NonPerturbative : True := trivial
 
-/-- **Theorem**: Resummation techniques. -/
-theorem Resummation : True := trivial
+-- TODO(doc): **Theorem**: Resummation techniques.
+-- TODO(claim): Resummation — was theorem Resummation : True := trivial
 
 -- ============================================================================
 -- Section 5: Prediction Validation
@@ -96,17 +96,17 @@ theorem Resummation : True := trivial
 
 --  **Prediction Validation**: Validation of predictions. 
 
-/-- **Theorem**: Internal consistency checks. -/
-theorem InternalConsistency : True := trivial
+-- TODO(doc): **Theorem**: Internal consistency checks.
+-- TODO(claim): InternalConsistency — was theorem InternalConsistency : True := trivial
 
-/-- **Theorem**: Cross-theory validation. -/
-theorem CrossTheory : True := trivial
+-- TODO(doc): **Theorem**: Cross-theory validation.
+-- TODO(claim): CrossTheory — was theorem CrossTheory : True := trivial
 
-/-- **Theorem**: Numerical verification. -/
-theorem NumericalVerification : True := trivial
+-- TODO(doc): **Theorem**: Numerical verification.
+-- TODO(claim): NumericalVerification — was theorem NumericalVerification : True := trivial
 
-/-- **Theorem**: Analytical verification. -/
-theorem AnalyticalVerification : True := trivial
+-- TODO(doc): **Theorem**: Analytical verification.
+-- TODO(claim): AnalyticalVerification — was theorem AnalyticalVerification : True := trivial
 
 -- ============================================================================
 -- Section 6: Prediction Database
@@ -114,17 +114,17 @@ theorem AnalyticalVerification : True := trivial
 
 --  **Prediction Database**: Database of SYLVA predictions. 
 
-/-- **Theorem**: Prediction registry. -/
-theorem PredictionRegistry : True := trivial
+-- TODO(doc): **Theorem**: Prediction registry.
+-- TODO(claim): PredictionRegistry — was theorem PredictionRegistry : True := trivial
 
-/-- **Theorem**: Prediction status tracking. -/
-theorem PredictionStatus : True := trivial
+-- TODO(doc): **Theorem**: Prediction status tracking.
+-- TODO(claim): PredictionStatus — was theorem PredictionStatus : True := trivial
 
-/-- **Theorem**: Prediction history. -/
-theorem PredictionHistory : True := trivial
+-- TODO(doc): **Theorem**: Prediction history.
+-- TODO(claim): PredictionHistory — was theorem PredictionHistory : True := trivial
 
-/-- **Theorem**: Prediction citations. -/
-theorem PredictionCitations : True := trivial
+-- TODO(doc): **Theorem**: Prediction citations.
+-- TODO(claim): PredictionCitations — was theorem PredictionCitations : True := trivial
 
 -- ============================================================================
 -- Section 7: Prediction Communication
@@ -132,17 +132,17 @@ theorem PredictionCitations : True := trivial
 
 --  **Prediction Communication**: Communication of predictions to experimentalists. 
 
-/-- **Theorem**: Standard prediction format. -/
-theorem PredictionFormat : True := trivial
+-- TODO(doc): **Theorem**: Standard prediction format.
+-- TODO(claim): PredictionFormat — was theorem PredictionFormat : True := trivial
 
-/-- **Theorem**: Uncertainty quantification. -/
-theorem UncertaintyQuantification : True := trivial
+-- TODO(doc): **Theorem**: Uncertainty quantification.
+-- TODO(claim): UncertaintyQuantification — was theorem UncertaintyQuantification : True := trivial
 
-/-- **Theorem**: Assumption documentation. -/
-theorem AssumptionDocumentation : True := trivial
+-- TODO(doc): **Theorem**: Assumption documentation.
+-- TODO(claim): AssumptionDocumentation — was theorem AssumptionDocumentation : True := trivial
 
-/-- **Theorem**: Falsification criteria. -/
-theorem FalsificationCriteria : True := trivial
+-- TODO(doc): **Theorem**: Falsification criteria.
+-- TODO(claim): FalsificationCriteria — was theorem FalsificationCriteria : True := trivial
 
 -- ============================================================================
 -- Section 8: Meta-Prediction
@@ -150,30 +150,30 @@ theorem FalsificationCriteria : True := trivial
 
 --  **Meta-Prediction**: Meta-level analysis of predictions. 
 
-/-- **Theorem**: Prediction of predictions. -/
-theorem PredictionOfPredictions : True := trivial
+-- TODO(doc): **Theorem**: Prediction of predictions.
+-- TODO(claim): PredictionOfPredictions — was theorem PredictionOfPredictions : True := trivial
 
-/-- **Theorem**: Prediction reliability. -/
-theorem PredictionReliability : True := trivial
+-- TODO(doc): **Theorem**: Prediction reliability.
+-- TODO(claim): PredictionReliability — was theorem PredictionReliability : True := trivial
 
-/-- **Theorem**: Prediction evolution over time. -/
-theorem PredictionEvolution : True := trivial
+-- TODO(doc): **Theorem**: Prediction evolution over time.
+-- TODO(claim): PredictionEvolution — was theorem PredictionEvolution : True := trivial
 
-/-- **Theorem**: Prediction convergence. -/
-theorem PredictionConvergence : True := trivial
+-- TODO(doc): **Theorem**: Prediction convergence.
+-- TODO(claim): PredictionConvergence — was theorem PredictionConvergence : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Prediction calculus is the computational engine of SYLVA. -/
-theorem prediction_calculus_is_sylva : True := trivial
+-- TODO(doc): **Theorem**: Prediction calculus is the computational engine of SYLVA.
+-- TODO(claim): prediction_calculus_is_sylva — was theorem prediction_calculus_is_sylva : True := trivial
 
-/-- **Theorem**: The hierarchy generates predictions. -/
-theorem hierarchy_generates_predictions : True := trivial
+-- TODO(doc): **Theorem**: The hierarchy generates predictions.
+-- TODO(claim): hierarchy_generates_predictions — was theorem hierarchy_generates_predictions : True := trivial
 
-/-- **Theorem**: Predictions connect theory to experiment. -/
-theorem predictions_connect_theory_experiment : True := trivial
+-- TODO(doc): **Theorem**: Predictions connect theory to experiment.
+-- TODO(claim): predictions_connect_theory_experiment — was theorem predictions_connect_theory_experiment : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

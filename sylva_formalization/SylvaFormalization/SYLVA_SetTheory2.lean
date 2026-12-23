@@ -23,14 +23,14 @@ open Real SYLVA_Hierarchy
 
 --  **Foundational Definitions**: Core definitions and basic properties. 
 
-/-- **Theorem**: Theorem 1.1 in Set Theory II: core definitions and basic properties. -/
-theorem theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.1 in Set Theory II: core definitions and basic properties.
+-- TODO(claim): theorem_1_1 — was theorem theorem_1_1 : True := trivial
 
-/-- **Theorem**: Theorem 1.2 in Set Theory II: core definitions and basic properties. -/
-theorem theorem_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.2 in Set Theory II: core definitions and basic properties.
+-- TODO(claim): theorem_1_2 — was theorem theorem_1_2 : True := trivial
 
-/-- **Theorem**: Theorem 1.3 in Set Theory II: core definitions and basic properties. -/
-theorem theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1.3 in Set Theory II: core definitions and basic properties.
+-- TODO(claim): theorem_1_3 — was theorem theorem_1_3 : True := trivial
 
 -- ============================================================================
 -- Section 2: Structural Theory
@@ -38,14 +38,14 @@ theorem theorem_1_3 : True := trivial
 
 --  **Structural Theory**: Structural results and classification. 
 
-/-- **Theorem**: Theorem 2.1 in Set Theory II: structural results and classification. -/
-theorem theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.1 in Set Theory II: structural results and classification.
+-- TODO(claim): theorem_2_1 — was theorem theorem_2_1 : True := trivial
 
-/-- **Theorem**: Theorem 2.2 in Set Theory II: structural results and classification. -/
-theorem theorem_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.2 in Set Theory II: structural results and classification.
+-- TODO(claim): theorem_2_2 — was theorem theorem_2_2 : True := trivial
 
-/-- **Theorem**: Theorem 2.3 in Set Theory II: structural results and classification. -/
-theorem theorem_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2.3 in Set Theory II: structural results and classification.
+-- TODO(claim): theorem_2_3 — was theorem theorem_2_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Key Theorems
@@ -53,14 +53,14 @@ theorem theorem_2_3 : True := trivial
 
 --  **Key Theorems**: Central theorems of the theory. 
 
-/-- **Theorem**: Theorem 3.1 in Set Theory II: central theorems of the theory. -/
-theorem theorem_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.1 in Set Theory II: central theorems of the theory.
+-- TODO(claim): theorem_3_1 — was theorem theorem_3_1 : True := trivial
 
-/-- **Theorem**: Theorem 3.2 in Set Theory II: central theorems of the theory. -/
-theorem theorem_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.2 in Set Theory II: central theorems of the theory.
+-- TODO(claim): theorem_3_2 — was theorem theorem_3_2 : True := trivial
 
-/-- **Theorem**: Theorem 3.3 in Set Theory II: central theorems of the theory. -/
-theorem theorem_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3.3 in Set Theory II: central theorems of the theory.
+-- TODO(claim): theorem_3_3 — was theorem theorem_3_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Computational Aspects
@@ -68,14 +68,14 @@ theorem theorem_3_3 : True := trivial
 
 --  **Computational Aspects**: Algorithms and computations. 
 
-/-- **Theorem**: Theorem 4.1 in Set Theory II: algorithms and computations. -/
-theorem theorem_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.1 in Set Theory II: algorithms and computations.
+-- TODO(claim): theorem_4_1 — was theorem theorem_4_1 : True := trivial
 
-/-- **Theorem**: Theorem 4.2 in Set Theory II: algorithms and computations. -/
-theorem theorem_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.2 in Set Theory II: algorithms and computations.
+-- TODO(claim): theorem_4_2 — was theorem theorem_4_2 : True := trivial
 
-/-- **Theorem**: Theorem 4.3 in Set Theory II: algorithms and computations. -/
-theorem theorem_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4.3 in Set Theory II: algorithms and computations.
+-- TODO(claim): theorem_4_3 — was theorem theorem_4_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Connections to Other Fields
@@ -83,14 +83,14 @@ theorem theorem_4_3 : True := trivial
 
 --  **Connections to Other Fields**: Relations to other mathematical areas. 
 
-/-- **Theorem**: Theorem 5.1 in Set Theory II: relations to other mathematical areas. -/
-theorem theorem_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.1 in Set Theory II: relations to other mathematical areas.
+-- TODO(claim): theorem_5_1 — was theorem theorem_5_1 : True := trivial
 
-/-- **Theorem**: Theorem 5.2 in Set Theory II: relations to other mathematical areas. -/
-theorem theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.2 in Set Theory II: relations to other mathematical areas.
+-- TODO(claim): theorem_5_2 — was theorem theorem_5_2 : True := trivial
 
-/-- **Theorem**: Theorem 5.3 in Set Theory II: relations to other mathematical areas. -/
-theorem theorem_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5.3 in Set Theory II: relations to other mathematical areas.
+-- TODO(claim): theorem_5_3 — was theorem theorem_5_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: Physical Applications
@@ -98,14 +98,14 @@ theorem theorem_5_3 : True := trivial
 
 --  **Physical Applications**: Applications in physics and engineering. 
 
-/-- **Theorem**: Theorem 6.1 in Set Theory II: applications in physics and engineering. -/
-theorem theorem_6_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.1 in Set Theory II: applications in physics and engineering.
+-- TODO(claim): theorem_6_1 — was theorem theorem_6_1 : True := trivial
 
-/-- **Theorem**: Theorem 6.2 in Set Theory II: applications in physics and engineering. -/
-theorem theorem_6_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.2 in Set Theory II: applications in physics and engineering.
+-- TODO(claim): theorem_6_2 — was theorem theorem_6_2 : True := trivial
 
-/-- **Theorem**: Theorem 6.3 in Set Theory II: applications in physics and engineering. -/
-theorem theorem_6_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6.3 in Set Theory II: applications in physics and engineering.
+-- TODO(claim): theorem_6_3 — was theorem theorem_6_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: Advanced Topics
@@ -113,14 +113,14 @@ theorem theorem_6_3 : True := trivial
 
 --  **Advanced Topics**: Frontier developments. 
 
-/-- **Theorem**: Theorem 7.1 in Set Theory II: frontier developments. -/
-theorem theorem_7_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 7.1 in Set Theory II: frontier developments.
+-- TODO(claim): theorem_7_1 — was theorem theorem_7_1 : True := trivial
 
-/-- **Theorem**: Theorem 7.2 in Set Theory II: frontier developments. -/
-theorem theorem_7_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 7.2 in Set Theory II: frontier developments.
+-- TODO(claim): theorem_7_2 — was theorem theorem_7_2 : True := trivial
 
-/-- **Theorem**: Theorem 7.3 in Set Theory II: frontier developments. -/
-theorem theorem_7_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 7.3 in Set Theory II: frontier developments.
+-- TODO(claim): theorem_7_3 — was theorem theorem_7_3 : True := trivial
 
 -- ============================================================================
 -- Section 8: Open Problems
@@ -128,27 +128,27 @@ theorem theorem_7_3 : True := trivial
 
 --  **Open Problems**: Current research directions. 
 
-/-- **Theorem**: Theorem 8.1 in Set Theory II: current research directions. -/
-theorem theorem_8_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 8.1 in Set Theory II: current research directions.
+-- TODO(claim): theorem_8_1 — was theorem theorem_8_1 : True := trivial
 
-/-- **Theorem**: Theorem 8.2 in Set Theory II: current research directions. -/
-theorem theorem_8_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 8.2 in Set Theory II: current research directions.
+-- TODO(claim): theorem_8_2 — was theorem theorem_8_2 : True := trivial
 
-/-- **Theorem**: Theorem 8.3 in Set Theory II: current research directions. -/
-theorem theorem_8_3 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 8.3 in Set Theory II: current research directions.
+-- TODO(claim): theorem_8_3 — was theorem theorem_8_3 : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1: Set Theory II embodies SYLVA principle 1. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1: Set Theory II embodies SYLVA principle 1.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2: Set Theory II embodies SYLVA principle 2. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2: Set Theory II embodies SYLVA principle 2.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3: Set Theory II embodies SYLVA principle 3. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3: Set Theory II embodies SYLVA principle 3.
+-- TODO(claim): sylva_connection_3 — was theorem sylva_connection_3 : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

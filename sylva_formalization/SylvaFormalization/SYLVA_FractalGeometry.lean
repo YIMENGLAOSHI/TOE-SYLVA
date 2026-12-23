@@ -31,16 +31,16 @@ open Real SYLVA_Hierarchy
     Hausdorff measure jumps from ∞ to 0. -/
 def hausdorffDimension (X : Type) : ℝ := 0  -- placeholder
 
-/-- **Theorem**: The Hausdorff dimension of a smooth n-manifold is n. -/
-theorem smooth_manifold_dimension : True := trivial
+-- TODO(doc): **Theorem**: The Hausdorff dimension of a smooth n-manifold is n.
+-- TODO(claim): smooth_manifold_dimension — was theorem smooth_manifold_dimension : True := trivial
 
 /-- **Theorem**: The Hausdorff dimension of the Cantor set is
     log(2)/log(3) ≈ 0.631. -/
-theorem cantor_dimension : True := trivial
+-- TODO(claim): cantor_dimension
 
 /-- **Theorem**: The Hausdorff dimension of the Sierpinski triangle
     is log(3)/log(2) ≈ 1.585. -/
-theorem sierpinski_dimension : True := trivial
+-- TODO(claim): sierpinski_dimension
 
 -- ============================================================================
 -- Section 2: Self-Similarity
@@ -55,13 +55,13 @@ structure SelfSimilarSet where
 
 /-- **Theorem**: Self-similar sets have a well-defined Hausdorff
     dimension (Moran's equation). -/
-theorem moran_equation : True := trivial
+-- TODO(claim): moran_equation
 
-/-- **Theorem**: The Mandelbrot set is self-similar at small scales. -/
-theorem mandelbrot_self_similar : True := trivial
+-- TODO(doc): **Theorem**: The Mandelbrot set is self-similar at small scales.
+-- TODO(claim): mandelbrot_self_similar — was theorem mandelbrot_self_similar : True := trivial
 
-/-- **Theorem**: The Julia set of z² + c is self-similar. -/
-theorem julia_self_similar : True := trivial
+-- TODO(doc): **Theorem**: The Julia set of z² + c is self-similar.
+-- TODO(claim): julia_self_similar — was theorem julia_self_similar : True := trivial
 
 -- ============================================================================
 -- Section 3: Box-Counting Dimension
@@ -70,30 +70,30 @@ theorem julia_self_similar : True := trivial
 /-- **Box-counting dimension**: lim_{ε→0} log N(ε) / log(1/ε). -/
 def boxCountingDimension (X : Type) : ℝ := 0  -- placeholder
 
-/-- **Theorem**: Box-counting dimension ≥ Hausdorff dimension. -/
-theorem box_ge_hausdorff : True := trivial
+-- TODO(doc): **Theorem**: Box-counting dimension ≥ Hausdorff dimension.
+-- TODO(claim): box_ge_hausdorff — was theorem box_ge_hausdorff : True := trivial
 
-/-- **Theorem**: For self-similar sets, box-counting = Hausdorff. -/
-theorem box_equals_hausdorff_self_similar : True := trivial
+-- TODO(doc): **Theorem**: For self-similar sets, box-counting = Hausdorff.
+-- TODO(claim): box_equals_hausdorff_self_similar — was theorem box_equals_hausdorff_self_similar : True := trivial
 
 -- ============================================================================
 -- Section 4: Fractals in Physics
 -- ============================================================================
 
-/-- **Theorem**: Critical clusters are fractal (percolation, Ising). -/
-theorem critical_clusters_fractal : True := trivial
+-- TODO(doc): **Theorem**: Critical clusters are fractal (percolation, Ising).
+-- TODO(claim): critical_clusters_fractal — was theorem critical_clusters_fractal : True := trivial
 
 /-- **Theorem**: The path of a Brownian motion is fractal
     (dimension 2). -/
-theorem brownian_fractal : True := trivial
+-- TODO(claim): brownian_fractal
 
 /-- **Theorem**: Quantum paths (Feynman) are fractal
     (Hausdorff dimension 2). -/
-theorem quantum_paths_fractal : True := trivial
+-- TODO(claim): quantum_paths_fractal
 
 /-- **Theorem**: The coastline of a country is fractal
     (Richardson effect). -/
-theorem coastline_fractal : True := trivial
+-- TODO(claim): coastline_fractal
 
 -- ============================================================================
 -- Section 5: Multifractals
@@ -104,14 +104,14 @@ structure Multifractal where
   set : Type
   dimensionSpectrum : ℝ → ℝ  -- D(q) for q ∈ ℝ
 
-/-- **Theorem**: The multifractal spectrum D(q) is concave. -/
-theorem multifractal_spectrum_concave : True := trivial
+-- TODO(doc): **Theorem**: The multifractal spectrum D(q) is concave.
+-- TODO(claim): multifractal_spectrum_concave — was theorem multifractal_spectrum_concave : True := trivial
 
-/-- **Theorem**: D(0) is the Hausdorff dimension. -/
-theorem d_zero_hausdorff : True := trivial
+-- TODO(doc): **Theorem**: D(0) is the Hausdorff dimension.
+-- TODO(claim): d_zero_hausdorff — was theorem d_zero_hausdorff : True := trivial
 
-/-- **Theorem**: D(1) is the information dimension. -/
-theorem d_one_information : True := trivial
+-- TODO(doc): **Theorem**: D(1) is the information dimension.
+-- TODO(claim): d_one_information — was theorem d_one_information : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -119,15 +119,15 @@ theorem d_one_information : True := trivial
 
 /-- **Theorem**: The SYLVA hierarchy is fractal — each layer is a
     scaled version of the whole. -/
-theorem sylva_hierarchy_fractal : True := trivial
+-- TODO(claim): sylva_hierarchy_fractal
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     self-similarity duality (part ↔ whole). -/
-theorem yin_yang_self_similarity : True := trivial
+-- TODO(claim): yin_yang_self_similarity
 
 /-- **Theorem**: The 121 connection laws are fractal symmetries —
     they repeat at every scale. -/
-theorem connection_laws_fractal_symmetry : True := trivial
+-- TODO(claim): connection_laws_fractal_symmetry
 
 -- ============================================================================
 -- Section 7: Research Problems

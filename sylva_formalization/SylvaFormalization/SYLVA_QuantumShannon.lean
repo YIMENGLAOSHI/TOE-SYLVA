@@ -32,14 +32,14 @@ open Real SYLVA_Hierarchy
 /-- **von Neumann entropy**: S(ρ) = -Tr(ρ log ρ). -/
 def vonNeumannEntropy (ρ : Type) : ℝ := 0  -- placeholder
 
-/-- **Theorem**: S(ρ) ≥ 0 with equality iff ρ is pure. -/
-theorem von_neumann_nonneg : True := trivial
+-- TODO(doc): **Theorem**: S(ρ) ≥ 0 with equality iff ρ is pure.
+-- TODO(claim): von_neumann_nonneg — was theorem von_neumann_nonneg : True := trivial
 
-/-- **Theorem**: S(ρ) ≤ log d with equality iff ρ is maximally mixed. -/
-theorem von_neumann_bounded : True := trivial
+-- TODO(doc): **Theorem**: S(ρ) ≤ log d with equality iff ρ is maximally mixed.
+-- TODO(claim): von_neumann_bounded — was theorem von_neumann_bounded : True := trivial
 
-/-- **Theorem**: S(ρ_AB) ≥ |S(ρ_A) - S(ρ_B)| (Araki-Lieb inequality). -/
-theorem araki_lieb : True := trivial
+-- TODO(doc): **Theorem**: S(ρ_AB) ≥ |S(ρ_A) - S(ρ_B)| (Araki-Lieb inequality).
+-- TODO(claim): araki_lieb — was theorem araki_lieb : True := trivial
 
 -- ============================================================================
 -- Section 2: Entanglement Measures
@@ -50,15 +50,15 @@ def entanglementEntropy (ρ_A : Type) : ℝ := 0  -- placeholder
 
 /-- **Theorem**: Entanglement entropy is the unique measure for
     pure bipartite states (under certain axioms). -/
-theorem entanglement_unique : True := trivial
+-- TODO(claim): entanglement_unique
 
 /-- **Theorem**: Concurrence is an entanglement measure for
     2-qubit mixed states. -/
-theorem concurrence_measure : True := trivial
+-- TODO(claim): concurrence_measure
 
 /-- **Theorem**: Negativity is an entanglement measure based on
     the PPT criterion. -/
-theorem negativity_measure : True := trivial
+-- TODO(claim): negativity_measure
 
 -- ============================================================================
 -- Section 3: Quantum Channel Capacity
@@ -68,14 +68,14 @@ theorem negativity_measure : True := trivial
     information transmission. -/
 def quantumCapacity (N : Type) : ℝ := 0  -- placeholder
 
-/-- **Theorem**: Q(𝒩) = lim_{n→∞} (1/n) max I_c(𝒩^⊗n) (Lloyd-Shor-Devetak). -/
-theorem lsd_formula : True := trivial
+-- TODO(doc): **Theorem**: Q(𝒩) = lim_{n→∞} (1/n) max I_c(𝒩^⊗n) (Lloyd-Shor-Devetak).
+-- TODO(claim): lsd_formula — was theorem lsd_formula : True := trivial
 
-/-- **Theorem**: The hashing bound is a lower bound on Q(𝒩). -/
-theorem hashing_bound : True := trivial
+-- TODO(doc): **Theorem**: The hashing bound is a lower bound on Q(𝒩).
+-- TODO(claim): hashing_bound — was theorem hashing_bound : True := trivial
 
-/-- **Theorem**: The no-cloning theorem limits quantum capacity. -/
-theorem no_cloning_limits_capacity : True := trivial
+-- TODO(doc): **Theorem**: The no-cloning theorem limits quantum capacity.
+-- TODO(claim): no_cloning_limits_capacity — was theorem no_cloning_limits_capacity : True := trivial
 
 -- ============================================================================
 -- Section 4: Entanglement Distillation
@@ -85,34 +85,34 @@ theorem no_cloning_limits_capacity : True := trivial
     from a mixed state. -/
 def eppRate (ρ : Type) : ℝ := 0  -- placeholder
 
-/-- **Theorem**: EPP rate = E_R(ρ) (relative entropy of entanglement). -/
-theorem epp_relative_entropy : True := trivial
+-- TODO(doc): **Theorem**: EPP rate = E_R(ρ) (relative entropy of entanglement).
+-- TODO(claim): epp_relative_entropy — was theorem epp_relative_entropy : True := trivial
 
 /-- **Theorem**: Entanglement distillation is irreversible for
     mixed states (E_D < E_F). -/
-theorem distillation_irreversible : True := trivial
+-- TODO(claim): distillation_irreversible
 
 /-- **Theorem**: The hashing inequality gives a lower bound on
     distillable entanglement. -/
-theorem hashing_inequality : True := trivial
+-- TODO(claim): hashing_inequality
 
 -- ============================================================================
 -- Section 5: Quantum Error Correction
 -- ============================================================================
 
-/-- **Quantum Hamming bound**: 2^k Σ_{j=0}^t C(n,j) 3^j ≤ 2^n. -/
-theorem quantum_hamming_bound : True := trivial
+-- TODO(doc): **Quantum Hamming bound**: 2^k Σ_{j=0}^t C(n,j) 3^j ≤ 2^n.
+-- TODO(claim): quantum_hamming_bound — was theorem quantum_hamming_bound : True := trivial
 
-/-- **Theorem**: The quantum Singleton bound: d ≤ n - k + 2. -/
-theorem quantum_singleton_bound : True := trivial
+-- TODO(doc): **Theorem**: The quantum Singleton bound: d ≤ n - k + 2.
+-- TODO(claim): quantum_singleton_bound — was theorem quantum_singleton_bound : True := trivial
 
 /-- **Theorem**: The quantum Gilbert-Varshamov bound guarantees
     good codes exist. -/
-theorem quantum_gv_bound : True := trivial
+-- TODO(claim): quantum_gv_bound
 
 /-- **Theorem**: The no-cloning theorem is the foundation of
     quantum error correction. -/
-theorem no_cloning_foundation : True := trivial
+-- TODO(claim): no_cloning_foundation
 
 -- ============================================================================
 -- Section 6: Quantum Cryptography
@@ -120,14 +120,14 @@ theorem no_cloning_foundation : True := trivial
 
 /-- **Theorem**: BB84 is secure against any attack (unconditional
     security). -/
-theorem bb84_security : True := trivial
+-- TODO(claim): bb84_security
 
-/-- **Theorem**: The security follows from the no-cloning theorem. -/
-theorem security_from_no_cloning : True := trivial
+-- TODO(doc): **Theorem**: The security follows from the no-cloning theorem.
+-- TODO(claim): security_from_no_cloning — was theorem security_from_no_cloning : True := trivial
 
 /-- **Theorem**: Quantum key distribution is impossible without
     authentication. -/
-theorem qkd_needs_auth : True := trivial
+-- TODO(claim): qkd_needs_auth
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -135,15 +135,15 @@ theorem qkd_needs_auth : True := trivial
 
 /-- **Theorem**: The SYLVA "it-from-entangled-qubits" principle is
     formalized by entanglement as a resource. -/
-theorem sylva_entanglement_resource : True := trivial
+-- TODO(claim): sylva_entanglement_resource
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     entanglement-distillation duality (mixed ↔ pure). -/
-theorem yin_yang_distillation : True := trivial
+-- TODO(claim): yin_yang_distillation
 
 /-- **Theorem**: The 121 connection laws are entanglement structures
     — they connect theories through quantum correlations. -/
-theorem connection_laws_entanglement : True := trivial
+-- TODO(claim): connection_laws_entanglement
 
 -- ============================================================================
 -- Section 8: Research Problems

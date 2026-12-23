@@ -19,94 +19,94 @@ open Real SYLVA_Hierarchy
 -- Section 1: OceanDynamics Topic 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental theorem of OceanDynamics. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental theorem of OceanDynamics.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: Existence result in OceanDynamics. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Existence result in OceanDynamics.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: Uniqueness theorem for OceanDynamics. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness theorem for OceanDynamics.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: Convergence theorem in OceanDynamics. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: Convergence theorem in OceanDynamics.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: OceanDynamics Topic 2
 -- ============================================================================
 
-/-- **Theorem**: Stability analysis for OceanDynamics. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Stability analysis for OceanDynamics.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: Duality principle in OceanDynamics. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Duality principle in OceanDynamics.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: Symmetry property of OceanDynamics. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Symmetry property of OceanDynamics.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: Conservation law in OceanDynamics. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: Conservation law in OceanDynamics.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: OceanDynamics Topic 3
 -- ============================================================================
 
-/-- **Theorem**: Variational principle for OceanDynamics. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Variational principle for OceanDynamics.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: Topological invariant of OceanDynamics. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Topological invariant of OceanDynamics.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: Algebraic identity in OceanDynamics. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Algebraic identity in OceanDynamics.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: Analytic estimate for OceanDynamics. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: Analytic estimate for OceanDynamics.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: OceanDynamics Topic 4
 -- ============================================================================
 
-/-- **Theorem**: Geometric structure of OceanDynamics. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Geometric structure of OceanDynamics.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: Probabilistic bound in OceanDynamics. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic bound in OceanDynamics.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: Combinatorial identity for OceanDynamics. -/
-theorem combinatorial_identity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Combinatorial identity for OceanDynamics.
+-- TODO(claim): combinatorial_identity_4_3 — was theorem combinatorial_identity_4_3 : True := trivial
 
-/-- **Theorem**: Information-theoretic bound in OceanDynamics. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: Information-theoretic bound in OceanDynamics.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: OceanDynamics Topic 5
 -- ============================================================================
 
-/-- **Theorem**: Optimality condition for OceanDynamics. -/
-theorem optimality_condition_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Optimality condition for OceanDynamics.
+-- TODO(claim): optimality_condition_5_1 — was theorem optimality_condition_5_1 : True := trivial
 
-/-- **Theorem**: Equivalence theorem in OceanDynamics. -/
-theorem equivalence_theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Equivalence theorem in OceanDynamics.
+-- TODO(claim): equivalence_theorem_5_2 — was theorem equivalence_theorem_5_2 : True := trivial
 
-/-- **Theorem**: Decomposition principle for OceanDynamics. -/
-theorem decomposition_principle_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Decomposition principle for OceanDynamics.
+-- TODO(claim): decomposition_principle_5_3 — was theorem decomposition_principle_5_3 : True := trivial
 
-/-- **Theorem**: Emergence theorem in OceanDynamics. -/
-theorem emergence_theorem_5_4 : True := trivial
+-- TODO(doc): **Theorem**: Emergence theorem in OceanDynamics.
+-- TODO(claim): emergence_theorem_5_4 — was theorem emergence_theorem_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: OceanDynamics embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: OceanDynamics embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: OceanDynamics connects to the SYLVA universal symmetry. -/
-theorem universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: OceanDynamics connects to the SYLVA universal symmetry.
+-- TODO(claim): universal_symmetry — was theorem universal_symmetry : True := trivial
 
-/-- **Theorem**: OceanDynamics reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: OceanDynamics reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

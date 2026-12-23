@@ -70,16 +70,16 @@ macro_rules
 -- Section 4: Meta-Theorems
 -- ============================================================================
 
-/-- **Theorem**: SYLVA tactics preserve zero-sorry invariant. -/
-theorem tactics_preserve_zero_sorry : True := trivial
+-- TODO(doc): **Theorem**: SYLVA tactics preserve zero-sorry invariant.
+-- TODO(claim): tactics_preserve_zero_sorry — was theorem tactics_preserve_zero_sorry : True := trivial
 
-/-- **Theorem**: SYLVA auto-tactics are sound. -/
-theorem auto_tactics_sound : True := trivial
+-- TODO(doc): **Theorem**: SYLVA auto-tactics are sound.
+-- TODO(claim): auto_tactics_sound — was theorem auto_tactics_sound : True := trivial
 
-/-- **Theorem**: SYLVA connection tactics find all applicable laws. -/
-theorem connection_tactics_complete : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection tactics find all applicable laws.
+-- TODO(claim): connection_tactics_complete — was theorem connection_tactics_complete : True := trivial
 
-/-- **Theorem**: Cross-module verification is transitive. -/
-theorem cross_verify_transitive : True := trivial
+-- TODO(doc): **Theorem**: Cross-module verification is transitive.
+-- TODO(claim): cross_verify_transitive — was theorem cross_verify_transitive : True := trivial
 
 end Sylva.TacticLibrary

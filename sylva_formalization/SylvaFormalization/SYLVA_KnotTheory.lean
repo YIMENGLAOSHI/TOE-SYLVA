@@ -25,11 +25,11 @@ open Real SYLVA_Hierarchy
 
 --  **Knots and Links**: A knot is an embedding K: S^1 → R^3 (or S^3), and a link is a disjoint union of knots. Equivalence is ambient isotopy. 
 
-/-- **Theorem**: A knot is an embedding K: S^1 → S^3 up to ambient isotopy. -/
-theorem knot_definition : True := trivial
+-- TODO(doc): **Theorem**: A knot is an embedding K: S^1 → S^3 up to ambient isotopy.
+-- TODO(claim): knot_definition — was theorem knot_definition : True := trivial
 
-/-- **Theorem**: Two diagrams are equivalent iff related by RI, RII, RIII moves. -/
-theorem reidemeister_theorem : True := trivial
+-- TODO(doc): **Theorem**: Two diagrams are equivalent iff related by RI, RII, RIII moves.
+-- TODO(claim): reidemeister_theorem — was theorem reidemeister_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Reidemeister Moves
@@ -37,11 +37,11 @@ theorem reidemeister_theorem : True := trivial
 
 --  **Reidemeister Moves**: Two link diagrams represent the same link iff they are related by a sequence of Reidemeister moves RI, RII, RIII. 
 
-/-- **Theorem**: Jones polynomial V_K(q) is an ambient isotopy invariant. -/
-theorem jones_polynomial_invariant : True := trivial
+-- TODO(doc): **Theorem**: Jones polynomial V_K(q) is an ambient isotopy invariant.
+-- TODO(claim): jones_polynomial_invariant — was theorem jones_polynomial_invariant : True := trivial
 
-/-- **Theorem**: q^{-1}V_{L+} - qV_{L-} = (q^{1/2} - q^{-1/2})V_{L0}. -/
-theorem jones_skein_relation : True := trivial
+-- TODO(doc): **Theorem**: q^{-1}V_{L+} - qV_{L-} = (q^{1/2} - q^{-1/2})V_{L0}.
+-- TODO(claim): jones_skein_relation — was theorem jones_skein_relation : True := trivial
 
 -- ============================================================================
 -- Section 3: Jones Polynomial
@@ -49,11 +49,11 @@ theorem jones_skein_relation : True := trivial
 
 --  **Jones Polynomial**: The Jones polynomial V_K(q) is a Laurent polynomial invariant of oriented links, satisfying V_{unknot} = 1 and the skein relation. 
 
-/-- **Theorem**: Kauffman bracket <L> satisfies <L+> = A<L0> + A^{-1}<L∞>. -/
-theorem kauffman_bracket : True := trivial
+-- TODO(doc): **Theorem**: Kauffman bracket <L> satisfies <L+> = A<L0> + A^{-1}<L∞>.
+-- TODO(claim): kauffman_bracket — was theorem kauffman_bracket : True := trivial
 
-/-- **Theorem**: V_{unknot}(q) = 1. -/
-theorem jones_unknot : True := trivial
+-- TODO(doc): **Theorem**: V_{unknot}(q) = 1.
+-- TODO(claim): jones_unknot — was theorem jones_unknot : True := trivial
 
 -- ============================================================================
 -- Section 4: Kauffman Bracket
@@ -61,11 +61,11 @@ theorem jones_unknot : True := trivial
 
 --  **Kauffman Bracket**: The Kauffman bracket <L> is a regular isotopy invariant related to the Jones polynomial by V_L = (-A)^{-3w(L)} <L> with A = q^{1/4}. 
 
-/-- **Theorem**: Khovanov homology Kh(K) categorifies Jones: χ(Kh) = V_K. -/
-theorem khovanov_categorification : True := trivial
+-- TODO(doc): **Theorem**: Khovanov homology Kh(K) categorifies Jones: χ(Kh) = V_K.
+-- TODO(claim): khovanov_categorification — was theorem khovanov_categorification : True := trivial
 
-/-- **Theorem**: V_K(q) = <W_K> in SU(2) CS theory at level k, q = e^{2πi/(k+2)}. -/
-theorem witten_jones_chern_simons : True := trivial
+-- TODO(doc): **Theorem**: V_K(q) = <W_K> in SU(2) CS theory at level k, q = e^{2πi/(k+2)}.
+-- TODO(claim): witten_jones_chern_simons — was theorem witten_jones_chern_simons : True := trivial
 
 -- ============================================================================
 -- Section 5: Khovanov Homology
@@ -73,8 +73,8 @@ theorem witten_jones_chern_simons : True := trivial
 
 --  **Khovanov Homology**: Khovanov homology Kh(K) is a categorification of the Jones polynomial, with Kh(K) categorifying V_K(q). 
 
-/-- **Theorem**: HOMFLY-PT P_K(a,z) arises from SU(N) Chern-Simons theory. -/
-theorem homfly_pt_generalization : True := trivial
+-- TODO(doc): **Theorem**: HOMFLY-PT P_K(a,z) arises from SU(N) Chern-Simons theory.
+-- TODO(claim): homfly_pt_generalization — was theorem homfly_pt_generalization : True := trivial
 
 -- ============================================================================
 -- Section 6: Chern-Simons and Knots
@@ -82,8 +82,8 @@ theorem homfly_pt_generalization : True := trivial
 
 --  **Chern-Simons and Knots**: Witten showed that the Jones polynomial arises as the expectation value of Wilson loops in SU(2) Chern-Simons theory on S^3. 
 
-/-- **Theorem**: Alexander polynomial Δ_K(t) is a knot invariant from fundamental group. -/
-theorem alexander_polynomial : True := trivial
+-- TODO(doc): **Theorem**: Alexander polynomial Δ_K(t) is a knot invariant from fundamental group.
+-- TODO(claim): alexander_polynomial — was theorem alexander_polynomial : True := trivial
 
 -- ============================================================================
 -- Section 7: HOMFLY-PT Polynomial
@@ -91,8 +91,8 @@ theorem alexander_polynomial : True := trivial
 
 --  **HOMFLY-PT Polynomial**: The HOMFLY-PT polynomial P_K(a,z) generalizes Jones and Alexander polynomials, arising from SU(N) Chern-Simons theory. 
 
-/-- **Theorem**: Knot signature σ(K) is an integer invariant from Seifert form. -/
-theorem knot_signature : True := trivial
+-- TODO(doc): **Theorem**: Knot signature σ(K) is an integer invariant from Seifert form.
+-- TODO(claim): knot_signature — was theorem knot_signature : True := trivial
 
 -- ============================================================================
 -- Section 8: SYLVA Knot Topology
@@ -100,21 +100,21 @@ theorem knot_signature : True := trivial
 
 --  **SYLVA Knot Topology**: The SYLVA topology principle connects knots to quantum physics via Chern-Simons theory and categorification. 
 
-/-- **Theorem**: Conway polynomial ∇_K(z) satisfies ∇_{L+} - ∇_{L-} = z∇_{L0}. -/
-theorem conway_polynomial : True := trivial
+-- TODO(doc): **Theorem**: Conway polynomial ∇_K(z) satisfies ∇_{L+} - ∇_{L-} = z∇_{L0}.
+-- TODO(claim): conway_polynomial — was theorem conway_polynomial : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA Topology: knot invariants are topological observables. -/
-theorem sylva_topology_knots : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Topology: knot invariants are topological observables.
+-- TODO(claim): sylva_topology_knots — was theorem sylva_topology_knots : True := trivial
 
-/-- **Theorem**: SYLVA Duality: Khovanov homology is dual to Jones polynomial. -/
-theorem sylva_duality_khovanov : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Duality: Khovanov homology is dual to Jones polynomial.
+-- TODO(claim): sylva_duality_khovanov — was theorem sylva_duality_khovanov : True := trivial
 
-/-- **Theorem**: SYLVA Symmetry: Chern-Simons gauge symmetry gives knot invariants. -/
-theorem sylva_symmetry_chern_simons : True := trivial
+-- TODO(doc): **Theorem**: SYLVA Symmetry: Chern-Simons gauge symmetry gives knot invariants.
+-- TODO(claim): sylva_symmetry_chern_simons — was theorem sylva_symmetry_chern_simons : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

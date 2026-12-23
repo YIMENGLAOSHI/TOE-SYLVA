@@ -28,8 +28,8 @@ namespace Sylva.PhilosophyOfPhysics
 
 --  The measurement problem and competing interpretations: Copenhagen, Many-Worlds, Bohmian, and Objective Collapse. Each offers a different ontology for the quantum state. 
 
-/-- **Theorem**: The measurement problem remains open: no interpretation fully resolves the quantum-classical transition. -/
-theorem measurement_problem_open : True := trivial
+-- TODO(doc): **Theorem**: The measurement problem remains open: no interpretation fully resolves the quantum-classical transition.
+-- TODO(claim): measurement_problem_open — was theorem measurement_problem_open : True := trivial
 
 -- ============================================================================
 -- Section 2: The Nature of Spacetime
@@ -37,11 +37,11 @@ theorem measurement_problem_open : True := trivial
 
 --  Substantivalism vs. relationalism: is spacetime a substance or a network of relations? The hole argument and its implications for determinism. 
 
-/-- **Theorem**: Everett's Many-Worlds: universal wavefunction branches into orthogonal histories. -/
-theorem many_worlds_branching : True := trivial
+-- TODO(doc): **Theorem**: Everett's Many-Worlds: universal wavefunction branches into orthogonal histories.
+-- TODO(claim): many_worlds_branching — was theorem many_worlds_branching : True := trivial
 
-/-- **Theorem**: Bohmian mechanics: particles guided by pilot wave satisfy quantum predictions. -/
-theorem bohmian_pilot_wave : True := trivial
+-- TODO(doc): **Theorem**: Bohmian mechanics: particles guided by pilot wave satisfy quantum predictions.
+-- TODO(claim): bohmian_pilot_wave — was theorem bohmian_pilot_wave : True := trivial
 
 -- ============================================================================
 -- Section 3: Symmetry and Reality
@@ -49,11 +49,11 @@ theorem bohmian_pilot_wave : True := trivial
 
 --  Wigner's hierarchy: symmetries as the foundational principle. The Klein program extended to physics. Gauge symmetry and its ontological status. 
 
-/-- **Theorem**: Relationalism: spacetime emerges from relations between physical events. -/
-theorem spacetime_relational : True := trivial
+-- TODO(doc): **Theorem**: Relationalism: spacetime emerges from relations between physical events.
+-- TODO(claim): spacetime_relational — was theorem spacetime_relational : True := trivial
 
-/-- **Theorem**: The hole argument shows substantivalism implies radical indeterminism. -/
-theorem hole_argument_indeterminism : True := trivial
+-- TODO(doc): **Theorem**: The hole argument shows substantivalism implies radical indeterminism.
+-- TODO(claim): hole_argument_indeterminism — was theorem hole_argument_indeterminism : True := trivial
 
 -- ============================================================================
 -- Section 4: The Direction of Time
@@ -61,11 +61,11 @@ theorem hole_argument_indeterminism : True := trivial
 
 --  The arrow of time: thermodynamic, cosmological, and psychological. The past hypothesis and the nature of entropy increase. 
 
-/-- **Theorem**: Wigner: symmetry principles are the foundational organizing principle of physics. -/
-theorem wigner_symmetry_principle : True := trivial
+-- TODO(doc): **Theorem**: Wigner: symmetry principles are the foundational organizing principle of physics.
+-- TODO(claim): wigner_symmetry_principle — was theorem wigner_symmetry_principle : True := trivial
 
-/-- **Theorem**: Gauge symmetry represents redundancy, not physical symmetry. -/
-theorem gauge_redundancy : True := trivial
+-- TODO(doc): **Theorem**: Gauge symmetry represents redundancy, not physical symmetry.
+-- TODO(claim): gauge_redundancy — was theorem gauge_redundancy : True := trivial
 
 -- ============================================================================
 -- Section 5: Quantum Nonlocality
@@ -73,11 +73,11 @@ theorem gauge_redundancy : True := trivial
 
 --  Bell's theorem and its implications: nonlocality without signaling. The nature of quantum correlations and their ontological interpretation. 
 
-/-- **Theorem**: The thermodynamic arrow: entropy increase defines time direction. -/
-theorem arrow_of_time_entropy : True := trivial
+-- TODO(doc): **Theorem**: The thermodynamic arrow: entropy increase defines time direction.
+-- TODO(claim): arrow_of_time_entropy — was theorem arrow_of_time_entropy : True := trivial
 
-/-- **Theorem**: The past hypothesis: low-entropy initial condition explains time arrow. -/
-theorem past_hypothesis : True := trivial
+-- TODO(doc): **Theorem**: The past hypothesis: low-entropy initial condition explains time arrow.
+-- TODO(claim): past_hypothesis — was theorem past_hypothesis : True := trivial
 
 -- ============================================================================
 -- Section 6: The Measurement Problem
@@ -85,11 +85,11 @@ theorem past_hypothesis : True := trivial
 
 --  The quantum-classical boundary: decoherence theory and its limitations. The role of the observer and the emergence of classicality. 
 
-/-- **Theorem**: Bell's theorem: quantum correlations violate local realism. -/
-theorem bell_nonlocality : True := trivial
+-- TODO(doc): **Theorem**: Bell's theorem: quantum correlations violate local realism.
+-- TODO(claim): bell_nonlocality — was theorem bell_nonlocality : True := trivial
 
-/-- **Theorem**: Quantum nonlocality does not permit superluminal signaling. -/
-theorem no_signaling_nonlocal : True := trivial
+-- TODO(doc): **Theorem**: Quantum nonlocality does not permit superluminal signaling.
+-- TODO(claim): no_signaling_nonlocal — was theorem no_signaling_nonlocal : True := trivial
 
 -- ============================================================================
 -- Section 7: Laws of Nature
@@ -97,11 +97,11 @@ theorem no_signaling_nonlocal : True := trivial
 
 --  Humean vs. necessitarian accounts of laws. The best system analysis and the role of symmetry in determining physical law. 
 
-/-- **Theorem**: Decoherence explains emergence of classicality from quantum substrate. -/
-theorem decoherence_emergence : True := trivial
+-- TODO(doc): **Theorem**: Decoherence explains emergence of classicality from quantum substrate.
+-- TODO(claim): decoherence_emergence — was theorem decoherence_emergence : True := trivial
 
-/-- **Theorem**: Humean laws: best system analysis balances simplicity and strength. -/
-theorem humean_best_system : True := trivial
+-- TODO(doc): **Theorem**: Humean laws: best system analysis balances simplicity and strength.
+-- TODO(claim): humean_best_system — was theorem humean_best_system : True := trivial
 
 -- ============================================================================
 -- Section 8: Physical Computation
@@ -109,24 +109,24 @@ theorem humean_best_system : True := trivial
 
 --  The Church-Turing thesis and its physical version. The relation between physical processes and computation. Landauer's principle. 
 
-/-- **Theorem**: Necessitarian: physical laws are necessary consequences of symmetry. -/
-theorem necessitarian_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Necessitarian: physical laws are necessary consequences of symmetry.
+-- TODO(claim): necessitarian_symmetry — was theorem necessitarian_symmetry : True := trivial
 
-/-- **Theorem**: Landauer: erasing one bit dissipates at least kT ln(2) energy. -/
-theorem landauer_principle : True := trivial
+-- TODO(doc): **Theorem**: Landauer: erasing one bit dissipates at least kT ln(2) energy.
+-- TODO(claim): landauer_principle — was theorem landauer_principle : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA hierarchy unifies quantum interpretations under meta-level framework. -/
-theorem sylva_unifies_interpretations : True := trivial
+-- TODO(doc): **Theorem**: SYLVA hierarchy unifies quantum interpretations under meta-level framework.
+-- TODO(claim): sylva_unifies_interpretations — was theorem sylva_unifies_interpretations : True := trivial
 
-/-- **Theorem**: SYLVA symmetry principle subsumes Wigner's hierarchy. -/
-theorem sylva_symmetry_principle : True := trivial
+-- TODO(doc): **Theorem**: SYLVA symmetry principle subsumes Wigner's hierarchy.
+-- TODO(claim): sylva_symmetry_principle — was theorem sylva_symmetry_principle : True := trivial
 
-/-- **Theorem**: SYLVA causality emerges from quantum nonlocality. -/
-theorem sylva_causal_emergence : True := trivial
+-- TODO(doc): **Theorem**: SYLVA causality emerges from quantum nonlocality.
+-- TODO(claim): sylva_causal_emergence — was theorem sylva_causal_emergence : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

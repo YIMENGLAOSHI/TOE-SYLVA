@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Chern Insulator Definition**: Band insulator with Chern number. 
 
-/-- **Theorem**: Chern insulator: C ≠ 0 without B-field. -/
-theorem chern_insulator_def : True := trivial
+-- TODO(doc): **Theorem**: Chern insulator: C ≠ 0 without B-field.
+-- TODO(claim): chern_insulator_def — was theorem chern_insulator_def : True := trivial
 
-/-- **Theorem**: Haldane model. -/
-theorem haldane_model : True := trivial
+-- TODO(doc): **Theorem**: Haldane model.
+-- TODO(claim): haldane_model — was theorem haldane_model : True := trivial
 
-/-- **Theorem**: Lattice quantum Hall effect. -/
-theorem lattice_qhe : True := trivial
+-- TODO(doc): **Theorem**: Lattice quantum Hall effect.
+-- TODO(claim): lattice_qhe — was theorem lattice_qhe : True := trivial
 
 -- ============================================================================
 -- Section 2: Chern Number Computation
@@ -40,14 +40,14 @@ theorem lattice_qhe : True := trivial
 
 --  **Chern Number Computation**: Computing band Chern numbers. 
 
-/-- **Theorem**: Chern number of a band. -/
-theorem chern_band : True := trivial
+-- TODO(doc): **Theorem**: Chern number of a band.
+-- TODO(claim): chern_band — was theorem chern_band : True := trivial
 
-/-- **Theorem**: Berry curvature integration. -/
-theorem berry_curvature_integration : True := trivial
+-- TODO(doc): **Theorem**: Berry curvature integration.
+-- TODO(claim): berry_curvature_integration — was theorem berry_curvature_integration : True := trivial
 
-/-- **Theorem**: Wilson loop method. -/
-theorem wilson_loop_chern : True := trivial
+-- TODO(doc): **Theorem**: Wilson loop method.
+-- TODO(claim): wilson_loop_chern — was theorem wilson_loop_chern : True := trivial
 
 -- ============================================================================
 -- Section 3: Haldane Model
@@ -55,14 +55,14 @@ theorem wilson_loop_chern : True := trivial
 
 --  **Haldane Model**: Paradigmatic Chern insulator. 
 
-/-- **Theorem**: Haldane Hamiltonian. -/
-theorem haldane_hamiltonian : True := trivial
+-- TODO(doc): **Theorem**: Haldane Hamiltonian.
+-- TODO(claim): haldane_hamiltonian — was theorem haldane_hamiltonian : True := trivial
 
-/-- **Theorem**: Haldane phase diagram. -/
-theorem haldane_phase_diagram : True := trivial
+-- TODO(doc): **Theorem**: Haldane phase diagram.
+-- TODO(claim): haldane_phase_diagram — was theorem haldane_phase_diagram : True := trivial
 
-/-- **Theorem**: Haldane edge states. -/
-theorem haldane_edge : True := trivial
+-- TODO(doc): **Theorem**: Haldane edge states.
+-- TODO(claim): haldane_edge — was theorem haldane_edge : True := trivial
 
 -- ============================================================================
 -- Section 4: Experimental Realizations
@@ -70,14 +70,14 @@ theorem haldane_edge : True := trivial
 
 --  **Experimental Realizations**: Chern insulators in nature. 
 
-/-- **Theorem**: Haldane model in graphene. -/
-theorem haldane_graphene : True := trivial
+-- TODO(doc): **Theorem**: Haldane model in graphene.
+-- TODO(claim): haldane_graphene — was theorem haldane_graphene : True := trivial
 
-/-- **Theorem**: Magnetic doping TI. -/
-theorem magnetic_doping : True := trivial
+-- TODO(doc): **Theorem**: Magnetic doping TI.
+-- TODO(claim): magnetic_doping — was theorem magnetic_doping : True := trivial
 
-/-- **Theorem**: Moiré Chern insulators. -/
-theorem moire_chern : True := trivial
+-- TODO(doc): **Theorem**: Moiré Chern insulators.
+-- TODO(claim): moire_chern — was theorem moire_chern : True := trivial
 
 -- ============================================================================
 -- Section 5: Higher Chern Numbers
@@ -85,14 +85,14 @@ theorem moire_chern : True := trivial
 
 --  **Higher Chern Numbers**: Beyond C=1. 
 
-/-- **Theorem**: Higher Chern number bands. -/
-theorem higher_chern : True := trivial
+-- TODO(doc): **Theorem**: Higher Chern number bands.
+-- TODO(claim): higher_chern — was theorem higher_chern : True := trivial
 
-/-- **Theorem**: Multi-Chern insulators. -/
-theorem multi_chern : True := trivial
+-- TODO(doc): **Theorem**: Multi-Chern insulators.
+-- TODO(claim): multi_chern — was theorem multi_chern : True := trivial
 
-/-- **Theorem**: Chern number transitions. -/
-theorem chern_transition : True := trivial
+-- TODO(doc): **Theorem**: Chern number transitions.
+-- TODO(claim): chern_transition — was theorem chern_transition : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem chern_transition : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Chern insulator in SYLVA. -/
-theorem chern_insulator_sylva : True := trivial
+-- TODO(doc): **Theorem**: Chern insulator in SYLVA.
+-- TODO(claim): chern_insulator_sylva — was theorem chern_insulator_sylva : True := trivial
 
-/-- **Theorem**: Band topology in SYLVA. -/
-theorem band_topology_sylva : True := trivial
+-- TODO(doc): **Theorem**: Band topology in SYLVA.
+-- TODO(claim): band_topology_sylva — was theorem band_topology_sylva : True := trivial
 
-/-- **Theorem**: Lattice topology in SYLVA. -/
-theorem lattice_topology_sylva : True := trivial
+-- TODO(doc): **Theorem**: Lattice topology in SYLVA.
+-- TODO(claim): lattice_topology_sylva — was theorem lattice_topology_sylva : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Chern insulators realize SYLVA topological phases. -/
-theorem chern_insulator_topology_sylva : True := trivial
+-- TODO(doc): **Theorem**: Chern insulators realize SYLVA topological phases.
+-- TODO(claim): chern_insulator_topology_sylva — was theorem chern_insulator_topology_sylva : True := trivial
 
-/-- **Theorem**: Haldane model exemplifies SYLVA lattice topology. -/
-theorem haldane_model_sylva : True := trivial
+-- TODO(doc): **Theorem**: Haldane model exemplifies SYLVA lattice topology.
+-- TODO(claim): haldane_model_sylva — was theorem haldane_model_sylva : True := trivial
 
-/-- **Theorem**: Band Chern numbers manifest SYLVA topological invariants. -/
-theorem band_chern_sylva : True := trivial
+-- TODO(doc): **Theorem**: Band Chern numbers manifest SYLVA topological invariants.
+-- TODO(claim): band_chern_sylva — was theorem band_chern_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

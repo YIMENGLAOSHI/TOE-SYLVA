@@ -68,10 +68,10 @@ inductive SYLVAProtectiveBelt
 
 /-- **Theorem**: Falsifying a protective belt claim does not falsify
     the core. -/
-theorem protective_belt_modifiable : True := trivial
+-- TODO(claim): protective_belt_modifiable
 
-/-- **Theorem**: Falsifying a core claim destroys the framework. -/
-theorem core_falsification_destructive : True := trivial
+-- TODO(doc): **Theorem**: Falsifying a core claim destroys the framework.
+-- TODO(claim): core_falsification_destructive — was theorem core_falsification_destructive : True := trivial
 
 -- ============================================================================
 -- Section 3: Specific Falsification Conditions
@@ -119,10 +119,10 @@ structure DuhemQuineProblem where
 /-- **Theorem**: The SYLVA framework is vulnerable to Duhem-Quine
     (like all theories), but minimizes this by having few auxiliary
     hypotheses. -/
-theorem sylva_minimizes_duhem_quine : True := trivial
+-- TODO(claim): sylva_minimizes_duhem_quine
 
-/-- **Theorem**: The fewer auxiliary hypotheses, the more falsifiable. -/
-theorem fewer_auxiliaries_more_falsifiable : True := trivial
+-- TODO(doc): **Theorem**: The fewer auxiliary hypotheses, the more falsifiable.
+-- TODO(claim): fewer_auxiliaries_more_falsifiable — was theorem fewer_auxiliaries_more_falsifiable : True := trivial
 
 -- ============================================================================
 -- Section 5: Bayesian Falsification
@@ -145,11 +145,11 @@ theorem bayesian_falsification_criterion (bf : BayesianFalsification)
 
 /-- **Theorem**: SYLVA has higher falsifiability than pure parameter-fitting
     theories because it makes structural predictions, not just numerical ones. -/
-theorem sylva_more_falsifiable_than_fitting : True := trivial
+-- TODO(claim): sylva_more_falsifiable_than_fitting
 
 /-- **Theorem**: The 121 connection laws provide 121 potential
     falsification points. -/
-theorem connection_laws_falsification_points : True := trivial
+-- TODO(claim): connection_laws_falsification_points
 
 -- ============================================================================
 -- Section 7: Research Problems

@@ -39,11 +39,11 @@ structure SpectralData where
 
 /-- **Theorem**: The spectrum of the Hamiltonian determines all
     physical observables (energy levels, transition rates). -/
-theorem spectrum_determines_observables : True := trivial
+-- TODO(claim): spectrum_determines_observables
 
 /-- **Theorem**: Physical constants are spectral data of the
     Dirac operator — determined by geometry, not fitted. -/
-theorem constants_are_spectral : True := trivial
+-- TODO(claim): constants_are_spectral
 
 -- ============================================================================
 -- Section 2: Index Theory
@@ -57,12 +57,12 @@ structure Index (α : Type) where
 
 /-- **Theorem**: The index is stable under perturbations
     (homotopy invariant). -/
-theorem index_stable : True := trivial
+-- TODO(claim): index_stable
 
 /-- **Theorem**: The Atiyah-Singer index theorem:
     index(D) = ∫_M ch(σ(D)) ∧ Td(TM)
     Analytical = Topological. -/
-theorem atiyah_singer : True := trivial
+-- TODO(claim): atiyah_singer
 
 -- ============================================================================
 -- Section 3: Heat Kernel and Spectral Action
@@ -76,11 +76,11 @@ structure HeatKernel where
 
 /-- **Theorem**: The spectral action S = Tr(f(D²/Λ²)) expands as
     S = Σ f_k Λ^{n-k} a_k — physics from spectral data. -/
-theorem spectral_action_expansion : True := trivial
+-- TODO(claim): spectral_action_expansion
 
 /-- **Theorem**: The heat kernel coefficients a_k are determined
     by the curvature — geometry determines physics. -/
-theorem heat_coefficients_from_curvature : True := trivial
+-- TODO(claim): heat_coefficients_from_curvature
 
 -- ============================================================================
 -- Section 4: Zeta Functions and Determinants
@@ -94,7 +94,7 @@ structure SpectralZeta where
 
 /-- **Theorem**: The zeta-regularized determinant is a spectral
     invariant — it depends only on the spectrum. -/
-theorem zeta_determinant_spectral : True := trivial
+-- TODO(claim): zeta_determinant_spectral
 
 -- ============================================================================
 -- Section 5: SYLVA Connection
@@ -102,11 +102,11 @@ theorem zeta_determinant_spectral : True := trivial
 
 /-- **Theorem**: The SYLVA connection laws are spectral correspondences
     — two theories are connected when their Dirac spectra match. -/
-theorem connection_laws_are_spectral : True := trivial
+-- TODO(claim): connection_laws_are_spectral
 
 /-- **Theorem**: The "parameter fitting" problem is solved by spectral
     matching — find the geometry whose spectrum matches observation. -/
-theorem fitting_is_spectral_matching : True := trivial
+-- TODO(claim): fitting_is_spectral_matching
 
 -- ============================================================================
 -- Section 6: Research Problems

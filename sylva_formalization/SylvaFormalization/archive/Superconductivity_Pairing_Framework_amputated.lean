@@ -351,7 +351,7 @@ noncomputable def u1PhaseRotation (螖 : PairingAmplitude) (theta : Real) : Pair
   鉄ㄎ?value * Complex.exp (Complex.I * theta)鉄?
 abbrev orderParameterManifold : Type := {x : Real * Real // x.1 ^ 2 + x.2 ^ 2 = 1}
 
-theorem goldstoneModeExistence : True := trivial
+-- TODO(claim): goldstoneModeExistence
 
 theorem higgsModeExistence
     (螖 : BCSGap)

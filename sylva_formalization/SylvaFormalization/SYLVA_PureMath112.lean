@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental Theorem for PureMath1. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental Theorem for PureMath1.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: Existence Result for PureMath1. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Existence Result for PureMath1.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: Uniqueness Theorem for PureMath1. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness Theorem for PureMath1.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: Convergence Theorem for PureMath1. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: Convergence Theorem for PureMath1.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: Stability Theorem for PureMath1. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Stability Theorem for PureMath1.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: Duality Principle for PureMath1. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Duality Principle for PureMath1.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: Symmetry Property for PureMath1. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Symmetry Property for PureMath1.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: Conservation Law for PureMath1. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: Conservation Law for PureMath1.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: Variational Principle for PureMath1. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Variational Principle for PureMath1.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: Topological Invariant for PureMath1. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Topological Invariant for PureMath1.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: Algebraic Identity for PureMath1. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Algebraic Identity for PureMath1.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: Analytic Estimate for PureMath1. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: Analytic Estimate for PureMath1.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: Geometric Structure for PureMath1. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Geometric Structure for PureMath1.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: Probabilistic Bound for PureMath1. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic Bound for PureMath1.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: Computational Complexity for PureMath1. -/
-theorem computational_complexity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Computational Complexity for PureMath1.
+-- TODO(claim): computational_complexity_4_3 — was theorem computational_complexity_4_3 : True := trivial
 
-/-- **Theorem**: Information Theoretic Bound for PureMath1. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: Information Theoretic Bound for PureMath1.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: Quantum Advantage for PureMath1. -/
-theorem quantum_advantage_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Quantum Advantage for PureMath1.
+-- TODO(claim): quantum_advantage_5_1 — was theorem quantum_advantage_5_1 : True := trivial
 
-/-- **Theorem**: Emergence Property for PureMath1. -/
-theorem emergence_property_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Emergence Property for PureMath1.
+-- TODO(claim): emergence_property_5_2 — was theorem emergence_property_5_2 : True := trivial
 
-/-- **Theorem**: Phase Transition for PureMath1. -/
-theorem phase_transition_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Phase Transition for PureMath1.
+-- TODO(claim): phase_transition_5_3 — was theorem phase_transition_5_3 : True := trivial
 
-/-- **Theorem**: Universality Principle for PureMath1. -/
-theorem universality_principle_5_4 : True := trivial
+-- TODO(doc): **Theorem**: Universality Principle for PureMath1.
+-- TODO(claim): universality_principle_5_4 — was theorem universality_principle_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: Optimality Condition for PureMath1. -/
-theorem optimality_condition_6_1 : True := trivial
+-- TODO(doc): **Theorem**: Optimality Condition for PureMath1.
+-- TODO(claim): optimality_condition_6_1 — was theorem optimality_condition_6_1 : True := trivial
 
-/-- **Theorem**: Rigidity Theorem for PureMath1. -/
-theorem rigidity_theorem_6_2 : True := trivial
+-- TODO(doc): **Theorem**: Rigidity Theorem for PureMath1.
+-- TODO(claim): rigidity_theorem_6_2 — was theorem rigidity_theorem_6_2 : True := trivial
 
-/-- **Theorem**: Classification Result for PureMath1. -/
-theorem classification_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: Classification Result for PureMath1.
+-- TODO(claim): classification_result_6_3 — was theorem classification_result_6_3 : True := trivial
 
-/-- **Theorem**: Decidability Result for PureMath1. -/
-theorem decidability_result_6_4 : True := trivial
+-- TODO(doc): **Theorem**: Decidability Result for PureMath1.
+-- TODO(claim): decidability_result_6_4 — was theorem decidability_result_6_4 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: PureMath1 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: PureMath1 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: PureMath1 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: PureMath1 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

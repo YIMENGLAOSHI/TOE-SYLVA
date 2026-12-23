@@ -19,94 +19,94 @@ open Real SYLVA_Hierarchy
 -- Section 1: DrugDiscovery Topic 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental theorem of DrugDiscovery. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental theorem of DrugDiscovery.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: Existence result in DrugDiscovery. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Existence result in DrugDiscovery.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: Uniqueness theorem for DrugDiscovery. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness theorem for DrugDiscovery.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: Convergence theorem in DrugDiscovery. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: Convergence theorem in DrugDiscovery.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: DrugDiscovery Topic 2
 -- ============================================================================
 
-/-- **Theorem**: Stability analysis for DrugDiscovery. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Stability analysis for DrugDiscovery.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: Duality principle in DrugDiscovery. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Duality principle in DrugDiscovery.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: Symmetry property of DrugDiscovery. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Symmetry property of DrugDiscovery.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: Conservation law in DrugDiscovery. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: Conservation law in DrugDiscovery.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: DrugDiscovery Topic 3
 -- ============================================================================
 
-/-- **Theorem**: Variational principle for DrugDiscovery. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Variational principle for DrugDiscovery.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: Topological invariant of DrugDiscovery. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Topological invariant of DrugDiscovery.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: Algebraic identity in DrugDiscovery. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Algebraic identity in DrugDiscovery.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: Analytic estimate for DrugDiscovery. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: Analytic estimate for DrugDiscovery.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: DrugDiscovery Topic 4
 -- ============================================================================
 
-/-- **Theorem**: Geometric structure of DrugDiscovery. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Geometric structure of DrugDiscovery.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: Probabilistic bound in DrugDiscovery. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic bound in DrugDiscovery.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: Combinatorial identity for DrugDiscovery. -/
-theorem combinatorial_identity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Combinatorial identity for DrugDiscovery.
+-- TODO(claim): combinatorial_identity_4_3 — was theorem combinatorial_identity_4_3 : True := trivial
 
-/-- **Theorem**: Information-theoretic bound in DrugDiscovery. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: Information-theoretic bound in DrugDiscovery.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: DrugDiscovery Topic 5
 -- ============================================================================
 
-/-- **Theorem**: Optimality condition for DrugDiscovery. -/
-theorem optimality_condition_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Optimality condition for DrugDiscovery.
+-- TODO(claim): optimality_condition_5_1 — was theorem optimality_condition_5_1 : True := trivial
 
-/-- **Theorem**: Equivalence theorem in DrugDiscovery. -/
-theorem equivalence_theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Equivalence theorem in DrugDiscovery.
+-- TODO(claim): equivalence_theorem_5_2 — was theorem equivalence_theorem_5_2 : True := trivial
 
-/-- **Theorem**: Decomposition principle for DrugDiscovery. -/
-theorem decomposition_principle_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Decomposition principle for DrugDiscovery.
+-- TODO(claim): decomposition_principle_5_3 — was theorem decomposition_principle_5_3 : True := trivial
 
-/-- **Theorem**: Emergence theorem in DrugDiscovery. -/
-theorem emergence_theorem_5_4 : True := trivial
+-- TODO(doc): **Theorem**: Emergence theorem in DrugDiscovery.
+-- TODO(claim): emergence_theorem_5_4 — was theorem emergence_theorem_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: DrugDiscovery embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: DrugDiscovery embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: DrugDiscovery connects to the SYLVA universal symmetry. -/
-theorem universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: DrugDiscovery connects to the SYLVA universal symmetry.
+-- TODO(claim): universal_symmetry — was theorem universal_symmetry : True := trivial
 
-/-- **Theorem**: DrugDiscovery reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: DrugDiscovery reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

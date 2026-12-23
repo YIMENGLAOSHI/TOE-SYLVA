@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in ComputationalPhysics2 module 11. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in ComputationalPhysics2 module 11.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: existence_result in ComputationalPhysics2 module 11. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: existence_result in ComputationalPhysics2 module 11.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: uniqueness_theorem in ComputationalPhysics2 module 11. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in ComputationalPhysics2 module 11.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: convergence_theorem in ComputationalPhysics2 module 11. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in ComputationalPhysics2 module 11.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: stability_theorem in ComputationalPhysics2 module 11. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in ComputationalPhysics2 module 11.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: duality_principle in ComputationalPhysics2 module 11. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in ComputationalPhysics2 module 11.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: symmetry_property in ComputationalPhysics2 module 11. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in ComputationalPhysics2 module 11.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: conservation_law in ComputationalPhysics2 module 11. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in ComputationalPhysics2 module 11.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: variational_principle in ComputationalPhysics2 module 11. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in ComputationalPhysics2 module 11.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: topological_invariant in ComputationalPhysics2 module 11. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in ComputationalPhysics2 module 11.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: algebraic_identity in ComputationalPhysics2 module 11. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in ComputationalPhysics2 module 11.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: analytic_estimate in ComputationalPhysics2 module 11. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in ComputationalPhysics2 module 11.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in ComputationalPhysics2 module 11. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in ComputationalPhysics2 module 11.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: probabilistic_bound in ComputationalPhysics2 module 11. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in ComputationalPhysics2 module 11.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: computational_complexity in ComputationalPhysics2 module 11. -/
-theorem computational_complexity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: computational_complexity in ComputationalPhysics2 module 11.
+-- TODO(claim): computational_complexity_4_3 — was theorem computational_complexity_4_3 : True := trivial
 
-/-- **Theorem**: information_theoretic_bound in ComputationalPhysics2 module 11. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: information_theoretic_bound in ComputationalPhysics2 module 11.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: physical_prediction in ComputationalPhysics2 module 11. -/
-theorem physical_prediction_5_1 : True := trivial
+-- TODO(doc): **Theorem**: physical_prediction in ComputationalPhysics2 module 11.
+-- TODO(claim): physical_prediction_5_1 — was theorem physical_prediction_5_1 : True := trivial
 
-/-- **Theorem**: biological_principle in ComputationalPhysics2 module 11. -/
-theorem biological_principle_5_2 : True := trivial
+-- TODO(doc): **Theorem**: biological_principle in ComputationalPhysics2 module 11.
+-- TODO(claim): biological_principle_5_2 — was theorem biological_principle_5_2 : True := trivial
 
-/-- **Theorem**: economic_equilibrium in ComputationalPhysics2 module 11. -/
-theorem economic_equilibrium_5_3 : True := trivial
+-- TODO(doc): **Theorem**: economic_equilibrium in ComputationalPhysics2 module 11.
+-- TODO(claim): economic_equilibrium_5_3 — was theorem economic_equilibrium_5_3 : True := trivial
 
-/-- **Theorem**: engineering_constraint in ComputationalPhysics2 module 11. -/
-theorem engineering_constraint_5_4 : True := trivial
+-- TODO(doc): **Theorem**: engineering_constraint in ComputationalPhysics2 module 11.
+-- TODO(claim): engineering_constraint_5_4 — was theorem engineering_constraint_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: optimality_condition in ComputationalPhysics2 module 11. -/
-theorem optimality_condition_6_1 : True := trivial
+-- TODO(doc): **Theorem**: optimality_condition in ComputationalPhysics2 module 11.
+-- TODO(claim): optimality_condition_6_1 — was theorem optimality_condition_6_1 : True := trivial
 
-/-- **Theorem**: robustness_property in ComputationalPhysics2 module 11. -/
-theorem robustness_property_6_2 : True := trivial
+-- TODO(doc): **Theorem**: robustness_property in ComputationalPhysics2 module 11.
+-- TODO(claim): robustness_property_6_2 — was theorem robustness_property_6_2 : True := trivial
 
-/-- **Theorem**: scalability_result in ComputationalPhysics2 module 11. -/
-theorem scalability_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: scalability_result in ComputationalPhysics2 module 11.
+-- TODO(claim): scalability_result_6_3 — was theorem scalability_result_6_3 : True := trivial
 
-/-- **Theorem**: modularity_principle in ComputationalPhysics2 module 11. -/
-theorem modularity_principle_6_4 : True := trivial
+-- TODO(doc): **Theorem**: modularity_principle in ComputationalPhysics2 module 11.
+-- TODO(claim): modularity_principle_6_4 — was theorem modularity_principle_6_4 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: ComputationalPhysics2 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: ComputationalPhysics2 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: ComputationalPhysics2 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: ComputationalPhysics2 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

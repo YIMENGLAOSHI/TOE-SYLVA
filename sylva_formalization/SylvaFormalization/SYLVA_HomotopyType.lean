@@ -163,7 +163,7 @@ theorem equivalence_is_equality :
 
 /-- **Theorem**: The identity type Id_T(x,y) is equivalent to the
     path space Path(x,y). -/
-theorem identity_is_path : True := trivial
+-- TODO(claim): identity_is_path
 
 -- ============================================================================
 -- Section 8: Research Problems

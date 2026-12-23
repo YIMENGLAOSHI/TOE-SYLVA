@@ -40,11 +40,11 @@ structure CStarAlgebra where
 
 /-- **Theorem**: The Gelfand-Naimark theorem: every commutative C*-algebra
     is isomorphic to C₀(X) for some locally compact Hausdorff space X. -/
-theorem gelfand_naimark_commutative : True := trivial
+-- TODO(claim): gelfand_naimark_commutative
 
 /-- **Theorem**: The Gelfand spectrum of a commutative C*-algebra is
     a locally compact Hausdorff space. -/
-theorem gelfand_spectrum_hausdorff : True := trivial
+-- TODO(claim): gelfand_spectrum_hausdorff
 
 -- ============================================================================
 -- Section 2: von Neumann Algebras and Type Classification
@@ -58,11 +58,11 @@ inductive vNType
 
 /-- **Theorem**: Type III factors have no trace, making them the
     algebraic signature of relativistic QFT. -/
-theorem typeIII_no_trace : True := trivial
+-- TODO(claim): typeIII_no_trace
 
 /-- **Theorem**: Type I factors correspond to ordinary quantum mechanics
     (finite/infinite matrix algebras). -/
-theorem typeI_is_quantum_mechanics : True := trivial
+-- TODO(claim): typeI_is_quantum_mechanics
 
 -- ============================================================================
 -- Section 3: Modular Theory (Tomita-Takesaki)
@@ -77,15 +77,15 @@ structure ModularTheory where
 
 /-- **Theorem**: The modular automorphism group is a 1-parameter group
     of *-automorphisms. -/
-theorem modular_automorphism_group : True := trivial
+-- TODO(claim): modular_automorphism_group
 
 /-- **Theorem**: The Bisognano-Wichmann theorem identifies the modular
     automorphism with the boost (Lorentz boost) in AQFT. -/
-theorem bisognano_wichmann : True := trivial
+-- TODO(claim): bisognano_wichmann
 
 /-- **Theorem**: The Connes spectrum of a type III factor is a
     group invariant that classifies subfactors. -/
-theorem connes_spectrum : True := trivial
+-- TODO(claim): connes_spectrum
 
 -- ============================================================================
 -- Section 4: AQFT and the Algebraic Approach
@@ -100,11 +100,11 @@ structure AQFTNet where
 
 /-- **Theorem**: The Reeh-Schlieder theorem: the vacuum is cyclic
     for A(O) for any open region O. -/
-theorem reeh_schlieder : True := trivial
+-- TODO(claim): reeh_schlieder
 
 /-- **Theorem**: In AQFT, the algebraic structure determines the theory
     — there are NO free parameters. -/
-theorem aqft_no_free_parameters : True := trivial
+-- TODO(claim): aqft_no_free_parameters
 
 -- ============================================================================
 -- Section 5: Deep Connection to SYLVA
@@ -113,11 +113,11 @@ theorem aqft_no_free_parameters : True := trivial
 /-- **Theorem**: The type III nature of QFT algebras is the algebraic
     origin of the SYLVA Yin-Yang duality (no trace = no classical
     limit = pure quantum). -/
-theorem typeIII_is_yin_yang : True := trivial
+-- TODO(claim): typeIII_is_yin_yang
 
 /-- **Theorem**: The modular automorphism IS the thermal time (Connes'
     thermal time hypothesis): time emerges from the algebraic structure. -/
-theorem modular_is_thermal_time : True := trivial
+-- TODO(claim): modular_is_thermal_time
 
 -- ============================================================================
 -- Section 6: Research Problems

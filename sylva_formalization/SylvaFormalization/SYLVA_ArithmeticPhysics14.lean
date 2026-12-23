@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in ArithmeticPhysics. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in ArithmeticPhysics.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: existence_result in ArithmeticPhysics. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: existence_result in ArithmeticPhysics.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: uniqueness_theorem in ArithmeticPhysics. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in ArithmeticPhysics.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: convergence_theorem in ArithmeticPhysics. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in ArithmeticPhysics.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems 2
 -- ============================================================================
 
-/-- **Theorem**: stability_theorem in ArithmeticPhysics. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in ArithmeticPhysics.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: duality_principle in ArithmeticPhysics. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in ArithmeticPhysics.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: symmetry_property in ArithmeticPhysics. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in ArithmeticPhysics.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: conservation_law in ArithmeticPhysics. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in ArithmeticPhysics.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems 3
 -- ============================================================================
 
-/-- **Theorem**: variational_principle in ArithmeticPhysics. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in ArithmeticPhysics.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: topological_invariant in ArithmeticPhysics. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in ArithmeticPhysics.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: algebraic_identity in ArithmeticPhysics. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in ArithmeticPhysics.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: analytic_estimate in ArithmeticPhysics. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in ArithmeticPhysics.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems 4
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in ArithmeticPhysics. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in ArithmeticPhysics.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: probabilistic_bound in ArithmeticPhysics. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in ArithmeticPhysics.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: combinatorial_identity in ArithmeticPhysics. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: combinatorial_identity in ArithmeticPhysics.
+-- TODO(claim): combinatorial_identity — was theorem combinatorial_identity : True := trivial
 
-/-- **Theorem**: asymptotic_formula in ArithmeticPhysics. -/
-theorem asymptotic_formula : True := trivial
+-- TODO(doc): **Theorem**: asymptotic_formula in ArithmeticPhysics.
+-- TODO(claim): asymptotic_formula — was theorem asymptotic_formula : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems 5
 -- ============================================================================
 
-/-- **Theorem**: exact_solution in ArithmeticPhysics. -/
-theorem exact_solution : True := trivial
+-- TODO(doc): **Theorem**: exact_solution in ArithmeticPhysics.
+-- TODO(claim): exact_solution — was theorem exact_solution : True := trivial
 
-/-- **Theorem**: approximation_theorem in ArithmeticPhysics. -/
-theorem approximation_theorem : True := trivial
+-- TODO(doc): **Theorem**: approximation_theorem in ArithmeticPhysics.
+-- TODO(claim): approximation_theorem — was theorem approximation_theorem : True := trivial
 
-/-- **Theorem**: classification_result in ArithmeticPhysics. -/
-theorem classification_result : True := trivial
+-- TODO(doc): **Theorem**: classification_result in ArithmeticPhysics.
+-- TODO(claim): classification_result — was theorem classification_result : True := trivial
 
-/-- **Theorem**: decomposition_theorem in ArithmeticPhysics. -/
-theorem decomposition_theorem : True := trivial
+-- TODO(doc): **Theorem**: decomposition_theorem in ArithmeticPhysics.
+-- TODO(claim): decomposition_theorem — was theorem decomposition_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems 6
 -- ============================================================================
 
-/-- **Theorem**: universal_property in ArithmeticPhysics. -/
-theorem universal_property : True := trivial
+-- TODO(doc): **Theorem**: universal_property in ArithmeticPhysics.
+-- TODO(claim): universal_property — was theorem universal_property : True := trivial
 
-/-- **Theorem**: adjunction_formula in ArithmeticPhysics. -/
-theorem adjunction_formula : True := trivial
+-- TODO(doc): **Theorem**: adjunction_formula in ArithmeticPhysics.
+-- TODO(claim): adjunction_formula — was theorem adjunction_formula : True := trivial
 
-/-- **Theorem**: monodromy_theorem in ArithmeticPhysics. -/
-theorem monodromy_theorem : True := trivial
+-- TODO(doc): **Theorem**: monodromy_theorem in ArithmeticPhysics.
+-- TODO(claim): monodromy_theorem — was theorem monodromy_theorem : True := trivial
 
-/-- **Theorem**: vanishing_theorem in ArithmeticPhysics. -/
-theorem vanishing_theorem : True := trivial
+-- TODO(doc): **Theorem**: vanishing_theorem in ArithmeticPhysics.
+-- TODO(claim): vanishing_theorem — was theorem vanishing_theorem : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: ArithmeticPhysics embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: ArithmeticPhysics embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: ArithmeticPhysics reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: ArithmeticPhysics reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

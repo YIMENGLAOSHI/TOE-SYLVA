@@ -50,7 +50,7 @@ structure GrandCanonicalEnsemble where
 
 /-- **Theorem**: The three ensembles are equivalent in the
     thermodynamic limit (N → ∞). -/
-theorem ensemble_equivalence : True := trivial
+-- TODO(claim): ensemble_equivalence
 
 -- ============================================================================
 -- Section 2: Entropy and the Second Law
@@ -61,15 +61,15 @@ def boltzmannEntropy (W : ℕ) : ℝ := Real.log W
 
 /-- **Theorem**: The second law — entropy is non-decreasing in
     isolated systems. -/
-theorem second_law : True := trivial
+-- TODO(claim): second_law
 
 /-- **Theorem**: The H-theorem (Boltzmann) — H = ∫ f log f decreases
     under the Boltzmann equation. -/
-theorem h_theorem : True := trivial
+-- TODO(claim): h_theorem
 
 /-- **Theorem**: Loschmidt's paradox — the H-theorem seems to
     contradict time-reversal symmetry. -/
-theorem loschmidt_paradox : True := trivial
+-- TODO(claim): loschmidt_paradox
 
 -- ============================================================================
 -- Section 3: Phase Transitions
@@ -83,14 +83,14 @@ structure PhaseTransition where
 
 /-- **Theorem**: Ehrenfest classification — phase transitions
     classified by the lowest derivative of F that is discontinuous. -/
-theorem ehrenfest_classification : True := trivial
+-- TODO(claim): ehrenfest_classification
 
 /-- **Theorem**: Universality — critical exponents depend only on
     dimension and symmetry (not microscopic details). -/
-theorem universality : True := trivial
+-- TODO(claim): universality
 
-/-- **Theorem**: The Ising model in 2D is exactly solvable (Onsager). -/
-theorem ising_2d_exact : True := trivial
+-- TODO(doc): **Theorem**: The Ising model in 2D is exactly solvable (Onsager).
+-- TODO(claim): ising_2d_exact — was theorem ising_2d_exact : True := trivial
 
 -- ============================================================================
 -- Section 4: Renormalization Group (Statistical Mechanics)
@@ -101,12 +101,12 @@ structure RGFixedPoint where
   theory : Type  -- T*
   fixed : Bool  -- RG(T*) = T*
 
-/-- **Theorem**: Critical points are RG fixed points. -/
-theorem critical_points_are_fixed : True := trivial
+-- TODO(doc): **Theorem**: Critical points are RG fixed points.
+-- TODO(claim): critical_points_are_fixed — was theorem critical_points_are_fixed : True := trivial
 
 /-- **Theorem**: Universality classes are basins of attraction of
     RG fixed points. -/
-theorem universality_classes_basins : True := trivial
+-- TODO(claim): universality_classes_basins
 
 -- ============================================================================
 -- Section 5: Spin Glasses and Complexity
@@ -120,11 +120,11 @@ structure SpinGlass where
 
 /-- **Theorem**: The Sherrington-Kirkpatrick model has
     Parisi solution with replica symmetry breaking. -/
-theorem sk_model_parisi : True := trivial
+-- TODO(claim): sk_model_parisi
 
 /-- **Theorem**: Spin glass complexity — exponentially many
     metastable states. -/
-theorem spin_glass_complexity : True := trivial
+-- TODO(claim): spin_glass_complexity
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -132,15 +132,15 @@ theorem spin_glass_complexity : True := trivial
 
 /-- **Theorem**: Statistical mechanics IS the SYLVA layered emergence
     principle — macroscopic properties emerge from microscopic dynamics. -/
-theorem statmech_is_emergence : True := trivial
+-- TODO(claim): statmech_is_emergence
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     microcanonical-canonical duality (fixed E vs fixed T). -/
-theorem yin_yang_ensembles : True := trivial
+-- TODO(claim): yin_yang_ensembles
 
 /-- **Theorem**: The 121 connection laws are universality classes —
     they connect theories in the same basin of attraction. -/
-theorem connection_laws_universality : True := trivial
+-- TODO(claim): connection_laws_universality
 
 -- ============================================================================
 -- Section 7: Research Problems

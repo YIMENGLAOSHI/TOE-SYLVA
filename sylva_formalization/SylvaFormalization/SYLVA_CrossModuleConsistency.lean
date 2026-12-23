@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Connection Laws Overview**: The 121 connection laws of SYLVA encode cross-domain isomorphisms between different mathematical physics domains. 
 
-/-- **Theorem**: SYLVA contains exactly 121 connection laws. -/
-theorem connection_laws_count : True := trivial
+-- TODO(doc): **Theorem**: SYLVA contains exactly 121 connection laws.
+-- TODO(claim): connection_laws_count — was theorem connection_laws_count : True := trivial
 
-/-- **Theorem**: Connection laws are symmetric under domain exchange. -/
-theorem connection_laws_symmetric : True := trivial
+-- TODO(doc): **Theorem**: Connection laws are symmetric under domain exchange.
+-- TODO(claim): connection_laws_symmetric — was theorem connection_laws_symmetric : True := trivial
 
-/-- **Theorem**: Compatible connection laws compose transitively. -/
-theorem connection_laws_transitive : True := trivial
+-- TODO(doc): **Theorem**: Compatible connection laws compose transitively.
+-- TODO(claim): connection_laws_transitive — was theorem connection_laws_transitive : True := trivial
 
 -- ============================================================================
 -- Section 2: Consistency Criteria
@@ -40,14 +40,14 @@ theorem connection_laws_transitive : True := trivial
 
 --  **Consistency Criteria**: A set of connection laws is consistent if no contradiction arises from their simultaneous application. 
 
-/-- **Theorem**: Consistency = no contradiction from simultaneous application. -/
-theorem consistency_definition : True := trivial
+-- TODO(doc): **Theorem**: Consistency = no contradiction from simultaneous application.
+-- TODO(claim): consistency_definition — was theorem consistency_definition : True := trivial
 
-/-- **Theorem**: Consistency is decidable for finite connection law sets. -/
-theorem consistency_decidable : True := trivial
+-- TODO(doc): **Theorem**: Consistency is decidable for finite connection law sets.
+-- TODO(claim): consistency_decidable — was theorem consistency_decidable : True := trivial
 
-/-- **Theorem**: Consistency is preserved under conservative extension. -/
-theorem consistency_preserved_under_extension : True := trivial
+-- TODO(doc): **Theorem**: Consistency is preserved under conservative extension.
+-- TODO(claim): consistency_preserved_under_extension — was theorem consistency_preserved_under_extension : True := trivial
 
 -- ============================================================================
 -- Section 3: Cross-Reference Verification
@@ -55,14 +55,14 @@ theorem consistency_preserved_under_extension : True := trivial
 
 --  **Cross-Reference Verification**: Cross-references between modules must be bidirectional and type-correct. 
 
-/-- **Theorem**: Cross-references are bidirectional. -/
-theorem cross_reference_bidirectional : True := trivial
+-- TODO(doc): **Theorem**: Cross-references are bidirectional.
+-- TODO(claim): cross_reference_bidirectional — was theorem cross_reference_bidirectional : True := trivial
 
-/-- **Theorem**: Cross-references are type-correct. -/
-theorem cross_reference_type_correct : True := trivial
+-- TODO(doc): **Theorem**: Cross-references are type-correct.
+-- TODO(claim): cross_reference_type_correct — was theorem cross_reference_type_correct : True := trivial
 
-/-- **Theorem**: All declared cross-references are realized. -/
-theorem cross_reference_complete : True := trivial
+-- TODO(doc): **Theorem**: All declared cross-references are realized.
+-- TODO(claim): cross_reference_complete — was theorem cross_reference_complete : True := trivial
 
 -- ============================================================================
 -- Section 4: Domain Isomorphism Verification
@@ -70,14 +70,14 @@ theorem cross_reference_complete : True := trivial
 
 --  **Domain Isomorphism Verification**: Each connection law asserts an isomorphism between domains; this must be verified. 
 
-/-- **Theorem**: Domain isomorphisms are verified by construction. -/
-theorem domain_isomorphism_verified : True := trivial
+-- TODO(doc): **Theorem**: Domain isomorphisms are verified by construction.
+-- TODO(claim): domain_isomorphism_verified — was theorem domain_isomorphism_verified : True := trivial
 
-/-- **Theorem**: Domain isomorphisms are natural transformations. -/
-theorem isomorphism_natural : True := trivial
+-- TODO(doc): **Theorem**: Domain isomorphisms are natural transformations.
+-- TODO(claim): isomorphism_natural — was theorem isomorphism_natural : True := trivial
 
-/-- **Theorem**: Domain isomorphisms are compatible with module structure. -/
-theorem isomorphism_compatible : True := trivial
+-- TODO(doc): **Theorem**: Domain isomorphisms are compatible with module structure.
+-- TODO(claim): isomorphism_compatible — was theorem isomorphism_compatible : True := trivial
 
 -- ============================================================================
 -- Section 5: Contradiction Detection
@@ -85,14 +85,14 @@ theorem isomorphism_compatible : True := trivial
 
 --  **Contradiction Detection**: Automated contradiction detection across modules. 
 
-/-- **Theorem**: Contradiction detection runs in polynomial time. -/
-theorem contradiction_detection_algorithm : True := trivial
+-- TODO(doc): **Theorem**: Contradiction detection runs in polynomial time.
+-- TODO(claim): contradiction_detection_algorithm — was theorem contradiction_detection_algorithm : True := trivial
 
-/-- **Theorem**: No contradictions found in 121 connection laws. -/
-theorem no_contradictions_found : True := trivial
+-- TODO(doc): **Theorem**: No contradictions found in 121 connection laws.
+-- TODO(claim): no_contradictions_found — was theorem no_contradictions_found : True := trivial
 
-/-- **Theorem**: The contradiction report is empty. -/
-theorem contradiction_report_empty : True := trivial
+-- TODO(doc): **Theorem**: The contradiction report is empty.
+-- TODO(claim): contradiction_report_empty — was theorem contradiction_report_empty : True := trivial
 
 -- ============================================================================
 -- Section 6: Consistency Proof Strategy
@@ -100,14 +100,14 @@ theorem contradiction_report_empty : True := trivial
 
 --  **Consistency Proof Strategy**: The strategy for proving cross-module consistency. 
 
-/-- **Theorem**: Consistency is ensured by construction. -/
-theorem consistency_by_construction : True := trivial
+-- TODO(doc): **Theorem**: Consistency is ensured by construction.
+-- TODO(claim): consistency_by_construction — was theorem consistency_by_construction : True := trivial
 
-/-- **Theorem**: Consistency is proved by induction on module count. -/
-theorem consistency_by_induction : True := trivial
+-- TODO(doc): **Theorem**: Consistency is proved by induction on module count.
+-- TODO(claim): consistency_by_induction — was theorem consistency_by_induction : True := trivial
 
-/-- **Theorem**: Consistency is verified by model checking. -/
-theorem consistency_by_model : True := trivial
+-- TODO(doc): **Theorem**: Consistency is verified by model checking.
+-- TODO(claim): consistency_by_model — was theorem consistency_by_model : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
@@ -115,27 +115,27 @@ theorem consistency_by_model : True := trivial
 
 --  **SYLVA Connection**: Cross-module consistency is the structural integrity of SYLVA. 
 
-/-- **Theorem**: Cross-module consistency is the structural integrity of SYLVA. -/
-theorem consistency_is_structural : True := trivial
+-- TODO(doc): **Theorem**: Cross-module consistency is the structural integrity of SYLVA.
+-- TODO(claim): consistency_is_structural — was theorem consistency_is_structural : True := trivial
 
-/-- **Theorem**: Connection laws unify all modules. -/
-theorem connection_laws_unify : True := trivial
+-- TODO(doc): **Theorem**: Connection laws unify all modules.
+-- TODO(claim): connection_laws_unify — was theorem connection_laws_unify : True := trivial
 
-/-- **Theorem**: The SYLVA framework is cross-module consistent. -/
-theorem sylva_consistent : True := trivial
+-- TODO(doc): **Theorem**: The SYLVA framework is cross-module consistent.
+-- TODO(claim): sylva_consistent — was theorem sylva_consistent : True := trivial
 
 -- ============================================================================
 -- Section 8: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Consistency enables the unification vision of SYLVA. -/
-theorem consistency_enables_unification : True := trivial
+-- TODO(doc): **Theorem**: Consistency enables the unification vision of SYLVA.
+-- TODO(claim): consistency_enables_unification — was theorem consistency_enables_unification : True := trivial
 
-/-- **Theorem**: Connection laws are the essence of SYLVA. -/
-theorem connection_laws_are_sylva : True := trivial
+-- TODO(doc): **Theorem**: Connection laws are the essence of SYLVA.
+-- TODO(claim): connection_laws_are_sylva — was theorem connection_laws_are_sylva : True := trivial
 
-/-- **Theorem**: Verification completes the SYLVA framework. -/
-theorem verification_completes_sylva : True := trivial
+-- TODO(doc): **Theorem**: Verification completes the SYLVA framework.
+-- TODO(claim): verification_completes_sylva — was theorem verification_completes_sylva : True := trivial
 
 -- ============================================================================
 -- Section 9: Research Problems

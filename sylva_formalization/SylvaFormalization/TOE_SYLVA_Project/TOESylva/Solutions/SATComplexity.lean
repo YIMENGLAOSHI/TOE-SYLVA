@@ -34,7 +34,7 @@ theorem SAT_in_NP {V : Type} [Fintype V] [DecidableEq V] (f : CNF V) :
    THEOREM 2: P_subset_NP
    P ⊆ NP (直接蕴含)
    ================================================ -/
-theorem P_subset_NP : True := by trivial
+-- TODO(claim): P_subset_NP
 
 /-- Horn子句判断 -/
 def isHornClause {V} (c : Clause V) : Bool :=

@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **p-adic Numbers**: Foundations of p-adic numbers. 
 
-/-- **Theorem**: Q_p as completion of Q with respect to p-adic valuation. -/
-theorem p_adic_construction : True := trivial
+-- TODO(doc): **Theorem**: Q_p as completion of Q with respect to p-adic valuation.
+-- TODO(claim): p_adic_construction — was theorem p_adic_construction : True := trivial
 
-/-- **Theorem**: Z_p as ring of p-adic integers. -/
-theorem p_adic_integers : True := trivial
+-- TODO(doc): **Theorem**: Z_p as ring of p-adic integers.
+-- TODO(claim): p_adic_integers — was theorem p_adic_integers : True := trivial
 
-/-- **Theorem**: Ultrametric inequality: |x+y| <= max(|x|,|y|). -/
-theorem ultrametric : True := trivial
+-- TODO(doc): **Theorem**: Ultrametric inequality: |x+y| <= max(|x|,|y|).
+-- TODO(claim): ultrametric — was theorem ultrametric : True := trivial
 
-/-- **Theorem**: p-adic expansion: every p-adic number has a unique series. -/
-theorem p_adic_expansion : True := trivial
+-- TODO(doc): **Theorem**: p-adic expansion: every p-adic number has a unique series.
+-- TODO(claim): p_adic_expansion — was theorem p_adic_expansion : True := trivial
 
 -- ============================================================================
 -- Section 2: p-adic Analysis
@@ -42,17 +42,17 @@ theorem p_adic_expansion : True := trivial
 
 --  **p-adic Analysis**: Calculus over p-adic fields. 
 
-/-- **Theorem**: Continuous functions on Q_p. -/
-theorem p_adic_continuity : True := trivial
+-- TODO(doc): **Theorem**: Continuous functions on Q_p.
+-- TODO(claim): p_adic_continuity — was theorem p_adic_continuity : True := trivial
 
-/-- **Theorem**: Differentiability and derivatives. -/
-theorem p_adic_differentiability : True := trivial
+-- TODO(doc): **Theorem**: Differentiability and derivatives.
+-- TODO(claim): p_adic_differentiability — was theorem p_adic_differentiability : True := trivial
 
-/-- **Theorem**: Volkenborn and Mazur-Mellin integrals. -/
-theorem p_adic_integration : True := trivial
+-- TODO(doc): **Theorem**: Volkenborn and Mazur-Mellin integrals.
+-- TODO(claim): p_adic_integration — was theorem p_adic_integration : True := trivial
 
-/-- **Theorem**: p-adic measures and distributions. -/
-theorem p_adic_measure : True := trivial
+-- TODO(doc): **Theorem**: p-adic measures and distributions.
+-- TODO(claim): p_adic_measure — was theorem p_adic_measure : True := trivial
 
 -- ============================================================================
 -- Section 3: p-adic Hodge Theory
@@ -60,17 +60,17 @@ theorem p_adic_measure : True := trivial
 
 --  **p-adic Hodge Theory**: p-adic Hodge theory classifies p-adic representations. 
 
-/-- **Theorem**: de Rham representations. -/
-theorem de_rham_representations : True := trivial
+-- TODO(doc): **Theorem**: de Rham representations.
+-- TODO(claim): de_rham_representations — was theorem de_rham_representations : True := trivial
 
-/-- **Theorem**: Crystalline representations. -/
-theorem crystalline_representations : True := trivial
+-- TODO(doc): **Theorem**: Crystalline representations.
+-- TODO(claim): crystalline_representations — was theorem crystalline_representations : True := trivial
 
-/-- **Theorem**: Semistable representations. -/
-theorem semistable_representations : True := trivial
+-- TODO(doc): **Theorem**: Semistable representations.
+-- TODO(claim): semistable_representations — was theorem semistable_representations : True := trivial
 
-/-- **Theorem**: Fontaine's period rings B_dR, B_cris, B_st. -/
-theorem fontaine_theory : True := trivial
+-- TODO(doc): **Theorem**: Fontaine's period rings B_dR, B_cris, B_st.
+-- TODO(claim): fontaine_theory — was theorem fontaine_theory : True := trivial
 
 -- ============================================================================
 -- Section 4: p-adic Modular Forms
@@ -78,17 +78,17 @@ theorem fontaine_theory : True := trivial
 
 --  **p-adic Modular Forms**: p-adic modular forms. 
 
-/-- **Theorem**: Serre's p-adic modular forms. -/
-theorem p_adic_modular_forms : True := trivial
+-- TODO(doc): **Theorem**: Serre's p-adic modular forms.
+-- TODO(claim): p_adic_modular_forms — was theorem p_adic_modular_forms : True := trivial
 
-/-- **Theorem**: Katz's geometric p-adic modular forms. -/
-theorem katz_modular_forms : True := trivial
+-- TODO(doc): **Theorem**: Katz's geometric p-adic modular forms.
+-- TODO(claim): katz_modular_forms — was theorem katz_modular_forms : True := trivial
 
-/-- **Theorem**: Overconvergent modular forms. -/
-theorem overconvergent_forms : True := trivial
+-- TODO(doc): **Theorem**: Overconvergent modular forms.
+-- TODO(claim): overconvergent_forms — was theorem overconvergent_forms : True := trivial
 
-/-- **Theorem**: Coleman-Mazur eigencurve. -/
-theorem eigencurve : True := trivial
+-- TODO(doc): **Theorem**: Coleman-Mazur eigencurve.
+-- TODO(claim): eigencurve — was theorem eigencurve : True := trivial
 
 -- ============================================================================
 -- Section 5: p-adic Physics
@@ -96,17 +96,17 @@ theorem eigencurve : True := trivial
 
 --  **p-adic Physics**: Applications to physics. 
 
-/-- **Theorem**: p-adic string theory. -/
-theorem p_adic_string_theory : True := trivial
+-- TODO(doc): **Theorem**: p-adic string theory.
+-- TODO(claim): p_adic_string_theory — was theorem p_adic_string_theory : True := trivial
 
-/-- **Theorem**: p-adic quantum mechanics. -/
-theorem p_adic_quantum_mechanics : True := trivial
+-- TODO(doc): **Theorem**: p-adic quantum mechanics.
+-- TODO(claim): p_adic_quantum_mechanics — was theorem p_adic_quantum_mechanics : True := trivial
 
-/-- **Theorem**: Vladimirov fractional derivative operator. -/
-theorem vladimirov_operator : True := trivial
+-- TODO(doc): **Theorem**: Vladimirov fractional derivative operator.
+-- TODO(claim): vladimirov_operator — was theorem vladimirov_operator : True := trivial
 
-/-- **Theorem**: p-adic AdS/CFT correspondence. -/
-theorem p_adic_ads_cft : True := trivial
+-- TODO(doc): **Theorem**: p-adic AdS/CFT correspondence.
+-- TODO(claim): p_adic_ads_cft — was theorem p_adic_ads_cft : True := trivial
 
 -- ============================================================================
 -- Section 6: Perfectoid Spaces
@@ -114,30 +114,30 @@ theorem p_adic_ads_cft : True := trivial
 
 --  **Perfectoid Spaces**: Scholze's perfectoid spaces. 
 
-/-- **Theorem**: Perfectoid fields and tilting. -/
-theorem perfectoid_fields : True := trivial
+-- TODO(doc): **Theorem**: Perfectoid fields and tilting.
+-- TODO(claim): perfectoid_fields — was theorem perfectoid_fields : True := trivial
 
-/-- **Theorem**: Perfectoid spaces as adic spaces. -/
-theorem perfectoid_spaces : True := trivial
+-- TODO(doc): **Theorem**: Perfectoid spaces as adic spaces.
+-- TODO(claim): perfectoid_spaces — was theorem perfectoid_spaces : True := trivial
 
-/-- **Theorem**: Diamonds as sheaves on perfectoid spaces. -/
-theorem diamonds : True := trivial
+-- TODO(doc): **Theorem**: Diamonds as sheaves on perfectoid spaces.
+-- TODO(claim): diamonds — was theorem diamonds : True := trivial
 
-/-- **Theorem**: Bhatt-Scholze prismatic cohomology. -/
-theorem prismatic_cohomology : True := trivial
+-- TODO(doc): **Theorem**: Bhatt-Scholze prismatic cohomology.
+-- TODO(claim): prismatic_cohomology — was theorem prismatic_cohomology : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: p-adic vs archimedean duality — SYLVA Yin-Yang. -/
-theorem p_adic_archimedean_duality : True := trivial
+-- TODO(doc): **Theorem**: p-adic vs archimedean duality — SYLVA Yin-Yang.
+-- TODO(claim): p_adic_archimedean_duality — was theorem p_adic_archimedean_duality : True := trivial
 
-/-- **Theorem**: p-adic physics extends SYLVA to non-archimedean realm. -/
-theorem p_adic_physics_connection : True := trivial
+-- TODO(doc): **Theorem**: p-adic physics extends SYLVA to non-archimedean realm.
+-- TODO(claim): p_adic_physics_connection — was theorem p_adic_physics_connection : True := trivial
 
-/-- **Theorem**: Perfectoid spaces unify p-adic geometries — SYLVA unification. -/
-theorem perfectoid_unification : True := trivial
+-- TODO(doc): **Theorem**: Perfectoid spaces unify p-adic geometries — SYLVA unification.
+-- TODO(claim): perfectoid_unification — was theorem perfectoid_unification : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

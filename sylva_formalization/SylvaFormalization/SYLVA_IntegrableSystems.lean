@@ -30,11 +30,11 @@ structure LaxPair where
   laxOperator : Type
   timeEvolution : Type
 
-/-- **Theorem**: Lax equation: dL/dt = [M, L] — equivalent to the nonlinear PDE. -/
-theorem lax_equation : True := trivial
+-- TODO(doc): **Theorem**: Lax equation: dL/dt = [M, L] — equivalent to the nonlinear PDE.
+-- TODO(claim): lax_equation — was theorem lax_equation : True := trivial
 
-/-- **Theorem**: Isospectrality: eigenvalues of L are conserved in time. -/
-theorem isospectral_evolution : True := trivial
+-- TODO(doc): **Theorem**: Isospectrality: eigenvalues of L are conserved in time.
+-- TODO(claim): isospectral_evolution — was theorem isospectral_evolution : True := trivial
 
 -- ============================================================================
 -- Section 2: Solitons
@@ -48,11 +48,11 @@ structure Soliton where
   velocity : ℝ
   phase : ℝ
 
-/-- **Theorem**: KdV soliton: u(x,t) = 2κ² sech²(κ(x - 4κ²t - x₀)). -/
-theorem kdv_soliton_solution : True := trivial
+-- TODO(doc): **Theorem**: KdV soliton: u(x,t) = 2κ² sech²(κ(x - 4κ²t - x₀)).
+-- TODO(claim): kdv_soliton_solution — was theorem kdv_soliton_solution : True := trivial
 
-/-- **Theorem**: Soliton-soliton scattering is elastic: only phase shifts occur. -/
-theorem soliton_scattering_elastic : True := trivial
+-- TODO(doc): **Theorem**: Soliton-soliton scattering is elastic: only phase shifts occur.
+-- TODO(claim): soliton_scattering_elastic — was theorem soliton_scattering_elastic : True := trivial
 
 -- ============================================================================
 -- Section 3: Inverse Scattering Transform
@@ -65,11 +65,11 @@ structure InverseScattering where
   scatteringData : Type
   potential : Type
 
-/-- **Theorem**: IST: (1) forward scattering, (2) time evolution, (3) inverse scattering. -/
-theorem ist_three_steps : True := trivial
+-- TODO(doc): **Theorem**: IST: (1) forward scattering, (2) time evolution, (3) inverse scattering.
+-- TODO(claim): ist_three_steps — was theorem ist_three_steps : True := trivial
 
-/-- **Theorem**: Solitons correspond to discrete eigenvalues of the scattering problem. -/
-theorem ist_soliton_spectrum : True := trivial
+-- TODO(doc): **Theorem**: Solitons correspond to discrete eigenvalues of the scattering problem.
+-- TODO(claim): ist_soliton_spectrum — was theorem ist_soliton_spectrum : True := trivial
 
 -- ============================================================================
 -- Section 4: Conserved Quantities
@@ -82,11 +82,11 @@ structure ConservedQuantity where
   density : Type
   current : Type
 
-/-- **Theorem**: Integrable systems have infinitely many conservation laws. -/
-theorem infinite_conservation_laws : True := trivial
+-- TODO(doc): **Theorem**: Integrable systems have infinitely many conservation laws.
+-- TODO(claim): infinite_conservation_laws — was theorem infinite_conservation_laws : True := trivial
 
-/-- **Theorem**: Conserved quantities: I_n = Tr(L^n) (from Lax operator). -/
-theorem conserved_from_lax_trace : True := trivial
+-- TODO(doc): **Theorem**: Conserved quantities: I_n = Tr(L^n) (from Lax operator).
+-- TODO(claim): conserved_from_lax_trace — was theorem conserved_from_lax_trace : True := trivial
 
 -- ============================================================================
 -- Section 5: Bäcklund Transformations
@@ -99,11 +99,11 @@ structure BacklundTransform where
   inputSolution : Type
   outputSolution : Type
 
-/-- **Theorem**: Bäcklund transform generates N-soliton solutions iteratively. -/
-theorem backlund_generates_solitons : True := trivial
+-- TODO(doc): **Theorem**: Bäcklund transform generates N-soliton solutions iteratively.
+-- TODO(claim): backlund_generates_solitons — was theorem backlund_generates_solitons : True := trivial
 
-/-- **Theorem**: Bäcklund transforms commute: theorem of permutability. -/
-theorem backlund_commutativity : True := trivial
+-- TODO(doc): **Theorem**: Bäcklund transforms commute: theorem of permutability.
+-- TODO(claim): backlund_commutativity — was theorem backlund_commutativity : True := trivial
 
 -- ============================================================================
 -- Section 6: Classical r-Matrix
@@ -116,24 +116,24 @@ structure ClassicalRMatrix where
   rMatrix : Type
   poissonBracket : Type
 
-/-- **Theorem**: Classical Yang-Baxter equation: [r₁₂, r₁₃] + [r₁₂, r₂₃] + [r₁₃, r₂₃] = 0. -/
-theorem classical_yang_baxter : True := trivial
+-- TODO(doc): **Theorem**: Classical Yang-Baxter equation: [r₁₂, r₁₃] + [r₁₂, r₂₃] + [r₁₃, r₂₃] = 0.
+-- TODO(claim): classical_yang_baxter — was theorem classical_yang_baxter : True := trivial
 
-/-- **Theorem**: r-matrix constructs Lax pairs: {L₁, L₂} = [r₁₂, L₁ + L₂]. -/
-theorem r_matrix_lax_pair : True := trivial
+-- TODO(doc): **Theorem**: r-matrix constructs Lax pairs: {L₁, L₂} = [r₁₂, L₁ + L₂].
+-- TODO(claim): r_matrix_lax_pair — was theorem r_matrix_lax_pair : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Integrable systems realize the SYLVA symmetry principle maximally. -/
-theorem integrable_maximal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Integrable systems realize the SYLVA symmetry principle maximally.
+-- TODO(claim): integrable_maximal_symmetry — was theorem integrable_maximal_symmetry : True := trivial
 
-/-- **Theorem**: The Lax pair encodes the SYLVA dynamics at the integrable hierarchy level. -/
-theorem lax_pair_dynamics_hierarchy : True := trivial
+-- TODO(doc): **Theorem**: The Lax pair encodes the SYLVA dynamics at the integrable hierarchy level.
+-- TODO(claim): lax_pair_dynamics_hierarchy — was theorem lax_pair_dynamics_hierarchy : True := trivial
 
-/-- **Theorem**: Solitons are emergent coherent structures in the SYLVA hierarchy. -/
-theorem soliton_emergence_hierarchy : True := trivial
+-- TODO(doc): **Theorem**: Solitons are emergent coherent structures in the SYLVA hierarchy.
+-- TODO(claim): soliton_emergence_hierarchy — was theorem soliton_emergence_hierarchy : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

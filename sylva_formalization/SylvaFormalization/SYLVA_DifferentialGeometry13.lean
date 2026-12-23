@@ -36,66 +36,66 @@ structure structure_SYLVA_DifferentialGeometry13_3 where
 -- Section 2: Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 1 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 1 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_2_1 — was theorem theorem_SYLVA_DifferentialGeometry13_2_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 1 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 1 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_2_2 — was theorem theorem_SYLVA_DifferentialGeometry13_2_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 1 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 1 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_2_3 — was theorem theorem_SYLVA_DifferentialGeometry13_2_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 2 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 2 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_3_1 — was theorem theorem_SYLVA_DifferentialGeometry13_3_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 2 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 2 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_3_2 — was theorem theorem_SYLVA_DifferentialGeometry13_3_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 2 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 2 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_3_3 — was theorem theorem_SYLVA_DifferentialGeometry13_3_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 3 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 3 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_4_1 — was theorem theorem_SYLVA_DifferentialGeometry13_4_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 3 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 3 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_4_2 — was theorem theorem_SYLVA_DifferentialGeometry13_4_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 3 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 3 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_4_3 — was theorem theorem_SYLVA_DifferentialGeometry13_4_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 4 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 4 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_5_1 — was theorem theorem_SYLVA_DifferentialGeometry13_5_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 4 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 4 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_5_2 — was theorem theorem_SYLVA_DifferentialGeometry13_5_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 4 of Differential Geometry XIII. -/
-theorem theorem_SYLVA_DifferentialGeometry13_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 4 of Differential Geometry XIII.
+-- TODO(claim): theorem_SYLVA_DifferentialGeometry13_5_3 — was theorem theorem_SYLVA_DifferentialGeometry13_5_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Differential Geometry XIII. -/
-theorem sylva_SYLVA_DifferentialGeometry13_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Differential Geometry XIII.
+-- TODO(claim): sylva_SYLVA_DifferentialGeometry13_1 — was theorem sylva_SYLVA_DifferentialGeometry13_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 for Differential Geometry XIII. -/
-theorem sylva_SYLVA_DifferentialGeometry13_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Differential Geometry XIII.
+-- TODO(claim): sylva_SYLVA_DifferentialGeometry13_2 — was theorem sylva_SYLVA_DifferentialGeometry13_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 for Differential Geometry XIII. -/
-theorem sylva_SYLVA_DifferentialGeometry13_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Differential Geometry XIII.
+-- TODO(claim): sylva_SYLVA_DifferentialGeometry13_3 — was theorem sylva_SYLVA_DifferentialGeometry13_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

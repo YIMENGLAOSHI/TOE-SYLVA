@@ -30,11 +30,11 @@ structure CountingPrinciples where
   sumRule : Type
   productRule : Type
 
-/-- **Theorem**: Inclusion-exclusion: |∪A_i| = Σ|A_i| - Σ|A_i∩A_j| + .... -/
-theorem inclusion_exclusion : True := trivial
+-- TODO(doc): **Theorem**: Inclusion-exclusion: |∪A_i| = Σ|A_i| - Σ|A_i∩A_j| + ....
+-- TODO(claim): inclusion_exclusion — was theorem inclusion_exclusion : True := trivial
 
-/-- **Theorem**: Pigeonhole: if n items in m<n boxes, some box has ≥2 items. -/
-theorem pigeonhole_principle : True := trivial
+-- TODO(doc): **Theorem**: Pigeonhole: if n items in m<n boxes, some box has ≥2 items.
+-- TODO(claim): pigeonhole_principle — was theorem pigeonhole_principle : True := trivial
 
 -- ============================================================================
 -- Section 2: Generating Functions
@@ -47,11 +47,11 @@ structure GeneratingFunction where
   sequence : Type
   powerSeries : Type
 
-/-- **Theorem**: OGF: G(x) = Σ a_n x^n encodes the sequence {a_n}. -/
-theorem ordinary_generating_function : True := trivial
+-- TODO(doc): **Theorem**: OGF: G(x) = Σ a_n x^n encodes the sequence {a_n}.
+-- TODO(claim): ordinary_generating_function — was theorem ordinary_generating_function : True := trivial
 
-/-- **Theorem**: EGF: G(x) = Σ a_n x^n/n! for labeled structures. -/
-theorem exponential_generating_function : True := trivial
+-- TODO(doc): **Theorem**: EGF: G(x) = Σ a_n x^n/n! for labeled structures.
+-- TODO(claim): exponential_generating_function — was theorem exponential_generating_function : True := trivial
 
 -- ============================================================================
 -- Section 3: Algebraic Combinatorics
@@ -64,11 +64,11 @@ structure AlgebraicCombinatorics where
   symmetricFunctions : Type
   youngTableaux : Type
 
-/-- **Theorem**: RSK correspondence: bijection between permutations and tableaux pairs. -/
-theorem robinson_schensted_knuth : True := trivial
+-- TODO(doc): **Theorem**: RSK correspondence: bijection between permutations and tableaux pairs.
+-- TODO(claim): robinson_schensted_knuth — was theorem robinson_schensted_knuth : True := trivial
 
-/-- **Theorem**: Hook length formula: number of standard Young tableaux = n! / Π hook lengths. -/
-theorem hook_length_formula : True := trivial
+-- TODO(doc): **Theorem**: Hook length formula: number of standard Young tableaux = n! / Π hook lengths.
+-- TODO(claim): hook_length_formula — was theorem hook_length_formula : True := trivial
 
 -- ============================================================================
 -- Section 4: Species and Combinatorial Structures
@@ -81,11 +81,11 @@ structure CombinatorialSpecies where
   functor : Type
   generatingSeries : Type
 
-/-- **Theorem**: Species composition corresponds to substitution of generating functions. -/
-theorem species_composition : True := trivial
+-- TODO(doc): **Theorem**: Species composition corresponds to substitution of generating functions.
+-- TODO(claim): species_composition — was theorem species_composition : True := trivial
 
-/-- **Theorem**: Species derivative corresponds to adding a distinguished element. -/
-theorem species_derivative : True := trivial
+-- TODO(doc): **Theorem**: Species derivative corresponds to adding a distinguished element.
+-- TODO(claim): species_derivative — was theorem species_derivative : True := trivial
 
 -- ============================================================================
 -- Section 5: Graph Enumeration
@@ -98,11 +98,11 @@ structure GraphEnumeration where
   graphType : Type
   countingFormula : Type
 
-/-- **Theorem**: Cayley's formula: number of labeled trees on n vertices = n^(n-2). -/
-theorem cayley_formula_trees : True := trivial
+-- TODO(doc): **Theorem**: Cayley's formula: number of labeled trees on n vertices = n^(n-2).
+-- TODO(claim): cayley_formula_trees — was theorem cayley_formula_trees : True := trivial
 
-/-- **Theorem**: Pólya enumeration: counts orbits under group action. -/
-theorem polya_enumeration_theorem : True := trivial
+-- TODO(doc): **Theorem**: Pólya enumeration: counts orbits under group action.
+-- TODO(claim): polya_enumeration_theorem — was theorem polya_enumeration_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: q-Analogues and Partition Theory
@@ -115,24 +115,24 @@ structure QAnalogue where
   qParameter : ℝ
   qBinomial : Type
 
-/-- **Theorem**: q-binomial theorem: Π(1+q^i x) = Σ q^(n(n-1)/2) [n choose k]_q x^k. -/
-theorem q_binomial_theorem : True := trivial
+-- TODO(doc): **Theorem**: q-binomial theorem: Π(1+q^i x) = Σ q^(n(n-1)/2) [n choose k]_q x^k.
+-- TODO(claim): q_binomial_theorem — was theorem q_binomial_theorem : True := trivial
 
-/-- **Theorem**: Partition generating function: Σ p(n) q^n = Π 1/(1-q^k). -/
-theorem partition_generating_function : True := trivial
+-- TODO(doc): **Theorem**: Partition generating function: Σ p(n) q^n = Π 1/(1-q^k).
+-- TODO(claim): partition_generating_function — was theorem partition_generating_function : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Combinatorics is the discrete skeleton of the SYLVA hierarchy. -/
-theorem combinatorics_discrete_hierarchy : True := trivial
+-- TODO(doc): **Theorem**: Combinatorics is the discrete skeleton of the SYLVA hierarchy.
+-- TODO(claim): combinatorics_discrete_hierarchy — was theorem combinatorics_discrete_hierarchy : True := trivial
 
-/-- **Theorem**: Generating functions encode the SYLVA connection laws algebraically. -/
-theorem generating_functions_connection_law : True := trivial
+-- TODO(doc): **Theorem**: Generating functions encode the SYLVA connection laws algebraically.
+-- TODO(claim): generating_functions_connection_law — was theorem generating_functions_connection_law : True := trivial
 
-/-- **Theorem**: Combinatorial species reflect the SYLVA universal symmetry categorically. -/
-theorem species_categorical_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Combinatorial species reflect the SYLVA universal symmetry categorically.
+-- TODO(claim): species_categorical_symmetry — was theorem species_categorical_symmetry : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

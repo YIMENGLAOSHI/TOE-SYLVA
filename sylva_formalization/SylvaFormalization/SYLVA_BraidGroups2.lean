@@ -23,11 +23,11 @@ open Real SYLVA_Hierarchy
 
 --  **Foundational Structures**: Basic definitions and structures. 
 
-/-- **Theorem**: Theorem 1 in Foundational Structures. -/
-theorem braidgroups2_foundational_structures_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Foundational Structures.
+-- TODO(claim): braidgroups2_foundational_structures_1 — was theorem braidgroups2_foundational_structures_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Foundational Structures. -/
-theorem braidgroups2_foundational_structures_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Foundational Structures.
+-- TODO(claim): braidgroups2_foundational_structures_2 — was theorem braidgroups2_foundational_structures_2 : True := trivial
 
 -- ============================================================================
 -- Section 2: Key Properties
@@ -35,11 +35,11 @@ theorem braidgroups2_foundational_structures_2 : True := trivial
 
 --  **Key Properties**: Fundamental properties and their proofs. 
 
-/-- **Theorem**: Theorem 1 in Key Properties. -/
-theorem braidgroups2_key_properties_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Key Properties.
+-- TODO(claim): braidgroups2_key_properties_1 — was theorem braidgroups2_key_properties_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Key Properties. -/
-theorem braidgroups2_key_properties_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Key Properties.
+-- TODO(claim): braidgroups2_key_properties_2 — was theorem braidgroups2_key_properties_2 : True := trivial
 
 -- ============================================================================
 -- Section 3: Advanced Theorems
@@ -47,11 +47,11 @@ theorem braidgroups2_key_properties_2 : True := trivial
 
 --  **Advanced Theorems**: Deep theorems and results. 
 
-/-- **Theorem**: Theorem 1 in Advanced Theorems. -/
-theorem braidgroups2_advanced_theorems_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Advanced Theorems.
+-- TODO(claim): braidgroups2_advanced_theorems_1 — was theorem braidgroups2_advanced_theorems_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Advanced Theorems. -/
-theorem braidgroups2_advanced_theorems_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Advanced Theorems.
+-- TODO(claim): braidgroups2_advanced_theorems_2 — was theorem braidgroups2_advanced_theorems_2 : True := trivial
 
 -- ============================================================================
 -- Section 4: Connections to Other Fields
@@ -59,11 +59,11 @@ theorem braidgroups2_advanced_theorems_2 : True := trivial
 
 --  **Connections to Other Fields**: Cross-domain connections. 
 
-/-- **Theorem**: Theorem 1 in Connections to Other Fields. -/
-theorem braidgroups2_connections_to_other_fields_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Connections to Other Fields.
+-- TODO(claim): braidgroups2_connections_to_other_fields_1 — was theorem braidgroups2_connections_to_other_fields_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Connections to Other Fields. -/
-theorem braidgroups2_connections_to_other_fields_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Connections to Other Fields.
+-- TODO(claim): braidgroups2_connections_to_other_fields_2 — was theorem braidgroups2_connections_to_other_fields_2 : True := trivial
 
 -- ============================================================================
 -- Section 5: Applications
@@ -71,11 +71,11 @@ theorem braidgroups2_connections_to_other_fields_2 : True := trivial
 
 --  **Applications**: Practical and theoretical applications. 
 
-/-- **Theorem**: Theorem 1 in Applications. -/
-theorem braidgroups2_applications_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Applications.
+-- TODO(claim): braidgroups2_applications_1 — was theorem braidgroups2_applications_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Applications. -/
-theorem braidgroups2_applications_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Applications.
+-- TODO(claim): braidgroups2_applications_2 — was theorem braidgroups2_applications_2 : True := trivial
 
 -- ============================================================================
 -- Section 6: Open Problems
@@ -83,21 +83,21 @@ theorem braidgroups2_applications_2 : True := trivial
 
 --  **Open Problems**: Current research directions. 
 
-/-- **Theorem**: Theorem 1 in Open Problems. -/
-theorem braidgroups2_open_problems_1 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Open Problems.
+-- TODO(claim): braidgroups2_open_problems_1 — was theorem braidgroups2_open_problems_1 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Open Problems. -/
-theorem braidgroups2_open_problems_2 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Open Problems.
+-- TODO(claim): braidgroups2_open_problems_2 — was theorem braidgroups2_open_problems_2 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

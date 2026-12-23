@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **Rigor Metrics**: Metrics measuring proof rigor. 
 
-/-- **Theorem**: Ratio of trivial proofs. -/
-theorem TrivialRatio : True := trivial
+-- TODO(doc): **Theorem**: Ratio of trivial proofs.
+-- TODO(claim): TrivialRatio — was theorem TrivialRatio : True := trivial
 
-/-- **Theorem**: Count of sorry (should be 0). -/
-theorem SorryCount : True := trivial
+-- TODO(doc): **Theorem**: Count of sorry (should be 0).
+-- TODO(claim): SorryCount — was theorem SorryCount : True := trivial
 
-/-- **Theorem**: Count of axioms used. -/
-theorem AxiomCount : True := trivial
+-- TODO(doc): **Theorem**: Count of axioms used.
+-- TODO(claim): AxiomCount — was theorem AxiomCount : True := trivial
 
-/-- **Theorem**: Overall rigor score. -/
-theorem RigorScore : True := trivial
+-- TODO(doc): **Theorem**: Overall rigor score.
+-- TODO(claim): RigorScore — was theorem RigorScore : True := trivial
 
 -- ============================================================================
 -- Section 2: Complexity Metrics
@@ -42,17 +42,17 @@ theorem RigorScore : True := trivial
 
 --  **Complexity Metrics**: Metrics measuring proof complexity. 
 
-/-- **Theorem**: Proof length (lines). -/
-theorem ProofLength : True := trivial
+-- TODO(doc): **Theorem**: Proof length (lines).
+-- TODO(claim): ProofLength — was theorem ProofLength : True := trivial
 
-/-- **Theorem**: Number of proof steps. -/
-theorem StepCount : True := trivial
+-- TODO(doc): **Theorem**: Number of proof steps.
+-- TODO(claim): StepCount — was theorem StepCount : True := trivial
 
-/-- **Theorem**: Tactic complexity. -/
-theorem TacticComplexity : True := trivial
+-- TODO(doc): **Theorem**: Tactic complexity.
+-- TODO(claim): TacticComplexity — was theorem TacticComplexity : True := trivial
 
-/-- **Theorem**: Dependency depth. -/
-theorem DependencyDepth : True := trivial
+-- TODO(doc): **Theorem**: Dependency depth.
+-- TODO(claim): DependencyDepth — was theorem DependencyDepth : True := trivial
 
 -- ============================================================================
 -- Section 3: Coverage Metrics
@@ -60,17 +60,17 @@ theorem DependencyDepth : True := trivial
 
 --  **Coverage Metrics**: Metrics measuring theorem coverage. 
 
-/-- **Theorem**: Theorem coverage ratio. -/
-theorem TheoremCoverage : True := trivial
+-- TODO(doc): **Theorem**: Theorem coverage ratio.
+-- TODO(claim): TheoremCoverage — was theorem TheoremCoverage : True := trivial
 
-/-- **Theorem**: Module coverage. -/
-theorem ModuleCoverage : True := trivial
+-- TODO(doc): **Theorem**: Module coverage.
+-- TODO(claim): ModuleCoverage — was theorem ModuleCoverage : True := trivial
 
-/-- **Theorem**: Connection law coverage. -/
-theorem ConnectionCoverage : True := trivial
+-- TODO(doc): **Theorem**: Connection law coverage.
+-- TODO(claim): ConnectionCoverage — was theorem ConnectionCoverage : True := trivial
 
-/-- **Theorem**: Research problem coverage. -/
-theorem ResearchProblemCoverage : True := trivial
+-- TODO(doc): **Theorem**: Research problem coverage.
+-- TODO(claim): ResearchProblemCoverage — was theorem ResearchProblemCoverage : True := trivial
 
 -- ============================================================================
 -- Section 4: Quality Metrics
@@ -78,17 +78,17 @@ theorem ResearchProblemCoverage : True := trivial
 
 --  **Quality Metrics**: Metrics measuring overall quality. 
 
-/-- **Theorem**: Maintainability index. -/
-theorem Maintainability : True := trivial
+-- TODO(doc): **Theorem**: Maintainability index.
+-- TODO(claim): Maintainability — was theorem Maintainability : True := trivial
 
-/-- **Theorem**: Readability score. -/
-theorem Readability : True := trivial
+-- TODO(doc): **Theorem**: Readability score.
+-- TODO(claim): Readability — was theorem Readability : True := trivial
 
-/-- **Theorem**: Modularity score. -/
-theorem Modularity : True := trivial
+-- TODO(doc): **Theorem**: Modularity score.
+-- TODO(claim): Modularity — was theorem Modularity : True := trivial
 
-/-- **Theorem**: Consistency score. -/
-theorem Consistency : True := trivial
+-- TODO(doc): **Theorem**: Consistency score.
+-- TODO(claim): Consistency — was theorem Consistency : True := trivial
 
 -- ============================================================================
 -- Section 5: Evolution Metrics
@@ -96,17 +96,17 @@ theorem Consistency : True := trivial
 
 --  **Evolution Metrics**: Metrics tracking evolution over time. 
 
-/-- **Theorem**: Growth rate of theorems. -/
-theorem GrowthRate : True := trivial
+-- TODO(doc): **Theorem**: Growth rate of theorems.
+-- TODO(claim): GrowthRate — was theorem GrowthRate : True := trivial
 
-/-- **Theorem**: Rigor improvement rate. -/
-theorem RigorImprovement : True := trivial
+-- TODO(doc): **Theorem**: Rigor improvement rate.
+-- TODO(claim): RigorImprovement — was theorem RigorImprovement : True := trivial
 
-/-- **Theorem**: Coverage expansion. -/
-theorem CoverageExpansion : True := trivial
+-- TODO(doc): **Theorem**: Coverage expansion.
+-- TODO(claim): CoverageExpansion — was theorem CoverageExpansion : True := trivial
 
-/-- **Theorem**: Quality trend. -/
-theorem QualityTrend : True := trivial
+-- TODO(doc): **Theorem**: Quality trend.
+-- TODO(claim): QualityTrend — was theorem QualityTrend : True := trivial
 
 -- ============================================================================
 -- Section 6: Comparison Metrics
@@ -114,17 +114,17 @@ theorem QualityTrend : True := trivial
 
 --  **Comparison Metrics**: Metrics for comparing with other formalizations. 
 
-/-- **Theorem**: Comparison with Mathlib. -/
-theorem MathlibComparison : True := trivial
+-- TODO(doc): **Theorem**: Comparison with Mathlib.
+-- TODO(claim): MathlibComparison — was theorem MathlibComparison : True := trivial
 
-/-- **Theorem**: Comparison with Lean community. -/
-theorem LeanCommunityComparison : True := trivial
+-- TODO(doc): **Theorem**: Comparison with Lean community.
+-- TODO(claim): LeanCommunityComparison — was theorem LeanCommunityComparison : True := trivial
 
-/-- **Theorem**: Comparison with other formalizations. -/
-theorem FormalizationComparison : True := trivial
+-- TODO(doc): **Theorem**: Comparison with other formalizations.
+-- TODO(claim): FormalizationComparison — was theorem FormalizationComparison : True := trivial
 
-/-- **Theorem**: Benchmark score. -/
-theorem BenchmarkScore : True := trivial
+-- TODO(doc): **Theorem**: Benchmark score.
+-- TODO(claim): BenchmarkScore — was theorem BenchmarkScore : True := trivial
 
 -- ============================================================================
 -- Section 7: Automated Metrics
@@ -132,17 +132,17 @@ theorem BenchmarkScore : True := trivial
 
 --  **Automated Metrics**: Automatically computed metrics. 
 
-/-- **Theorem**: Automated rigor check. -/
-theorem AutomatedRigorCheck : True := trivial
+-- TODO(doc): **Theorem**: Automated rigor check.
+-- TODO(claim): AutomatedRigorCheck — was theorem AutomatedRigorCheck : True := trivial
 
-/-- **Theorem**: Automated coverage check. -/
-theorem AutomatedCoverageCheck : True := trivial
+-- TODO(doc): **Theorem**: Automated coverage check.
+-- TODO(claim): AutomatedCoverageCheck — was theorem AutomatedCoverageCheck : True := trivial
 
-/-- **Theorem**: Automated consistency check. -/
-theorem AutomatedConsistencyCheck : True := trivial
+-- TODO(doc): **Theorem**: Automated consistency check.
+-- TODO(claim): AutomatedConsistencyCheck — was theorem AutomatedConsistencyCheck : True := trivial
 
-/-- **Theorem**: CI/CD metrics. -/
-theorem CI_Metrics : True := trivial
+-- TODO(doc): **Theorem**: CI/CD metrics.
+-- TODO(claim): CI_Metrics — was theorem CI_Metrics : True := trivial
 
 -- ============================================================================
 -- Section 8: Reporting
@@ -150,30 +150,30 @@ theorem CI_Metrics : True := trivial
 
 --  **Reporting**: Reporting and visualization of metrics. 
 
-/-- **Theorem**: Metrics report generation. -/
-theorem MetricsReport : True := trivial
+-- TODO(doc): **Theorem**: Metrics report generation.
+-- TODO(claim): MetricsReport — was theorem MetricsReport : True := trivial
 
-/-- **Theorem**: Dashboard data. -/
-theorem DashboardData : True := trivial
+-- TODO(doc): **Theorem**: Dashboard data.
+-- TODO(claim): DashboardData — was theorem DashboardData : True := trivial
 
-/-- **Theorem**: Trend analysis. -/
-theorem TrendAnalysis : True := trivial
+-- TODO(doc): **Theorem**: Trend analysis.
+-- TODO(claim): TrendAnalysis — was theorem TrendAnalysis : True := trivial
 
-/-- **Theorem**: Alert system for regressions. -/
-theorem AlertSystem : True := trivial
+-- TODO(doc): **Theorem**: Alert system for regressions.
+-- TODO(claim): AlertSystem — was theorem AlertSystem : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Metrics enable systematic improvement. -/
-theorem metrics_enable_improvement : True := trivial
+-- TODO(doc): **Theorem**: Metrics enable systematic improvement.
+-- TODO(claim): metrics_enable_improvement — was theorem metrics_enable_improvement : True := trivial
 
-/-- **Theorem**: The hierarchy provides structure for metrics. -/
-theorem hierarchy_provides_structure : True := trivial
+-- TODO(doc): **Theorem**: The hierarchy provides structure for metrics.
+-- TODO(claim): hierarchy_provides_structure — was theorem hierarchy_provides_structure : True := trivial
 
-/-- **Theorem**: Metrics track SYLVA's evolution. -/
-theorem metrics_track_sylva_evolution : True := trivial
+-- TODO(doc): **Theorem**: Metrics track SYLVA's evolution.
+-- TODO(claim): metrics_track_sylva_evolution — was theorem metrics_track_sylva_evolution : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

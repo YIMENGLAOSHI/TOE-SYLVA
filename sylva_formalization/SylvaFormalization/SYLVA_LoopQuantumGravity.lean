@@ -38,11 +38,11 @@ structure AshtekarVariables where
 
 /-- **Theorem**: The Ashtekar formulation makes GR look like a
     Yang-Mills theory. -/
-theorem ashtekar_yang_mills : True := trivial
+-- TODO(claim): ashtekar_yang_mills
 
 /-- **Theorem**: The constraints are: Gauß (gauge), diffeomorphism,
     and Hamiltonian. -/
-theorem three_constraints : True := trivial
+-- TODO(claim): three_constraints
 
 -- ============================================================================
 -- Section 2: Spin Networks
@@ -55,15 +55,15 @@ structure SpinNetwork where
   edgeLabels : List ℕ  -- spins j_e
   vertexLabels : List Type  -- intertwiners i_v
 
-/-- **Theorem**: Spin networks form a basis for the LQG Hilbert space. -/
-theorem spin_networks_basis : True := trivial
+-- TODO(doc): **Theorem**: Spin networks form a basis for the LQG Hilbert space.
+-- TODO(claim): spin_networks_basis — was theorem spin_networks_basis : True := trivial
 
 /-- **Theorem**: The area operator has discrete spectrum
     A = 8πγ ℓ_P² Σ √(j_e(j_e+1)). -/
-theorem area_spectrum_discrete : True := trivial
+-- TODO(claim): area_spectrum_discrete
 
-/-- **Theorem**: The volume operator has discrete spectrum. -/
-theorem volume_spectrum_discrete : True := trivial
+-- TODO(doc): **Theorem**: The volume operator has discrete spectrum.
+-- TODO(claim): volume_spectrum_discrete — was theorem volume_spectrum_discrete : True := trivial
 
 -- ============================================================================
 -- Section 3: Spin Foams
@@ -79,11 +79,11 @@ structure SpinFoam where
 
 /-- **Theorem**: Spin foams give the transition amplitudes between
     spin network states. -/
-theorem spin_foam_amplitudes : True := trivial
+-- TODO(claim): spin_foam_amplitudes
 
 /-- **Theorem**: The EPRL/FK model gives a consistent spin foam
     model for LQG. -/
-theorem eprl_fk_model : True := trivial
+-- TODO(claim): eprl_fk_model
 
 -- ============================================================================
 -- Section 4: Discrete Geometry
@@ -91,15 +91,15 @@ theorem eprl_fk_model : True := trivial
 
 /-- **Theorem**: The Barbero-Immirzi parameter γ is the only free
     parameter in LQG. -/
-theorem immirzi_parameter : True := trivial
+-- TODO(claim): immirzi_parameter
 
 /-- **Theorem**: γ can be fixed by matching the Bekenstein-Hawking
     entropy (γ = γ₀ ≈ 0.274). -/
-theorem immirzi_fixed_by_entropy : True := trivial
+-- TODO(claim): immirzi_fixed_by_entropy
 
 /-- **Theorem**: The black hole entropy in LQG is
     S = A/(4 ℓ_P²) × (γ₀/γ). -/
-theorem lqg_black_hole_entropy : True := trivial
+-- TODO(claim): lqg_black_hole_entropy
 
 -- ============================================================================
 -- Section 5: Cosmology
@@ -111,15 +111,15 @@ structure LoopQuantumCosmology where
   scaleFactor : ℝ  -- a
   holonomyCorrection : Bool  -- ρ → sin(ρλ)/λ
 
-/-- **Theorem**: The Big Bang is replaced by a Big Bounce in LQC. -/
-theorem big_bounce : True := trivial
+-- TODO(doc): **Theorem**: The Big Bang is replaced by a Big Bounce in LQC.
+-- TODO(claim): big_bounce — was theorem big_bounce : True := trivial
 
-/-- **Theorem**: The bounce occurs when ρ = ρ_c ≈ 0.41 ρ_Planck. -/
-theorem bounce_density : True := trivial
+-- TODO(doc): **Theorem**: The bounce occurs when ρ = ρ_c ≈ 0.41 ρ_Planck.
+-- TODO(claim): bounce_density — was theorem bounce_density : True := trivial
 
 /-- **Theorem**: LQC predicts suppression of power at large angular
     scales in the CMB. -/
-theorem lqc_cmb_prediction : True := trivial
+-- TODO(claim): lqc_cmb_prediction
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -127,14 +127,14 @@ theorem lqc_cmb_prediction : True := trivial
 
 /-- **Theorem**: LQG's discrete area spectrum realizes the SYLVA
     vortex principle — geometry is quantized at the fundamental level. -/
-theorem lqg_vortex_principle : True := trivial
+-- TODO(claim): lqg_vortex_principle
 
-/-- **Theorem**: Spin networks are the SYLVA "atoms of space." -/
-theorem spin_networks_atoms : True := trivial
+-- TODO(doc): **Theorem**: Spin networks are the SYLVA "atoms of space."
+-- TODO(claim): spin_networks_atoms — was theorem spin_networks_atoms : True := trivial
 
 /-- **Theorem**: The Big Bounce realizes the SYLVA Yin-Yang duality
     (contraction ↔ expansion). -/
-theorem bounce_yin_yang : True := trivial
+-- TODO(claim): bounce_yin_yang
 
 -- ============================================================================
 -- Section 7: Research Problems

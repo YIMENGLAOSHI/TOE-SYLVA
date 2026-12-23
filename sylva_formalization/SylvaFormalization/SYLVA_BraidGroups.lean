@@ -31,11 +31,11 @@ structure ArtinBraidGroup where
   generators : Type
   relations : Type
 
-/-- **Theorem**: Braid relations: σ_i σ_j = σ_j σ_i (|i-j|≥2), σ_i σ_{i+1} σ_i = σ_{i+1} σ_i σ_{i+1}. -/
-theorem braid_relations : True := trivial
+-- TODO(doc): **Theorem**: Braid relations: σ_i σ_j = σ_j σ_i (|i-j|≥2), σ_i σ_{i+1} σ_i = σ_{i+1} σ_i σ_{i+1}.
+-- TODO(claim): braid_relations — was theorem braid_relations : True := trivial
 
-/-- **Theorem**: B_n is infinite for n ≥ 2 (unlike the symmetric group S_n). -/
-theorem braid_group_infinite : True := trivial
+-- TODO(doc): **Theorem**: B_n is infinite for n ≥ 2 (unlike the symmetric group S_n).
+-- TODO(claim): braid_group_infinite — was theorem braid_group_infinite : True := trivial
 
 -- ============================================================================
 -- Section 2: Yang-Baxter Equation
@@ -48,11 +48,11 @@ structure YangBaxterEquation where
   rMatrix : Type
   vectorSpace : Type
 
-/-- **Theorem**: YBE (braid form): (R ⊗ I)(I ⊗ R)(R ⊗ I) = (I ⊗ R)(R ⊗ I)(I ⊗ R). -/
-theorem ybe_braid_form : True := trivial
+-- TODO(doc): **Theorem**: YBE (braid form): (R ⊗ I)(I ⊗ R)(R ⊗ I) = (I ⊗ R)(R ⊗ I)(I ⊗ R).
+-- TODO(claim): ybe_braid_form — was theorem ybe_braid_form : True := trivial
 
-/-- **Theorem**: Set-theoretic YBE: R¹² R¹³ R²³ = R²³ R¹³ R¹² (on sets). -/
-theorem ybe_set_theoretic : True := trivial
+-- TODO(doc): **Theorem**: Set-theoretic YBE: R¹² R¹³ R²³ = R²³ R¹³ R¹² (on sets).
+-- TODO(claim): ybe_set_theoretic — was theorem ybe_set_theoretic : True := trivial
 
 -- ============================================================================
 -- Section 3: Markov Theorem
@@ -65,11 +65,11 @@ structure MarkovTheorem where
   braid : Type
   closure : Type
 
-/-- **Theorem**: Markov theorem: two braids give the same link iff related by Markov moves. -/
-theorem markov_equivalence : True := trivial
+-- TODO(doc): **Theorem**: Markov theorem: two braids give the same link iff related by Markov moves.
+-- TODO(claim): markov_equivalence — was theorem markov_equivalence : True := trivial
 
-/-- **Theorem**: Markov move 1: conjugation β ~ αβα⁻¹. -/
-theorem markov_move_conjugation : True := trivial
+-- TODO(doc): **Theorem**: Markov move 1: conjugation β ~ αβα⁻¹.
+-- TODO(claim): markov_move_conjugation — was theorem markov_move_conjugation : True := trivial
 
 -- ============================================================================
 -- Section 4: Burau Representation
@@ -82,11 +82,11 @@ structure BurauRepresentation where
   matrix : Type
   parameter : ℝ
 
-/-- **Theorem**: Burau representation reduces to the symmetric group representation. -/
-theorem burau_reduces : True := trivial
+-- TODO(doc): **Theorem**: Burau representation reduces to the symmetric group representation.
+-- TODO(claim): burau_reduces — was theorem burau_reduces : True := trivial
 
-/-- **Theorem**: Burau is faithful for B_3 but not for B_n (n ≥ 5). -/
-theorem burau_reliability : True := trivial
+-- TODO(doc): **Theorem**: Burau is faithful for B_3 but not for B_n (n ≥ 5).
+-- TODO(claim): burau_reliability — was theorem burau_reliability : True := trivial
 
 -- ============================================================================
 -- Section 5: Jones Representation
@@ -99,11 +99,11 @@ structure JonesRepresentation where
   temperleyLieb : Type
   parameter : ℝ
 
-/-- **Theorem**: Jones polynomial from Temperley-Lieb algebra trace. -/
-theorem jones_from_temperley_lieb : True := trivial
+-- TODO(doc): **Theorem**: Jones polynomial from Temperley-Lieb algebra trace.
+-- TODO(claim): jones_from_temperley_lieb — was theorem jones_from_temperley_lieb : True := trivial
 
-/-- **Theorem**: Jones representation is unitary for |q| = 1 (subfactor theory). -/
-theorem jones_rep_unitary : True := trivial
+-- TODO(doc): **Theorem**: Jones representation is unitary for |q| = 1 (subfactor theory).
+-- TODO(claim): jones_rep_unitary — was theorem jones_rep_unitary : True := trivial
 
 -- ============================================================================
 -- Section 6: Anyons and Topological Quantum Computing
@@ -116,24 +116,24 @@ structure Anyon where
   fusionRules : Type
   braidStatistics : Type
 
-/-- **Theorem**: Anyons in 2D have braid group statistics (not Bose/Fermi). -/
-theorem anyon_braid_statistics : True := trivial
+-- TODO(doc): **Theorem**: Anyons in 2D have braid group statistics (not Bose/Fermi).
+-- TODO(claim): anyon_braid_statistics — was theorem anyon_braid_statistics : True := trivial
 
-/-- **Theorem**: Topological QC: braiding anyons implements quantum gates fault-tolerantly. -/
-theorem topological_quantum_computing : True := trivial
+-- TODO(doc): **Theorem**: Topological QC: braiding anyons implements quantum gates fault-tolerantly.
+-- TODO(claim): topological_quantum_computing — was theorem topological_quantum_computing : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: The braid group is the topological form of the SYLVA connection laws. -/
-theorem braid_group_connection_law : True := trivial
+-- TODO(doc): **Theorem**: The braid group is the topological form of the SYLVA connection laws.
+-- TODO(claim): braid_group_connection_law — was theorem braid_group_connection_law : True := trivial
 
-/-- **Theorem**: The Yang-Baxter equation is the algebraic form of the SYLVA universal symmetry. -/
-theorem yang_baxter_universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: The Yang-Baxter equation is the algebraic form of the SYLVA universal symmetry.
+-- TODO(claim): yang_baxter_universal_symmetry — was theorem yang_baxter_universal_symmetry : True := trivial
 
-/-- **Theorem**: Anyons emerge at the 2D level of the SYLVA hierarchy. -/
-theorem anyon_emergence_hierarchy : True := trivial
+-- TODO(doc): **Theorem**: Anyons emerge at the 2D level of the SYLVA hierarchy.
+-- TODO(claim): anyon_emergence_hierarchy — was theorem anyon_emergence_hierarchy : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

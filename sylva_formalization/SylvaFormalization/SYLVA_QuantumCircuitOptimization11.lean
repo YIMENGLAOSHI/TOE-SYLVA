@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Part 1
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization fundamental theorem result. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization fundamental theorem result.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization existence result result. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization existence result result.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization uniqueness theorem result. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization uniqueness theorem result.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization convergence theorem result. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization convergence theorem result.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Part 2
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization stability theorem result. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization stability theorem result.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization duality principle result. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization duality principle result.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization symmetry property result. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization symmetry property result.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization conservation law result. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization conservation law result.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Part 3
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization variational principle result. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization variational principle result.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization topological invariant result. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization topological invariant result.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization algebraic identity result. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization algebraic identity result.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization analytic estimate result. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization analytic estimate result.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Part 4
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization geometric structure result. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization geometric structure result.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization probabilistic bound result. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization probabilistic bound result.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization combinatorial identity result. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization combinatorial identity result.
+-- TODO(claim): combinatorial_identity — was theorem combinatorial_identity : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization dynamical equation result. -/
-theorem dynamical_equation : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization dynamical equation result.
+-- TODO(claim): dynamical_equation — was theorem dynamical_equation : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Part 5
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization optimality condition result. -/
-theorem optimality_condition : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization optimality condition result.
+-- TODO(claim): optimality_condition — was theorem optimality_condition : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization rigidity result result. -/
-theorem rigidity_result : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization rigidity result result.
+-- TODO(claim): rigidity_result — was theorem rigidity_result : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization classification theorem result. -/
-theorem classification_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization classification theorem result.
+-- TODO(claim): classification_theorem — was theorem classification_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization density theorem result. -/
-theorem density_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization density theorem result.
+-- TODO(claim): density_theorem — was theorem density_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Part 6
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization approximation theorem result. -/
-theorem approximation_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization approximation theorem result.
+-- TODO(claim): approximation_theorem — was theorem approximation_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization embedding theorem result. -/
-theorem embedding_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization embedding theorem result.
+-- TODO(claim): embedding_theorem — was theorem embedding_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization decomposition theorem result. -/
-theorem decomposition_theorem : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization decomposition theorem result.
+-- TODO(claim): decomposition_theorem — was theorem decomposition_theorem : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization localization principle result. -/
-theorem localization_principle : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization localization principle result.
+-- TODO(claim): localization_principle — was theorem localization_principle : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: QuantumCircuitOptimization embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: QuantumCircuitOptimization reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: QuantumCircuitOptimization reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

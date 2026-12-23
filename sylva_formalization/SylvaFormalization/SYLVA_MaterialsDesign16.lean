@@ -19,94 +19,94 @@ open Real SYLVA_Hierarchy
 -- Section 1: MaterialsDesign Topic 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental theorem of MaterialsDesign. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental theorem of MaterialsDesign.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: Existence result in MaterialsDesign. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Existence result in MaterialsDesign.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: Uniqueness theorem for MaterialsDesign. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness theorem for MaterialsDesign.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: Convergence theorem in MaterialsDesign. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: Convergence theorem in MaterialsDesign.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: MaterialsDesign Topic 2
 -- ============================================================================
 
-/-- **Theorem**: Stability analysis for MaterialsDesign. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Stability analysis for MaterialsDesign.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: Duality principle in MaterialsDesign. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Duality principle in MaterialsDesign.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: Symmetry property of MaterialsDesign. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Symmetry property of MaterialsDesign.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: Conservation law in MaterialsDesign. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: Conservation law in MaterialsDesign.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: MaterialsDesign Topic 3
 -- ============================================================================
 
-/-- **Theorem**: Variational principle for MaterialsDesign. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Variational principle for MaterialsDesign.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: Topological invariant of MaterialsDesign. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Topological invariant of MaterialsDesign.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: Algebraic identity in MaterialsDesign. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Algebraic identity in MaterialsDesign.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: Analytic estimate for MaterialsDesign. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: Analytic estimate for MaterialsDesign.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: MaterialsDesign Topic 4
 -- ============================================================================
 
-/-- **Theorem**: Geometric structure of MaterialsDesign. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Geometric structure of MaterialsDesign.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: Probabilistic bound in MaterialsDesign. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic bound in MaterialsDesign.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: Combinatorial identity for MaterialsDesign. -/
-theorem combinatorial_identity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Combinatorial identity for MaterialsDesign.
+-- TODO(claim): combinatorial_identity_4_3 — was theorem combinatorial_identity_4_3 : True := trivial
 
-/-- **Theorem**: Information-theoretic bound in MaterialsDesign. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: Information-theoretic bound in MaterialsDesign.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: MaterialsDesign Topic 5
 -- ============================================================================
 
-/-- **Theorem**: Optimality condition for MaterialsDesign. -/
-theorem optimality_condition_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Optimality condition for MaterialsDesign.
+-- TODO(claim): optimality_condition_5_1 — was theorem optimality_condition_5_1 : True := trivial
 
-/-- **Theorem**: Equivalence theorem in MaterialsDesign. -/
-theorem equivalence_theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Equivalence theorem in MaterialsDesign.
+-- TODO(claim): equivalence_theorem_5_2 — was theorem equivalence_theorem_5_2 : True := trivial
 
-/-- **Theorem**: Decomposition principle for MaterialsDesign. -/
-theorem decomposition_principle_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Decomposition principle for MaterialsDesign.
+-- TODO(claim): decomposition_principle_5_3 — was theorem decomposition_principle_5_3 : True := trivial
 
-/-- **Theorem**: Emergence theorem in MaterialsDesign. -/
-theorem emergence_theorem_5_4 : True := trivial
+-- TODO(doc): **Theorem**: Emergence theorem in MaterialsDesign.
+-- TODO(claim): emergence_theorem_5_4 — was theorem emergence_theorem_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: MaterialsDesign embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: MaterialsDesign embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: MaterialsDesign connects to the SYLVA universal symmetry. -/
-theorem universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: MaterialsDesign connects to the SYLVA universal symmetry.
+-- TODO(claim): universal_symmetry — was theorem universal_symmetry : True := trivial
 
-/-- **Theorem**: MaterialsDesign reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: MaterialsDesign reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

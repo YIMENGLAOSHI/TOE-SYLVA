@@ -30,11 +30,11 @@ structure RiemannSurface where
   complexAtlas : Type
   holomorphicTransition : Type
 
-/-- **Theorem**: Every Riemann surface is orientable (complex structure implies orientation). -/
-theorem riemann_surface_orientable : True := trivial
+-- TODO(doc): **Theorem**: Every Riemann surface is orientable (complex structure implies orientation).
+-- TODO(claim): riemann_surface_orientable — was theorem riemann_surface_orientable : True := trivial
 
-/-- **Theorem**: Compact Riemann surfaces are classified by genus g ∈ ℕ. -/
-theorem genus_classification : True := trivial
+-- TODO(doc): **Theorem**: Compact Riemann surfaces are classified by genus g ∈ ℕ.
+-- TODO(claim): genus_classification — was theorem genus_classification : True := trivial
 
 -- ============================================================================
 -- Section 2: Uniformization Theorem
@@ -47,11 +47,11 @@ structure UniformizationTheorem where
   universalCover : Type
   constantCurvature : ℝ
 
-/-- **Theorem**: Uniformization: simply connected RS is C, D (hyperbolic), or P¹ (spherical). -/
-theorem uniformization_three_cases : True := trivial
+-- TODO(doc): **Theorem**: Uniformization: simply connected RS is C, D (hyperbolic), or P¹ (spherical).
+-- TODO(claim): uniformization_three_cases — was theorem uniformization_three_cases : True := trivial
 
-/-- **Theorem**: Generic compact RS (g ≥ 2) has hyperbolic universal cover D. -/
-theorem hyperbolic_generic : True := trivial
+-- TODO(doc): **Theorem**: Generic compact RS (g ≥ 2) has hyperbolic universal cover D.
+-- TODO(claim): hyperbolic_generic — was theorem hyperbolic_generic : True := trivial
 
 -- ============================================================================
 -- Section 3: Moduli Space
@@ -64,11 +64,11 @@ structure ModuliSpace where
   genus : ℕ
   complexDimension : ℕ
 
-/-- **Theorem**: dim_C M_g = 3g - 3 for g ≥ 2 (Riemann's count). -/
-theorem moduli_dimension_3g_minus_3 : True := trivial
+-- TODO(doc): **Theorem**: dim_C M_g = 3g - 3 for g ≥ 2 (Riemann's count).
+-- TODO(claim): moduli_dimension_3g_minus_3 — was theorem moduli_dimension_3g_minus_3 : True := trivial
 
-/-- **Theorem**: M_g is not compact — compactification is the Deligne-Mumford M̄_g. -/
-theorem moduli_not_compact : True := trivial
+-- TODO(doc): **Theorem**: M_g is not compact — compactification is the Deligne-Mumford M̄_g.
+-- TODO(claim): moduli_not_compact — was theorem moduli_not_compact : True := trivial
 
 -- ============================================================================
 -- Section 4: Algebraic Curves
@@ -81,11 +81,11 @@ structure AlgebraicCurve where
   polynomialEquations : Type
   genus : ℕ
 
-/-- **Theorem**: Riemann existence: compact RS ↔ smooth algebraic curve. -/
-theorem riemann_existence_theorem : True := trivial
+-- TODO(doc): **Theorem**: Riemann existence: compact RS ↔ smooth algebraic curve.
+-- TODO(claim): riemann_existence_theorem — was theorem riemann_existence_theorem : True := trivial
 
-/-- **Theorem**: Riemann-Roch: l(D) - l(K-D) = deg(D) + 1 - g. -/
-theorem riemann_roch_theorem : True := trivial
+-- TODO(doc): **Theorem**: Riemann-Roch: l(D) - l(K-D) = deg(D) + 1 - g.
+-- TODO(claim): riemann_roch_theorem — was theorem riemann_roch_theorem : True := trivial
 
 -- ============================================================================
 -- Section 5: Divisors and Line Bundles
@@ -98,11 +98,11 @@ structure Divisor where
   points : Type
   multiplicities : Type
 
-/-- **Theorem**: Picard group Pic(X) classifies holomorphic line bundles on X. -/
-theorem picard_group_line_bundles : True := trivial
+-- TODO(doc): **Theorem**: Picard group Pic(X) classifies holomorphic line bundles on X.
+-- TODO(claim): picard_group_line_bundles — was theorem picard_group_line_bundles : True := trivial
 
-/-- **Theorem**: Degree map: deg: Pic(X) → Z is a group homomorphism. -/
-theorem degree_map_picard : True := trivial
+-- TODO(doc): **Theorem**: Degree map: deg: Pic(X) → Z is a group homomorphism.
+-- TODO(claim): degree_map_picard — was theorem degree_map_picard : True := trivial
 
 -- ============================================================================
 -- Section 6: Teichmüller Theory
@@ -115,24 +115,24 @@ structure TeichmullerSpace where
   markedSurfaces : Type
   teichmullerMetric : Type
 
-/-- **Theorem**: Teichmüller space T_g is contractible (unlike moduli space). -/
-theorem teichmuller_contractible : True := trivial
+-- TODO(doc): **Theorem**: Teichmüller space T_g is contractible (unlike moduli space).
+-- TODO(claim): teichmuller_contractible — was theorem teichmuller_contractible : True := trivial
 
-/-- **Theorem**: Teichmüller metric is a complete geodesic metric. -/
-theorem teichmuller_metric_geodesic : True := trivial
+-- TODO(doc): **Theorem**: Teichmüller metric is a complete geodesic metric.
+-- TODO(claim): teichmuller_metric_geodesic — was theorem teichmuller_metric_geodesic : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Riemann surfaces are the complex form of the SYLVA geometry principle. -/
-theorem riemann_surface_complex_geometry : True := trivial
+-- TODO(doc): **Theorem**: Riemann surfaces are the complex form of the SYLVA geometry principle.
+-- TODO(claim): riemann_surface_complex_geometry — was theorem riemann_surface_complex_geometry : True := trivial
 
-/-- **Theorem**: Moduli space parametrizes the SYLVA hierarchy of complex structures. -/
-theorem moduli_space_hierarchy : True := trivial
+-- TODO(doc): **Theorem**: Moduli space parametrizes the SYLVA hierarchy of complex structures.
+-- TODO(claim): moduli_space_hierarchy — was theorem moduli_space_hierarchy : True := trivial
 
-/-- **Theorem**: The uniformization theorem reflects the SYLVA universal symmetry. -/
-theorem uniformization_universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: The uniformization theorem reflects the SYLVA universal symmetry.
+-- TODO(claim): uniformization_universal_symmetry — was theorem uniformization_universal_symmetry : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

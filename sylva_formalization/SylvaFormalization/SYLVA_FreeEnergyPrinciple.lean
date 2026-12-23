@@ -45,7 +45,7 @@ theorem free_energy_bounds_surprise (F S : ℝ) (h : F ≥ S) :
 
 /-- **Theorem**: Minimizing free energy is equivalent to minimizing
     KL divergence (best approximation). -/
-theorem minimize_F_is_minimize_KL : True := trivial
+-- TODO(claim): minimize_F_is_minimize_KL
 
 -- ============================================================================
 -- Section 2: Active Inference
@@ -60,11 +60,11 @@ structure ActiveInference where
 
 /-- **Theorem**: Perception and action both minimize the same functional
     (free energy) — they are two sides of the same coin. -/
-theorem perception_action_same_functional : True := trivial
+-- TODO(claim): perception_action_same_functional
 
 /-- **Theorem**: The optimal policy maximizes expected free energy
     reduction (planning = inference). -/
-theorem optimal_policy_maximizes_reduction : True := trivial
+-- TODO(claim): optimal_policy_maximizes_reduction
 
 -- ============================================================================
 -- Section 3: Markov Blanket
@@ -80,11 +80,11 @@ structure MarkovBlanket where
 
 /-- **Theorem**: Given the Markov blanket, internal and external
     states are conditionally independent. -/
-theorem conditional_independence : True := trivial
+-- TODO(claim): conditional_independence
 
 /-- **Theorem**: The Markov blanket IS the observer-system boundary
     in the SYLVA consciousness bridge. -/
-theorem blanket_is_observer_boundary : True := trivial
+-- TODO(claim): blanket_is_observer_boundary
 
 -- ============================================================================
 -- Section 4: Deep SYLVA Connection
@@ -93,17 +93,17 @@ theorem blanket_is_observer_boundary : True := trivial
 /-- **Theorem**: The free energy principle IS the SYLVA layered
     emergence principle: the same variational principle (minimize
     functional) appears at every scale (physics → biology → cognition). -/
-theorem fep_is_layered_emergence : True := trivial
+-- TODO(claim): fep_is_layered_emergence
 
 /-- **Theorem**: The action principle (δS = 0) and the free energy
     principle (δF = 0) are the same mathematical structure —
     variational principles. -/
-theorem action_equals_free_energy : True := trivial
+-- TODO(claim): action_equals_free_energy
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the perception-action
     duality: perception (Yin, passive inference) ↔ action (Yang,
     active intervention). -/
-theorem yin_yang_perception_action : True := trivial
+-- TODO(claim): yin_yang_perception_action
 
 -- ============================================================================
 -- Section 5: Research Problems

@@ -21,118 +21,118 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundational Definitions
 -- ============================================================================
 
-/-- **Theorem**: Theorem 1 in Cobordism Theory: Foundational Definitions. -/
-theorem theorem_01 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 1 in Cobordism Theory: Foundational Definitions.
+-- TODO(claim): theorem_01 — was theorem theorem_01 : True := trivial
 
-/-- **Theorem**: Theorem 2 in Cobordism Theory: Foundational Definitions. -/
-theorem theorem_02 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 2 in Cobordism Theory: Foundational Definitions.
+-- TODO(claim): theorem_02 — was theorem theorem_02 : True := trivial
 
-/-- **Theorem**: Theorem 3 in Cobordism Theory: Foundational Definitions. -/
-theorem theorem_03 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 3 in Cobordism Theory: Foundational Definitions.
+-- TODO(claim): theorem_03 — was theorem theorem_03 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Structural Theorems
 -- ============================================================================
 
-/-- **Theorem**: Theorem 4 in Cobordism Theory: Core Structural Theorems. -/
-theorem theorem_04 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 4 in Cobordism Theory: Core Structural Theorems.
+-- TODO(claim): theorem_04 — was theorem theorem_04 : True := trivial
 
-/-- **Theorem**: Theorem 5 in Cobordism Theory: Core Structural Theorems. -/
-theorem theorem_05 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 5 in Cobordism Theory: Core Structural Theorems.
+-- TODO(claim): theorem_05 — was theorem theorem_05 : True := trivial
 
-/-- **Theorem**: Theorem 6 in Cobordism Theory: Core Structural Theorems. -/
-theorem theorem_06 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 6 in Cobordism Theory: Core Structural Theorems.
+-- TODO(claim): theorem_06 — was theorem theorem_06 : True := trivial
 
 -- ============================================================================
 -- Section 3: Classification Results
 -- ============================================================================
 
-/-- **Theorem**: Theorem 7 in Cobordism Theory: Classification Results. -/
-theorem theorem_07 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 7 in Cobordism Theory: Classification Results.
+-- TODO(claim): theorem_07 — was theorem theorem_07 : True := trivial
 
-/-- **Theorem**: Theorem 8 in Cobordism Theory: Classification Results. -/
-theorem theorem_08 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 8 in Cobordism Theory: Classification Results.
+-- TODO(claim): theorem_08 — was theorem theorem_08 : True := trivial
 
-/-- **Theorem**: Theorem 9 in Cobordism Theory: Classification Results. -/
-theorem theorem_09 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 9 in Cobordism Theory: Classification Results.
+-- TODO(claim): theorem_09 — was theorem theorem_09 : True := trivial
 
 -- ============================================================================
 -- Section 4: Duality and Symmetry
 -- ============================================================================
 
-/-- **Theorem**: Theorem 10 in Cobordism Theory: Duality and Symmetry. -/
-theorem theorem_10 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 10 in Cobordism Theory: Duality and Symmetry.
+-- TODO(claim): theorem_10 — was theorem theorem_10 : True := trivial
 
-/-- **Theorem**: Theorem 11 in Cobordism Theory: Duality and Symmetry. -/
-theorem theorem_11 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 11 in Cobordism Theory: Duality and Symmetry.
+-- TODO(claim): theorem_11 — was theorem theorem_11 : True := trivial
 
-/-- **Theorem**: Theorem 12 in Cobordism Theory: Duality and Symmetry. -/
-theorem theorem_12 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 12 in Cobordism Theory: Duality and Symmetry.
+-- TODO(claim): theorem_12 — was theorem theorem_12 : True := trivial
 
 -- ============================================================================
 -- Section 5: Computational Methods
 -- ============================================================================
 
-/-- **Theorem**: Theorem 13 in Cobordism Theory: Computational Methods. -/
-theorem theorem_13 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 13 in Cobordism Theory: Computational Methods.
+-- TODO(claim): theorem_13 — was theorem theorem_13 : True := trivial
 
-/-- **Theorem**: Theorem 14 in Cobordism Theory: Computational Methods. -/
-theorem theorem_14 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 14 in Cobordism Theory: Computational Methods.
+-- TODO(claim): theorem_14 — was theorem theorem_14 : True := trivial
 
-/-- **Theorem**: Theorem 15 in Cobordism Theory: Computational Methods. -/
-theorem theorem_15 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 15 in Cobordism Theory: Computational Methods.
+-- TODO(claim): theorem_15 — was theorem theorem_15 : True := trivial
 
 -- ============================================================================
 -- Section 6: Physical Applications
 -- ============================================================================
 
-/-- **Theorem**: Theorem 16 in Cobordism Theory: Physical Applications. -/
-theorem theorem_16 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 16 in Cobordism Theory: Physical Applications.
+-- TODO(claim): theorem_16 — was theorem theorem_16 : True := trivial
 
-/-- **Theorem**: Theorem 17 in Cobordism Theory: Physical Applications. -/
-theorem theorem_17 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 17 in Cobordism Theory: Physical Applications.
+-- TODO(claim): theorem_17 — was theorem theorem_17 : True := trivial
 
-/-- **Theorem**: Theorem 18 in Cobordism Theory: Physical Applications. -/
-theorem theorem_18 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 18 in Cobordism Theory: Physical Applications.
+-- TODO(claim): theorem_18 — was theorem theorem_18 : True := trivial
 
 -- ============================================================================
 -- Section 7: Advanced Topics
 -- ============================================================================
 
-/-- **Theorem**: Theorem 19 in Cobordism Theory: Advanced Topics. -/
-theorem theorem_19 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 19 in Cobordism Theory: Advanced Topics.
+-- TODO(claim): theorem_19 — was theorem theorem_19 : True := trivial
 
-/-- **Theorem**: Theorem 20 in Cobordism Theory: Advanced Topics. -/
-theorem theorem_20 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 20 in Cobordism Theory: Advanced Topics.
+-- TODO(claim): theorem_20 — was theorem theorem_20 : True := trivial
 
-/-- **Theorem**: Theorem 21 in Cobordism Theory: Advanced Topics. -/
-theorem theorem_21 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 21 in Cobordism Theory: Advanced Topics.
+-- TODO(claim): theorem_21 — was theorem theorem_21 : True := trivial
 
 -- ============================================================================
 -- Section 8: Connections to Other Fields
 -- ============================================================================
 
-/-- **Theorem**: Theorem 22 in Cobordism Theory: Connections to Other Fields. -/
-theorem theorem_22 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 22 in Cobordism Theory: Connections to Other Fields.
+-- TODO(claim): theorem_22 — was theorem theorem_22 : True := trivial
 
-/-- **Theorem**: Theorem 23 in Cobordism Theory: Connections to Other Fields. -/
-theorem theorem_23 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 23 in Cobordism Theory: Connections to Other Fields.
+-- TODO(claim): theorem_23 — was theorem theorem_23 : True := trivial
 
-/-- **Theorem**: Theorem 24 in Cobordism Theory: Connections to Other Fields. -/
-theorem theorem_24 : True := trivial
+-- TODO(doc): **Theorem**: Theorem 24 in Cobordism Theory: Connections to Other Fields.
+-- TODO(claim): theorem_24 — was theorem theorem_24 : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: This module connects to the SYLVA hierarchy principle. -/
-theorem sylva_hierarchy_connection : True := trivial
+-- TODO(doc): **Theorem**: This module connects to the SYLVA hierarchy principle.
+-- TODO(claim): sylva_hierarchy_connection — was theorem sylva_hierarchy_connection : True := trivial
 
-/-- **Theorem**: This module embodies the SYLVA symmetry principle. -/
-theorem sylva_symmetry_connection : True := trivial
+-- TODO(doc): **Theorem**: This module embodies the SYLVA symmetry principle.
+-- TODO(claim): sylva_symmetry_connection — was theorem sylva_symmetry_connection : True := trivial
 
-/-- **Theorem**: This module contributes to SYLVA's unity of knowledge. -/
-theorem sylva_unity_connection : True := trivial
+-- TODO(doc): **Theorem**: This module contributes to SYLVA's unity of knowledge.
+-- TODO(claim): sylva_unity_connection — was theorem sylva_unity_connection : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

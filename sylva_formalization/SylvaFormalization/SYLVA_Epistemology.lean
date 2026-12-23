@@ -28,8 +28,8 @@ namespace Sylva.Epistemology
 
 --  The Gettier problem and the JTB analysis. Causal theories (Goldman), reliability theories, and virtue epistemology. Knowledge-first epistemology (Williamson). 
 
-/-- **Theorem**: Gettier: justified true belief is not sufficient for knowledge. -/
-theorem gettier_problem : True := trivial
+-- TODO(doc): **Theorem**: Gettier: justified true belief is not sufficient for knowledge.
+-- TODO(claim): gettier_problem — was theorem gettier_problem : True := trivial
 
 -- ============================================================================
 -- Section 2: The Structure of Justification
@@ -37,11 +37,11 @@ theorem gettier_problem : True := trivial
 
 --  Foundationalism vs. coherentism. Infinite regress, circularity, and the structure of epistemic support. BonJour's defense of coherentism. 
 
-/-- **Theorem**: Goldman: knowledge requires causal connection between fact and belief. -/
-theorem goldman_causal_theory : True := trivial
+-- TODO(doc): **Theorem**: Goldman: knowledge requires causal connection between fact and belief.
+-- TODO(claim): goldman_causal_theory — was theorem goldman_causal_theory : True := trivial
 
-/-- **Theorem**: Reliabilism: knowledge requires belief produced by reliable process. -/
-theorem reliability_theory : True := trivial
+-- TODO(doc): **Theorem**: Reliabilism: knowledge requires belief produced by reliable process.
+-- TODO(claim): reliability_theory — was theorem reliability_theory : True := trivial
 
 -- ============================================================================
 -- Section 3: Skepticism
@@ -49,11 +49,11 @@ theorem reliability_theory : True := trivial
 
 --  Cartesian skepticism and the evil demon. The brain-in-a-vat hypothesis. Contextualism (DeRose, Lewis) and neo-Moorean responses. 
 
-/-- **Theorem**: Williamson: knowledge is unanalyzable; belief derives from knowledge. -/
-theorem williamson_knowledge_first : True := trivial
+-- TODO(doc): **Theorem**: Williamson: knowledge is unanalyzable; belief derives from knowledge.
+-- TODO(claim): williamson_knowledge_first — was theorem williamson_knowledge_first : True := trivial
 
-/-- **Theorem**: Foundationalism: basic beliefs support non-basic beliefs without needing support. -/
-theorem foundationalism_basic : True := trivial
+-- TODO(doc): **Theorem**: Foundationalism: basic beliefs support non-basic beliefs without needing support.
+-- TODO(claim): foundationalism_basic — was theorem foundationalism_basic : True := trivial
 
 -- ============================================================================
 -- Section 4: Naturalized Epistemology
@@ -61,11 +61,11 @@ theorem foundationalism_basic : True := trivial
 
 --  Quine's naturalization: epistemology as psychology. The continuity between science and epistemology. Evolutionary epistemology. 
 
-/-- **Theorem**: Coherentism: beliefs support each other in a web of mutual reinforcement. -/
-theorem coherentism_mutual_support : True := trivial
+-- TODO(doc): **Theorem**: Coherentism: beliefs support each other in a web of mutual reinforcement.
+-- TODO(claim): coherentism_mutual_support — was theorem coherentism_mutual_support : True := trivial
 
-/-- **Theorem**: Descartes: evil demon could deceive all beliefs; only cogito certain. -/
-theorem cartesian_skepticism : True := trivial
+-- TODO(doc): **Theorem**: Descartes: evil demon could deceive all beliefs; only cogito certain.
+-- TODO(claim): cartesian_skepticism — was theorem cartesian_skepticism : True := trivial
 
 -- ============================================================================
 -- Section 5: Social Epistemology
@@ -73,11 +73,11 @@ theorem cartesian_skepticism : True := trivial
 
 --  Testimony as a source of knowledge. The epistemology of disagreement. Epistemic injustice (Fricker) and its remedies. 
 
-/-- **Theorem**: Brain-in-vat: we cannot rule out being deceived about external world. -/
-theorem brain_in_vat : True := trivial
+-- TODO(doc): **Theorem**: Brain-in-vat: we cannot rule out being deceived about external world.
+-- TODO(claim): brain_in_vat — was theorem brain_in_vat : True := trivial
 
-/-- **Theorem**: Contextualism: 'knows' is context-sensitive in attribution. -/
-theorem contextualism_attribution : True := trivial
+-- TODO(doc): **Theorem**: Contextualism: 'knows' is context-sensitive in attribution.
+-- TODO(claim): contextualism_attribution — was theorem contextualism_attribution : True := trivial
 
 -- ============================================================================
 -- Section 6: Bayesian Epistemology
@@ -85,11 +85,11 @@ theorem contextualism_attribution : True := trivial
 
 --  Bayesian confirmation theory: degrees of belief. The problem of priors. Dutch book arguments and representation theorems. 
 
-/-- **Theorem**: Quine: epistemology is a chapter of empirical psychology. -/
-theorem quine_naturalized : True := trivial
+-- TODO(doc): **Theorem**: Quine: epistemology is a chapter of empirical psychology.
+-- TODO(claim): quine_naturalized — was theorem quine_naturalized : True := trivial
 
-/-- **Theorem**: Reid: testimony is a basic source of knowledge, parallel to perception. -/
-theorem reid_testimony : True := trivial
+-- TODO(doc): **Theorem**: Reid: testimony is a basic source of knowledge, parallel to perception.
+-- TODO(claim): reid_testimony — was theorem reid_testimony : True := trivial
 
 -- ============================================================================
 -- Section 7: Virtue Epistemology
@@ -97,11 +97,11 @@ theorem reid_testimony : True := trivial
 
 --  Sosa's virtue epistemology: apt belief as knowledge. The AAA structure (accuracy, adroitness, aptness). Epistemic virtues and competences. 
 
-/-- **Theorem**: Fricker: epistemic injustice occurs when credibility is distorted by prejudice. -/
-theorem epistemic_injustice : True := trivial
+-- TODO(doc): **Theorem**: Fricker: epistemic injustice occurs when credibility is distorted by prejudice.
+-- TODO(claim): epistemic_injustice — was theorem epistemic_injustice : True := trivial
 
-/-- **Theorem**: Dutch book: non-Bayesian degrees of belief are exploitable. -/
-theorem bayesian_dutch_book : True := trivial
+-- TODO(doc): **Theorem**: Dutch book: non-Bayesian degrees of belief are exploitable.
+-- TODO(claim): bayesian_dutch_book — was theorem bayesian_dutch_book : True := trivial
 
 -- ============================================================================
 -- Section 8: Feminist Epistemology
@@ -109,24 +109,24 @@ theorem bayesian_dutch_book : True := trivial
 
 --  Standpoint theory (Harding, Hartsock). Situated knowledge (Haraway). The role of values in epistemic practice. 
 
-/-- **Theorem**: Sosa: knowledge is apt belief — accurate because adroit. -/
-theorem sosa_apt_belief : True := trivial
+-- TODO(doc): **Theorem**: Sosa: knowledge is apt belief — accurate because adroit.
+-- TODO(claim): sosa_apt_belief — was theorem sosa_apt_belief : True := trivial
 
-/-- **Theorem**: Haraway: all knowledge is situated; objectivity requires acknowledging standpoint. -/
-theorem haraway_situated : True := trivial
+-- TODO(doc): **Theorem**: Haraway: all knowledge is situated; objectivity requires acknowledging standpoint.
+-- TODO(claim): haraway_situated — was theorem haraway_situated : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA information principle: knowledge is structured, integrated information. -/
-theorem sylva_information_knowledge : True := trivial
+-- TODO(doc): **Theorem**: SYLVA information principle: knowledge is structured, integrated information.
+-- TODO(claim): sylva_information_knowledge — was theorem sylva_information_knowledge : True := trivial
 
-/-- **Theorem**: SYLVA hierarchy: justification has hierarchical structure. -/
-theorem sylva_hierarchy_justification : True := trivial
+-- TODO(doc): **Theorem**: SYLVA hierarchy: justification has hierarchical structure.
+-- TODO(claim): sylva_hierarchy_justification — was theorem sylva_hierarchy_justification : True := trivial
 
-/-- **Theorem**: SYLVA causality: reliable belief-forming processes track causal structure. -/
-theorem sylva_causal_reliability : True := trivial
+-- TODO(doc): **Theorem**: SYLVA causality: reliable belief-forming processes track causal structure.
+-- TODO(claim): sylva_causal_reliability — was theorem sylva_causal_reliability : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

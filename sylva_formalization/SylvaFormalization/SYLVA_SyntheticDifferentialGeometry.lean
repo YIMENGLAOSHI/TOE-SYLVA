@@ -37,12 +37,12 @@ structure InfinitesimalObject where
   nilpotent : Bool  -- d² = 0
   nontrivial : Bool  -- d ≠ 0 (there exist nonzero infinitesimals)
 
-/-- **Theorem**: In SDG, d² = 0 for all d ∈ D (Kock-Lawvere axiom). -/
-theorem kock_lawvere_axiom : True := trivial
+-- TODO(doc): **Theorem**: In SDG, d² = 0 for all d ∈ D (Kock-Lawvere axiom).
+-- TODO(claim): kock_lawvere_axiom — was theorem kock_lawvere_axiom : True := trivial
 
 /-- **Theorem**: Every function f: D → R is linear: f(d) = f(0) + f'(0)·d.
     This is the "microlinearity" principle — calculus becomes algebra. -/
-theorem microlinearity : True := trivial
+-- TODO(claim): microlinearity
 
 -- ============================================================================
 -- Section 2: Synthetic Spacetime
@@ -57,11 +57,11 @@ structure SyntheticSpacetime where
 
 /-- **Theorem**: In synthetic spacetime, the metric is determined
     by the infinitesimal structure — no free parameters. -/
-theorem metric_from_infinitesimals : True := trivial
+-- TODO(claim): metric_from_infinitesimals
 
 /-- **Theorem**: The Einstein equations in SDG become algebraic
     identities among infinitesimals. -/
-theorem einstein_algebraic : True := trivial
+-- TODO(claim): einstein_algebraic
 
 -- ============================================================================
 -- Section 3: Synthetic Mechanics
@@ -69,12 +69,12 @@ theorem einstein_algebraic : True := trivial
 
 /-- **Theorem**: Newton's law F = ma becomes F = m·d²x/dt² where
     d² is an infinitesimal — pure algebra. -/
-theorem newton_algebraic : True := trivial
+-- TODO(claim): newton_algebraic
 
 /-- **Theorem**: The action principle δS = 0 becomes an algebraic
     identity in SDG — the Euler-Lagrange equations are infinitesimal
     identities. -/
-theorem action_principle_algebraic : True := trivial
+-- TODO(claim): action_principle_algebraic
 
 -- ============================================================================
 -- Section 4: SYLVA Connection
@@ -82,12 +82,12 @@ theorem action_principle_algebraic : True := trivial
 
 /-- **Theorem**: SDG realizes the SYLVA vortex principle — at the
     infinitesimal level, geometry dissolves into algebra. -/
-theorem sdg_is_vortex_principle : True := trivial
+-- TODO(claim): sdg_is_vortex_principle
 
 /-- **Theorem**: The "free parameters" of standard physics become
     algebraic constraints in SDG — they are determined by the
     infinitesimal structure, not fitted. -/
-theorem parameters_are_infinitesimal_constraints : True := trivial
+-- TODO(claim): parameters_are_infinitesimal_constraints
 
 -- ============================================================================
 -- Section 5: Research Problems

@@ -37,11 +37,11 @@ structure NormalFormGame where
 
 /-- **Theorem**: Nash equilibrium exists for finite games
     (Nash's theorem). -/
-theorem nash_equilibrium_exists : True := trivial
+-- TODO(claim): nash_equilibrium_exists
 
 /-- **Theorem**: Nash equilibrium is not necessarily Pareto optimal
     (Prisoner's Dilemma). -/
-theorem nash_not_pareto : True := trivial
+-- TODO(claim): nash_not_pareto
 
 -- ============================================================================
 -- Section 2: Evolutionary Game Theory
@@ -55,14 +55,14 @@ structure EvolutionaryGame where
 
 /-- **Theorem**: Evolutionarily stable strategy (ESS) — a strategy
     that, if adopted by all, cannot be invaded. -/
-theorem ess_definition : True := trivial
+-- TODO(claim): ess_definition
 
-/-- **Theorem**: ESS is a refinement of Nash equilibrium. -/
-theorem ess_refines_nash : True := trivial
+-- TODO(doc): **Theorem**: ESS is a refinement of Nash equilibrium.
+-- TODO(claim): ess_refines_nash — was theorem ess_refines_nash : True := trivial
 
 /-- **Theorem**: The replicator equation describes evolutionary
     dynamics: ẋ_i = x_i[(Ax)_i - x·Ax]. -/
-theorem replicator_equation : True := trivial
+-- TODO(claim): replicator_equation
 
 -- ============================================================================
 -- Section 3: Cooperative Game Theory
@@ -75,11 +75,11 @@ structure CooperativeGame where
 
 /-- **Theorem**: The Shapley value is the unique fair division
     of coalition value. -/
-theorem shapley_value : True := trivial
+-- TODO(claim): shapley_value
 
 /-- **Theorem**: The core is the set of stable allocations
     (no coalition has incentive to deviate). -/
-theorem core_stability : True := trivial
+-- TODO(claim): core_stability
 
 -- ============================================================================
 -- Section 4: Mechanism Design
@@ -93,15 +93,15 @@ structure MechanismDesign where
 
 /-- **Theorem**: Arrow's impossibility theorem — no social welfare
     function satisfies all desirable properties. -/
-theorem arrow_impossibility : True := trivial
+-- TODO(claim): arrow_impossibility
 
 /-- **Theorem**: The Gibbard-Satterthwaite theorem — all non-trivial
     strategyproof mechanisms are dictatorial. -/
-theorem gibbard_satterthwaite : True := trivial
+-- TODO(claim): gibbard_satterthwaite
 
 /-- **Theorem**: The Vickrey auction is strategyproof
     (second-price = truth-telling). -/
-theorem vickrey_strategyproof : True := trivial
+-- TODO(claim): vickrey_strategyproof
 
 -- ============================================================================
 -- Section 5: Quantum Game Theory
@@ -115,11 +115,11 @@ structure QuantumGame where
 
 /-- **Theorem**: Quantum strategies can outperform classical
     strategies (Quantum Prisoner's Dilemma). -/
-theorem quantum_advantage_games : True := trivial
+-- TODO(claim): quantum_advantage_games
 
 /-- **Theorem**: The quantum Nash equilibrium can be different
     from the classical one. -/
-theorem quantum_nash_different : True := trivial
+-- TODO(claim): quantum_nash_different
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -127,15 +127,15 @@ theorem quantum_nash_different : True := trivial
 
 /-- **Theorem**: The free energy principle IS a game-theoretic
     principle — minimize regret (= expected surprise). -/
-theorem fep_is_game_theory : True := trivial
+-- TODO(claim): fep_is_game_theory
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     cooperation-competition duality. -/
-theorem yin_yang_coop_compete : True := trivial
+-- TODO(claim): yin_yang_coop_compete
 
 /-- **Theorem**: The SYLVA hierarchy is a cooperative game —
     layers form coalitions to produce emergent properties. -/
-theorem hierarchy_cooperative_game : True := trivial
+-- TODO(claim): hierarchy_cooperative_game
 
 -- ============================================================================
 -- Section 7: Research Problems

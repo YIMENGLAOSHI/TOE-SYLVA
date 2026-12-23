@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 -- **Popper Criterion**: Popper's falsifiability criterion formalized.
 
-/-- **Theorem**: Falsifiable theory definition. -/
-theorem FalsifiableTheory : True := trivial
+-- TODO(doc): **Theorem**: Falsifiable theory definition.
+-- TODO(claim): FalsifiableTheory — was theorem FalsifiableTheory : True := trivial
 
-/-- **Theorem**: Potential falsifier. -/
-theorem PotentialFalsifier : True := trivial
+-- TODO(doc): **Theorem**: Potential falsifier.
+-- TODO(claim): PotentialFalsifier — was theorem PotentialFalsifier : True := trivial
 
-/-- **Theorem**: Falsification criterion. -/
-theorem FalsificationCriterion : True := trivial
+-- TODO(doc): **Theorem**: Falsification criterion.
+-- TODO(claim): FalsificationCriterion — was theorem FalsificationCriterion : True := trivial
 
-/-- **Theorem**: Degree of falsifiability. -/
-theorem DegreeOfFalsifiability : True := trivial
+-- TODO(doc): **Theorem**: Degree of falsifiability.
+-- TODO(claim): DegreeOfFalsifiability — was theorem DegreeOfFalsifiability : True := trivial
 
 -- ============================================================================
 -- Section 2: Logical Structure
@@ -42,17 +42,17 @@ theorem DegreeOfFalsifiability : True := trivial
 
 -- **Logical Structure**: The logical structure of falsification.
 
-/-- **Theorem**: Modus tollens in falsification. -/
-theorem ModusTollens : True := trivial
+-- TODO(doc): **Theorem**: Modus tollens in falsification.
+-- TODO(claim): ModusTollens — was theorem ModusTollens : True := trivial
 
-/-- **Theorem**: Duhem-Quine problem. -/
-theorem DuhemQuine : True := trivial
+-- TODO(doc): **Theorem**: Duhem-Quine problem.
+-- TODO(claim): DuhemQuine — was theorem DuhemQuine : True := trivial
 
-/-- **Theorem**: Auxiliary hypotheses. -/
-theorem AuxiliaryHypotheses : True := trivial
+-- TODO(doc): **Theorem**: Auxiliary hypotheses.
+-- TODO(claim): AuxiliaryHypotheses — was theorem AuxiliaryHypotheses : True := trivial
 
-/-- **Theorem**: Crucial experiment. -/
-theorem CrucialExperiment : True := trivial
+-- TODO(doc): **Theorem**: Crucial experiment.
+-- TODO(claim): CrucialExperiment — was theorem CrucialExperiment : True := trivial
 
 -- ============================================================================
 -- Section 3: Bayesian Falsification
@@ -60,17 +60,17 @@ theorem CrucialExperiment : True := trivial
 
 -- **Bayesian Falsification**: Bayesian approach to falsification.
 
-/-- **Theorem**: Bayesian falsification. -/
-theorem BayesianFalsification : True := trivial
+-- TODO(doc): **Theorem**: Bayesian falsification.
+-- TODO(claim): BayesianFalsification — was theorem BayesianFalsification : True := trivial
 
-/-- **Theorem**: Prior odds ratio. -/
-theorem PriorOdds : True := trivial
+-- TODO(doc): **Theorem**: Prior odds ratio.
+-- TODO(claim): PriorOdds — was theorem PriorOdds : True := trivial
 
-/-- **Theorem**: Posterior odds ratio. -/
-theorem PosteriorOdds : True := trivial
+-- TODO(doc): **Theorem**: Posterior odds ratio.
+-- TODO(claim): PosteriorOdds — was theorem PosteriorOdds : True := trivial
 
-/-- **Theorem**: Bayes factor threshold. -/
-theorem BayesFactor : True := trivial
+-- TODO(doc): **Theorem**: Bayes factor threshold.
+-- TODO(claim): BayesFactor — was theorem BayesFactor : True := trivial
 
 -- ============================================================================
 -- Section 4: SYLVA Falsifiability
@@ -78,17 +78,17 @@ theorem BayesFactor : True := trivial
 
 -- **SYLVA Falsifiability**: SYLVA framework's falsifiability analysis.
 
-/-- **Theorem**: SYLVA is falsifiable. -/
-theorem SylvaFalsifiable : True := trivial
+-- TODO(doc): **Theorem**: SYLVA is falsifiable.
+-- TODO(claim): SylvaFalsifiable — was theorem SylvaFalsifiable : True := trivial
 
-/-- **Theorem**: List of falsifiable predictions. -/
-theorem FalsifiablePredictions : True := trivial
+-- TODO(doc): **Theorem**: List of falsifiable predictions.
+-- TODO(claim): FalsifiablePredictions — was theorem FalsifiablePredictions : True := trivial
 
-/-- **Theorem**: Experiments that could falsify SYLVA. -/
-theorem FalsificationExperiments : True := trivial
+-- TODO(doc): **Theorem**: Experiments that could falsify SYLVA.
+-- TODO(claim): FalsificationExperiments — was theorem FalsificationExperiments : True := trivial
 
-/-- **Theorem**: Falsification threshold. -/
-theorem FalsificationThreshold : True := trivial
+-- TODO(doc): **Theorem**: Falsification threshold.
+-- TODO(claim): FalsificationThreshold — was theorem FalsificationThreshold : True := trivial
 
 -- ============================================================================
 -- Section 5: Comparative Falsifiability
@@ -96,17 +96,17 @@ theorem FalsificationThreshold : True := trivial
 
 -- **Comparative Falsifiability**: Comparing falsifiability across theories.
 
-/-- **Theorem**: More falsifiable than. -/
-theorem MoreFalsifiable : True := trivial
+-- TODO(doc): **Theorem**: More falsifiable than.
+-- TODO(claim): MoreFalsifiable — was theorem MoreFalsifiable : True := trivial
 
-/-- **Theorem**: Falsifiability ordering. -/
-theorem FalsifiabilityOrdering : True := trivial
+-- TODO(doc): **Theorem**: Falsifiability ordering.
+-- TODO(claim): FalsifiabilityOrdering — was theorem FalsifiabilityOrdering : True := trivial
 
-/-- **Theorem**: Falsifiability metric. -/
-theorem FalsifiabilityMetric : True := trivial
+-- TODO(doc): **Theorem**: Falsifiability metric.
+-- TODO(claim): FalsifiabilityMetric — was theorem FalsifiabilityMetric : True := trivial
 
-/-- **Theorem**: Theory comparison. -/
-theorem TheoryComparison : True := trivial
+-- TODO(doc): **Theorem**: Theory comparison.
+-- TODO(claim): TheoryComparison — was theorem TheoryComparison : True := trivial
 
 -- ============================================================================
 -- Section 6: Falsification Protocol
@@ -114,17 +114,17 @@ theorem TheoryComparison : True := trivial
 
 -- **Falsification Protocol**: Protocol for falsifying SYLVA predictions.
 
-/-- **Theorem**: Falsification steps. -/
-theorem FalsificationSteps : True := trivial
+-- TODO(doc): **Theorem**: Falsification steps.
+-- TODO(claim): FalsificationSteps — was theorem FalsificationSteps : True := trivial
 
-/-- **Theorem**: Statistical threshold (5 sigma). -/
-theorem StatisticalThreshold : True := trivial
+-- TODO(doc): **Theorem**: Statistical threshold (5 sigma).
+-- TODO(claim): StatisticalThreshold — was theorem StatisticalThreshold : True := trivial
 
-/-- **Theorem**: Independent verification requirement. -/
-theorem IndependentVerification : True := trivial
+-- TODO(doc): **Theorem**: Independent verification requirement.
+-- TODO(claim): IndependentVerification — was theorem IndependentVerification : True := trivial
 
-/-- **Theorem**: Publication standard. -/
-theorem PublicationStandard : True := trivial
+-- TODO(doc): **Theorem**: Publication standard.
+-- TODO(claim): PublicationStandard — was theorem PublicationStandard : True := trivial
 
 -- ============================================================================
 -- Section 7: Historical Cases
@@ -132,17 +132,17 @@ theorem PublicationStandard : True := trivial
 
 -- **Historical Cases**: Historical cases of theory falsification.
 
-/-- **Theorem**: Steady state theory falsification. -/
-theorem SteadyState : True := trivial
+-- TODO(doc): **Theorem**: Steady state theory falsification.
+-- TODO(claim): SteadyState — was theorem SteadyState : True := trivial
 
-/-- **Theorem**: Ether theory falsification. -/
-theorem EtherTheory : True := trivial
+-- TODO(doc): **Theorem**: Ether theory falsification.
+-- TODO(claim): EtherTheory — was theorem EtherTheory : True := trivial
 
-/-- **Theorem**: Classical determinism falsification. -/
-theorem ClassicalDeterminism : True := trivial
+-- TODO(doc): **Theorem**: Classical determinism falsification.
+-- TODO(claim): ClassicalDeterminism — was theorem ClassicalDeterminism : True := trivial
 
-/-- **Theorem**: Local realism falsification (Bell). -/
-theorem LocalRealism : True := trivial
+-- TODO(doc): **Theorem**: Local realism falsification (Bell).
+-- TODO(claim): LocalRealism — was theorem LocalRealism : True := trivial
 
 -- ============================================================================
 -- Section 8: Meta-Falsifiability
@@ -150,30 +150,30 @@ theorem LocalRealism : True := trivial
 
 -- **Meta-Falsifiability**: Meta-level analysis of falsifiability.
 
-/-- **Theorem**: Self-falsifiability of the criterion. -/
-theorem SelfFalsifiability : True := trivial
+-- TODO(doc): **Theorem**: Self-falsifiability of the criterion.
+-- TODO(claim): SelfFalsifiability — was theorem SelfFalsifiability : True := trivial
 
-/-- **Theorem**: Falsifiability of falsifiability. -/
-theorem FalsifiabilityOfFalsifiability : True := trivial
+-- TODO(doc): **Theorem**: Falsifiability of falsifiability.
+-- TODO(claim): FalsifiabilityOfFalsifiability — was theorem FalsifiabilityOfFalsifiability : True := trivial
 
-/-- **Theorem**: Limits of falsifiability. -/
-theorem LimitsOfFalsifiability : True := trivial
+-- TODO(doc): **Theorem**: Limits of falsifiability.
+-- TODO(claim): LimitsOfFalsifiability — was theorem LimitsOfFalsifiability : True := trivial
 
-/-- **Theorem**: Beyond falsifiability. -/
-theorem BeyondFalsifiability : True := trivial
+-- TODO(doc): **Theorem**: Beyond falsifiability.
+-- TODO(claim): BeyondFalsifiability — was theorem BeyondFalsifiability : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Falsifiability is core to SYLVA's scientific status. -/
-theorem falsifiability_is_sylva : True := trivial
+-- TODO(doc): **Theorem**: Falsifiability is core to SYLVA's scientific status.
+-- TODO(claim): falsifiability_is_sylva — was theorem falsifiability_is_sylva : True := trivial
 
-/-- **Theorem**: The hierarchy principle predicts falsifiability. -/
-theorem hierarchy_predicts_falsifiability : True := trivial
+-- TODO(doc): **Theorem**: The hierarchy principle predicts falsifiability.
+-- TODO(claim): hierarchy_predicts_falsifiability — was theorem hierarchy_predicts_falsifiability : True := trivial
 
-/-- **Theorem**: Universal symmetry is falsifiable. -/
-theorem universal_symmetry_falsifiable : True := trivial
+-- TODO(doc): **Theorem**: Universal symmetry is falsifiable.
+-- TODO(claim): universal_symmetry_falsifiable — was theorem universal_symmetry_falsifiable : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

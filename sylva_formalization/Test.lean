@@ -156,8 +156,8 @@ theorem D_c_positive : Phi.D_c > 0 := by
 -- SECTION 7: MODULE IMPORT VERIFICATION
 -- =====================================================================
 
-/-- All modules imported successfully -/
-theorem all_modules_imported : True := trivial
+-- TODO(doc): All modules imported successfully
+-- TODO(claim): all_modules_imported — was -- TODO(claim): all_modules_imported
 
 /-- Key definitions accessible -/
 theorem key_definitions_accessible :

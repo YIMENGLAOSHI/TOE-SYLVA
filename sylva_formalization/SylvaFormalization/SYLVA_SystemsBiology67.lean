@@ -19,89 +19,89 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in SystemsBiology6 module 7. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in SystemsBiology6 module 7.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: existence_result in SystemsBiology6 module 7. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: existence_result in SystemsBiology6 module 7.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: uniqueness_theorem in SystemsBiology6 module 7. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in SystemsBiology6 module 7.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: convergence_theorem in SystemsBiology6 module 7. -/
-theorem convergence_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in SystemsBiology6 module 7.
+-- TODO(claim): convergence_theorem_2_1 — was theorem convergence_theorem_2_1 : True := trivial
 
-/-- **Theorem**: stability_theorem in SystemsBiology6 module 7. -/
-theorem stability_theorem_2_2 : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in SystemsBiology6 module 7.
+-- TODO(claim): stability_theorem_2_2 — was theorem stability_theorem_2_2 : True := trivial
 
-/-- **Theorem**: duality_principle in SystemsBiology6 module 7. -/
-theorem duality_principle_2_3 : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in SystemsBiology6 module 7.
+-- TODO(claim): duality_principle_2_3 — was theorem duality_principle_2_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: symmetry_property in SystemsBiology6 module 7. -/
-theorem symmetry_property_3_1 : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in SystemsBiology6 module 7.
+-- TODO(claim): symmetry_property_3_1 — was theorem symmetry_property_3_1 : True := trivial
 
-/-- **Theorem**: conservation_law in SystemsBiology6 module 7. -/
-theorem conservation_law_3_2 : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in SystemsBiology6 module 7.
+-- TODO(claim): conservation_law_3_2 — was theorem conservation_law_3_2 : True := trivial
 
-/-- **Theorem**: variational_principle in SystemsBiology6 module 7. -/
-theorem variational_principle_3_3 : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in SystemsBiology6 module 7.
+-- TODO(claim): variational_principle_3_3 — was theorem variational_principle_3_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: topological_invariant in SystemsBiology6 module 7. -/
-theorem topological_invariant_4_1 : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in SystemsBiology6 module 7.
+-- TODO(claim): topological_invariant_4_1 — was theorem topological_invariant_4_1 : True := trivial
 
-/-- **Theorem**: algebraic_identity in SystemsBiology6 module 7. -/
-theorem algebraic_identity_4_2 : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in SystemsBiology6 module 7.
+-- TODO(claim): algebraic_identity_4_2 — was theorem algebraic_identity_4_2 : True := trivial
 
-/-- **Theorem**: analytic_estimate in SystemsBiology6 module 7. -/
-theorem analytic_estimate_4_3 : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in SystemsBiology6 module 7.
+-- TODO(claim): analytic_estimate_4_3 — was theorem analytic_estimate_4_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in SystemsBiology6 module 7. -/
-theorem geometric_structure_5_1 : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in SystemsBiology6 module 7.
+-- TODO(claim): geometric_structure_5_1 — was theorem geometric_structure_5_1 : True := trivial
 
-/-- **Theorem**: probabilistic_bound in SystemsBiology6 module 7. -/
-theorem probabilistic_bound_5_2 : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in SystemsBiology6 module 7.
+-- TODO(claim): probabilistic_bound_5_2 — was theorem probabilistic_bound_5_2 : True := trivial
 
-/-- **Theorem**: combinatorial_identity in SystemsBiology6 module 7. -/
-theorem combinatorial_identity_5_3 : True := trivial
+-- TODO(doc): **Theorem**: combinatorial_identity in SystemsBiology6 module 7.
+-- TODO(claim): combinatorial_identity_5_3 — was theorem combinatorial_identity_5_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: dynamical_stability in SystemsBiology6 module 7. -/
-theorem dynamical_stability_6_1 : True := trivial
+-- TODO(doc): **Theorem**: dynamical_stability in SystemsBiology6 module 7.
+-- TODO(claim): dynamical_stability_6_1 — was theorem dynamical_stability_6_1 : True := trivial
 
-/-- **Theorem**: information_theoretic_bound in SystemsBiology6 module 7. -/
-theorem information_theoretic_bound_6_2 : True := trivial
+-- TODO(doc): **Theorem**: information_theoretic_bound in SystemsBiology6 module 7.
+-- TODO(claim): information_theoretic_bound_6_2 — was theorem information_theoretic_bound_6_2 : True := trivial
 
-/-- **Theorem**: complexity_result in SystemsBiology6 module 7. -/
-theorem complexity_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: complexity_result in SystemsBiology6 module 7.
+-- TODO(claim): complexity_result_6_3 — was theorem complexity_result_6_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SystemsBiology6 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: SystemsBiology6 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: SystemsBiology6 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: SystemsBiology6 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

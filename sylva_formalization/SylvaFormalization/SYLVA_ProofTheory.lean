@@ -34,17 +34,17 @@ structure NaturalDeduction where
   rules : List String  -- introduction and elimination rules
   proofs : List String  -- derivations
 
-/-- **Theorem**: ∧-introduction: from A and B, infer A ∧ B. -/
-theorem and_introduction : True := trivial
+-- TODO(doc): **Theorem**: ∧-introduction: from A and B, infer A ∧ B.
+-- TODO(claim): and_introduction — was theorem and_introduction : True := trivial
 
-/-- **Theorem**: ∧-elimination: from A ∧ B, infer A (and B). -/
-theorem and_elimination : True := trivial
+-- TODO(doc): **Theorem**: ∧-elimination: from A ∧ B, infer A (and B).
+-- TODO(claim): and_elimination — was theorem and_elimination : True := trivial
 
-/-- **Theorem**: →-introduction: from A ⊢ B, infer A → B. -/
-theorem implies_introduction : True := trivial
+-- TODO(doc): **Theorem**: →-introduction: from A ⊢ B, infer A → B.
+-- TODO(claim): implies_introduction — was theorem implies_introduction : True := trivial
 
-/-- **Theorem**: →-elimination (modus ponens): from A and A → B, infer B. -/
-theorem implies_elimination : True := trivial
+-- TODO(doc): **Theorem**: →-elimination (modus ponens): from A and A → B, infer B.
+-- TODO(claim): implies_elimination — was theorem implies_elimination : True := trivial
 
 -- ============================================================================
 -- Section 2: Sequent Calculus
@@ -55,16 +55,16 @@ structure Sequent where
   antecedent : List String  -- Γ
   succedent : List String  -- Δ
 
-/-- **Theorem**: Cut rule: from Γ ⊢ A and A, Δ ⊢ Σ, infer Γ, Δ ⊢ Σ. -/
-theorem cut_rule : True := trivial
+-- TODO(doc): **Theorem**: Cut rule: from Γ ⊢ A and A, Δ ⊢ Σ, infer Γ, Δ ⊢ Σ.
+-- TODO(claim): cut_rule — was theorem cut_rule : True := trivial
 
 /-- **Theorem**: Cut-elimination theorem (Gentzen's Hauptsatz): every
     proof with cut can be transformed to a cut-free proof. -/
-theorem cut_elimination : True := trivial
+-- TODO(claim): cut_elimination
 
 /-- **Theorem**: Cut-free proofs have the subformula property — every
     formula in the proof is a subformula of the conclusion. -/
-theorem subformula_property : True := trivial
+-- TODO(claim): subformula_property
 
 -- ============================================================================
 -- Section 3: Proof-Theoretic Ordinals
@@ -76,14 +76,14 @@ structure ProofTheoreticOrdinal where
   theory : String  -- T
   ordinal : String  -- |T| (e.g., ε₀ for PA)
 
-/-- **Theorem**: PA (Peano Arithmetic) has proof-theoretic ordinal ε₀. -/
-theorem pa_ordinal_epsilon_0 : True := trivial
+-- TODO(doc): **Theorem**: PA (Peano Arithmetic) has proof-theoretic ordinal ε₀.
+-- TODO(claim): pa_ordinal_epsilon_0 — was theorem pa_ordinal_epsilon_0 : True := trivial
 
-/-- **Theorem**: ACA₀ has proof-theoretic ordinal ε₀. -/
-theorem aca0_ordinal : True := trivial
+-- TODO(doc): **Theorem**: ACA₀ has proof-theoretic ordinal ε₀.
+-- TODO(claim): aca0_ordinal — was theorem aca0_ordinal : True := trivial
 
-/-- **Theorem**: ID₁ has proof-theoretic ordinal Γ₀. -/
-theorem id1_ordinal_gamma_0 : True := trivial
+-- TODO(doc): **Theorem**: ID₁ has proof-theoretic ordinal Γ₀.
+-- TODO(claim): id1_ordinal_gamma_0 — was theorem id1_ordinal_gamma_0 : True := trivial
 
 -- ============================================================================
 -- Section 4: Consistency Proofs
@@ -91,30 +91,30 @@ theorem id1_ordinal_gamma_0 : True := trivial
 
 /-- **Theorem**: Gentzen's consistency proof of PA uses transfinite
     induction up to ε₀. -/
-theorem gentzen_consistency : True := trivial
+-- TODO(claim): gentzen_consistency
 
 /-- **Theorem**: By Gödel's second incompleteness theorem, PA cannot
     prove its own consistency. -/
-theorem pa_cannot_prove_consistency : True := trivial
+-- TODO(claim): pa_cannot_prove_consistency
 
 /-- **Theorem**: Gentzen's proof is not formalizable in PA (uses ε₀
     induction, which PA cannot prove well-founded). -/
-theorem gentzen_not_in_pa : True := trivial
+-- TODO(claim): gentzen_not_in_pa
 
 -- ============================================================================
 -- Section 5: Ordinal Analysis
 -- ============================================================================
 
-/-- **Theorem**: Stronger theories have larger proof-theoretic ordinals. -/
-theorem stronger_theory_larger_ordinal : True := trivial
+-- TODO(doc): **Theorem**: Stronger theories have larger proof-theoretic ordinals.
+-- TODO(claim): stronger_theory_larger_ordinal — was theorem stronger_theory_larger_ordinal : True := trivial
 
 /-- **Theorem**: The proof-theoretic ordinal is a precise measure of
     "logical strength." -/
-theorem ordinal_measures_strength : True := trivial
+-- TODO(claim): ordinal_measures_strength
 
 /-- **Theorem**: Two theories with the same proof-theoretic ordinal are
     proof-theoretically equivalent. -/
-theorem same_ordinal_equivalent : True := trivial
+-- TODO(claim): same_ordinal_equivalent
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -122,15 +122,15 @@ theorem same_ordinal_equivalent : True := trivial
 
 /-- **Theorem**: The SYLVA hierarchy corresponds to a hierarchy of
     proof-theoretic ordinals. -/
-theorem sylva_hierarchy_ordinals : True := trivial
+-- TODO(claim): sylva_hierarchy_ordinals
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     introduction-elimination duality (proof theory). -/
-theorem yin_yang_intro_elim : True := trivial
+-- TODO(claim): yin_yang_intro_elim
 
 /-- **Theorem**: The 121 connection laws are proof-theoretic
     interpretations (translations between theories). -/
-theorem connection_laws_interpretations : True := trivial
+-- TODO(claim): connection_laws_interpretations
 
 -- ============================================================================
 -- Section 7: Research Problems

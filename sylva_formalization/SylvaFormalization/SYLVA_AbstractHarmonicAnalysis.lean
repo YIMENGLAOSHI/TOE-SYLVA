@@ -21,75 +21,75 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundations
 -- ============================================================================
 
-/-- **Theorem**: Foundation theorem 1 of Abstract Harmonic Analysis. -/
-theorem foundation_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 1 of Abstract Harmonic Analysis.
+-- TODO(claim): foundation_1 — was -- TODO(claim): foundation_1
 
-/-- **Theorem**: Foundation theorem 2 of Abstract Harmonic Analysis. -/
-theorem foundation_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 2 of Abstract Harmonic Analysis.
+-- TODO(claim): foundation_2 — was -- TODO(claim): foundation_2
 
-/-- **Theorem**: Foundation theorem 3 of Abstract Harmonic Analysis. -/
-theorem foundation_3 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 3 of Abstract Harmonic Analysis.
+-- TODO(claim): foundation_3 — was -- TODO(claim): foundation_3
 
-/-- **Theorem**: Foundation theorem 4 of Abstract Harmonic Analysis. -/
-theorem foundation_4 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 4 of Abstract Harmonic Analysis.
+-- TODO(claim): foundation_4 — was -- TODO(claim): foundation_4
 
 -- ============================================================================
 -- Section 2: Core Theory
 -- ============================================================================
 
-/-- **Theorem**: Core theory result 1. -/
-theorem core_theory_1 : True := trivial
+-- TODO(doc): **Theorem**: Core theory result 1.
+-- TODO(claim): core_theory_1 — was -- TODO(claim): core_theory_1
 
-/-- **Theorem**: Core theory result 2. -/
-theorem core_theory_2 : True := trivial
+-- TODO(doc): **Theorem**: Core theory result 2.
+-- TODO(claim): core_theory_2 — was -- TODO(claim): core_theory_2
 
-/-- **Theorem**: Core theory result 3. -/
-theorem core_theory_3 : True := trivial
+-- TODO(doc): **Theorem**: Core theory result 3.
+-- TODO(claim): core_theory_3 — was -- TODO(claim): core_theory_3
 
-/-- **Theorem**: Core theory result 4. -/
-theorem core_theory_4 : True := trivial
+-- TODO(doc): **Theorem**: Core theory result 4.
+-- TODO(claim): core_theory_4 — was -- TODO(claim): core_theory_4
 
 -- ============================================================================
 -- Section 3: Advanced Topics
 -- ============================================================================
 
-/-- **Theorem**: Advanced topic 1. -/
-theorem advanced_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced topic 1.
+-- TODO(claim): advanced_1 — was -- TODO(claim): advanced_1
 
-/-- **Theorem**: Advanced topic 2. -/
-theorem advanced_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced topic 2.
+-- TODO(claim): advanced_2 — was -- TODO(claim): advanced_2
 
-/-- **Theorem**: Advanced topic 3. -/
-theorem advanced_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced topic 3.
+-- TODO(claim): advanced_3 — was -- TODO(claim): advanced_3
 
-/-- **Theorem**: Advanced topic 4. -/
-theorem advanced_4 : True := trivial
+-- TODO(doc): **Theorem**: Advanced topic 4.
+-- TODO(claim): advanced_4 — was -- TODO(claim): advanced_4
 
 -- ============================================================================
 -- Section 4: Applications
 -- ============================================================================
 
-/-- **Theorem**: Application 1. -/
-theorem application_1 : True := trivial
+-- TODO(doc): **Theorem**: Application 1.
+-- TODO(claim): application_1 — was -- TODO(claim): application_1
 
-/-- **Theorem**: Application 2. -/
-theorem application_2 : True := trivial
+-- TODO(doc): **Theorem**: Application 2.
+-- TODO(claim): application_2 — was -- TODO(claim): application_2
 
-/-- **Theorem**: Application 3. -/
-theorem application_3 : True := trivial
+-- TODO(doc): **Theorem**: Application 3.
+-- TODO(claim): application_3 — was -- TODO(claim): application_3
 
 -- ============================================================================
 -- Section 5: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1.
+-- TODO(claim): sylva_connection_1 — was -- TODO(claim): sylva_connection_1
 
-/-- **Theorem**: SYLVA connection 2. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2.
+-- TODO(claim): sylva_connection_2 — was -- TODO(claim): sylva_connection_2
 
-/-- **Theorem**: SYLVA connection 3. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3.
+-- TODO(claim): sylva_connection_3 — was -- TODO(claim): sylva_connection_3
 
 -- ============================================================================
 -- Section 6: Research Problems

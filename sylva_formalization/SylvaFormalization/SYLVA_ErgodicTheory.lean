@@ -39,11 +39,11 @@ structure MeasurePreserving where
 
 /-- **Theorem**: Poincaré recurrence — for measure-preserving T,
     almost every point returns arbitrarily close to its start. -/
-theorem poincare_recurrence : True := trivial
+-- TODO(claim): poincare_recurrence
 
 /-- **Theorem**: The recurrence time distribution follows a
     power law (Kac's lemma). -/
-theorem kac_lemma : True := trivial
+-- TODO(claim): kac_lemma
 
 -- ============================================================================
 -- Section 2: Ergodicity and Mixing
@@ -56,17 +56,17 @@ structure Ergodic where
 
 /-- **Theorem**: Birkhoff ergodic theorem — time averages = space averages
     (for ergodic T). -/
-theorem birkhoff_ergodic : True := trivial
+-- TODO(claim): birkhoff_ergodic
 
-/-- **Theorem**: Von Neumann ergodic theorem — L² convergence of averages. -/
-theorem von_neumann_ergodic : True := trivial
+-- TODO(doc): **Theorem**: Von Neumann ergodic theorem — L² convergence of averages.
+-- TODO(claim): von_neumann_ergodic — was theorem von_neumann_ergodic : True := trivial
 
-/-- **Theorem**: Mixing implies ergodicity (but not conversely). -/
-theorem mixing_implies_ergodic : True := trivial
+-- TODO(doc): **Theorem**: Mixing implies ergodicity (but not conversely).
+-- TODO(claim): mixing_implies_ergodic — was theorem mixing_implies_ergodic : True := trivial
 
 /-- **Theorem**: Kolmogorov-Sinai entropy — h(T) = sup of entropies
     of finite partitions. -/
-theorem kolmogorov_sinai : True := trivial
+-- TODO(claim): kolmogorov_sinai
 
 -- ============================================================================
 -- Section 3: Chaos and Lyapunov Exponents
@@ -77,11 +77,11 @@ def lyapunovExponent : ℝ := 0
 
 /-- **Theorem**: Pesin's theorem — for smooth ergodic systems,
     entropy = sum of positive Lyapunov exponents. -/
-theorem pesin_theorem : True := trivial
+-- TODO(claim): pesin_theorem
 
 /-- **Theorem**: Oseledets theorem — there exists a decomposition
     into subspaces with well-defined Lyapunov exponents. -/
-theorem oseledets_theorem : True := trivial
+-- TODO(claim): oseledets_theorem
 
 -- ============================================================================
 -- Section 4: Thermodynamic Formalism
@@ -90,12 +90,12 @@ theorem oseledets_theorem : True := trivial
 /-- **Topological pressure**: P(f) = sup of (h_μ + ∫f dμ). -/
 def topologicalPressure (f : ℝ) : ℝ := 0
 
-/-- **Theorem**: Variational principle — P(f) = sup_μ (h_μ + ∫f dμ). -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: Variational principle — P(f) = sup_μ (h_μ + ∫f dμ).
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
 /-- **Theorem**: Equilibrium states exist for Hölder continuous
     potentials on hyperbolic systems. -/
-theorem equilibrium_states_exist : True := trivial
+-- TODO(claim): equilibrium_states_exist
 
 -- ============================================================================
 -- Section 5: Quantum Ergodicity
@@ -103,15 +103,15 @@ theorem equilibrium_states_exist : True := trivial
 
 /-- **Quantum ergodicity**: Eigenfunctions of chaotic systems
     become equidistributed in the high-energy limit. -/
-theorem quantum_ergodicity : True := trivial
+-- TODO(claim): quantum_ergodicity
 
 /-- **Theorem**: Quantum unique ergodicity (QUE) — all eigenfunctions
     equidistribute (Rudnick-Sarnak conjecture). -/
-theorem quantum_unique_ergodicity : True := trivial
+-- TODO(claim): quantum_unique_ergodicity
 
 /-- **Theorem**: Shnirelman-Zelditch-Colin de Verdière theorem —
     density-1 subset of eigenfunctions are equidistributed. -/
-theorem szc_theorem : True := trivial
+-- TODO(claim): szc_theorem
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -119,15 +119,15 @@ theorem szc_theorem : True := trivial
 
 /-- **Theorem**: The SYLVA connection law "Dynamics ↔ Statistics"
     is the Birkhoff ergodic theorem. -/
-theorem ergodic_is_sylva_connection : True := trivial
+-- TODO(claim): ergodic_is_sylva_connection
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     mixing-ergodicity hierarchy (mixing = strong Yin-Yang). -/
-theorem yin_yang_mixing : True := trivial
+-- TODO(claim): yin_yang_mixing
 
 /-- **Theorem**: The SYLVA hierarchy is ergodic — long-time
     dynamics reveals the structure. -/
-theorem sylva_hierarchy_ergodic : True := trivial
+-- TODO(claim): sylva_hierarchy_ergodic
 
 -- ============================================================================
 -- Section 7: Research Problems

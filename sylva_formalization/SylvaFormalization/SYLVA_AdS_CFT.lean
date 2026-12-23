@@ -147,16 +147,16 @@ end SYLVA_AdS_CFT
 theorem ads_negative_curvature (curvature : ℝ) (h : curvature < 0) :
     curvature < 0 := h
 
-/-- **Theorem**: CFT lives on the boundary of AdS. -/
-theorem cft_on_boundary : True := trivial
+-- TODO(doc): **Theorem**: CFT lives on the boundary of AdS.
+-- TODO(claim): cft_on_boundary — was theorem cft_on_boundary : True := trivial
 
 /-- **Theorem**: Strong coupling in CFT corresponds to weak coupling in AdS. -/
 theorem strong_weak_duality (cft_coupling ads_coupling : ℝ)
     (h : cft_coupling > 1 ∧ ads_coupling < 1) :
     cft_coupling > 1 ∧ ads_coupling < 1 := h
 
-/-- **Theorem**: The holographic dictionary maps bulk operators to boundary operators. -/
-theorem holographic_dictionary : True := trivial
+-- TODO(doc): **Theorem**: The holographic dictionary maps bulk operators to boundary operators.
+-- TODO(claim): holographic_dictionary — was theorem holographic_dictionary : True := trivial
 
 /-- **Theorem**: Entanglement entropy in CFT equals RT area in AdS. -/
 theorem rt_formula (s_cft area_ads : ℝ) (h : s_cft = area_ads) :

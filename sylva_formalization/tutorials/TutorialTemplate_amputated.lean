@@ -123,8 +123,7 @@ theorem exercise_3_advanced (n m : ℕ) (h : n ≤ m) : n + 0 ≤ m := by
 - 使用 cases 进行情况分析
 - 使用 nlinarith 处理不等式
 -/ 
-theorem challenge_theorem : True := by
-  trivial
+-- TODO(claim): challenge_theorem
 -- ============================================================================
 -- SOLUTION: 参考答案
 -- ============================================================================

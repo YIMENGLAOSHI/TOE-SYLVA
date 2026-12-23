@@ -37,11 +37,11 @@ structure ElementaryTopos where
   hasExponentials : Bool
   subobjectClassifier : Bool  -- Ω (truth values object)
 
-/-- **Theorem**: Set is a topos (the classical topos). -/
-theorem set_is_topos : True := trivial
+-- TODO(doc): **Theorem**: Set is a topos (the classical topos).
+-- TODO(claim): set_is_topos — was theorem set_is_topos : True := trivial
 
-/-- **Theorem**: The category of sheaves on a space is a topos. -/
-theorem sheaves_is_topos : True := trivial
+-- TODO(doc): **Theorem**: The category of sheaves on a space is a topos.
+-- TODO(claim): sheaves_is_topos — was theorem sheaves_is_topos : True := trivial
 
 -- ============================================================================
 -- Section 2: Internal Logic
@@ -57,11 +57,11 @@ structure InternalLogic where
 
 /-- **Theorem**: In the Set topos, the internal logic is Boolean
     (law of excluded middle holds). -/
-theorem set_topos_boolean : True := trivial
+-- TODO(claim): set_topos_boolean
 
 /-- **Theorem**: In a sheaf topos, the internal logic is intuitionistic
     (excluded middle may fail). -/
-theorem sheaf_topos_intuitionistic : True := trivial
+-- TODO(claim): sheaf_topos_intuitionistic
 
 -- ============================================================================
 -- Section 3: Physics as Topos
@@ -69,15 +69,15 @@ theorem sheaf_topos_intuitionistic : True := trivial
 
 /-- **Theorem**: Classical mechanics lives in the Set topos
     (Boolean logic, deterministic). -/
-theorem classical_mechanics_set_topos : True := trivial
+-- TODO(claim): classical_mechanics_set_topos
 
 /-- **Theorem**: Quantum mechanics lives in a non-Boolean topos
     (quantum logic, non-deterministic). -/
-theorem quantum_mechanics_quantum_topos : True := trivial
+-- TODO(claim): quantum_mechanics_quantum_topos
 
 /-- **Theorem**: Different observers correspond to different topoi
     (perspectival physics). -/
-theorem observers_are_topoi : True := trivial
+-- TODO(claim): observers_are_topoi
 
 -- ============================================================================
 -- Section 4: Classifying Topoi
@@ -85,11 +85,11 @@ theorem observers_are_topoi : True := trivial
 
 /-- **Theorem**: Each physical theory has a classifying topos — the
     "theory of X" is the topos of models of X. -/
-theorem classifying_topos_exists : True := trivial
+-- TODO(claim): classifying_topos_exists
 
 /-- **Theorem**: The classifying topos of groups is the topos of
     G-sets. -/
-theorem classifying_topos_groups : True := trivial
+-- TODO(claim): classifying_topos_groups
 
 -- ============================================================================
 -- Section 5: Cohesive Topos and Spacetime
@@ -104,11 +104,11 @@ structure CohesiveTopos where
 
 /-- **Theorem**: In a cohesive topos, spacetime is a cohesive object
     — it has both continuous and discrete aspects. -/
-theorem spacetime_is_cohesive : True := trivial
+-- TODO(claim): spacetime_is_cohesive
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the shape-flat
     adjunction: ∫ ⊣ ♭ (continuous-discrete duality). -/
-theorem yin_yang_is_shape_flat : True := trivial
+-- TODO(claim): yin_yang_is_shape_flat
 
 -- ============================================================================
 -- Section 6: Research Problems

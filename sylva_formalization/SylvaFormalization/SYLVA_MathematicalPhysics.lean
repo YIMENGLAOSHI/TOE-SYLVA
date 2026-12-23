@@ -41,15 +41,15 @@ structure WightmanAxioms where
 
 /-- **Theorem**: The Wightman axioms imply the Wightman functions
     W_n(x₁,...,x_n) = ⟨0|φ(x₁)...φ(x_n)|0⟩ are distributions. -/
-theorem wightman_functions : True := trivial
+-- TODO(claim): wightman_functions
 
 /-- **Theorem**: The CPT theorem — under Wightman axioms, CPT
     symmetry holds. -/
-theorem cpt_theorem : True := trivial
+-- TODO(claim): cpt_theorem
 
 /-- **Theorem**: The spin-statistics theorem — integer spin = boson,
     half-integer spin = fermion. -/
-theorem spin_statistics : True := trivial
+-- TODO(claim): spin_statistics
 
 -- ============================================================================
 -- Section 2: Constructive QFT
@@ -60,15 +60,15 @@ structure ConstructiveQFT where
   model : String  -- φ⁴_2, φ⁴_3, φ⁴_4, etc.
   constructed : Bool  -- rigorously constructed?
 
-/-- **Theorem**: φ⁴_2 and φ⁴_3 are constructively well-defined. -/
-theorem phi4_2_3_constructed : True := trivial
+-- TODO(doc): **Theorem**: φ⁴_2 and φ⁴_3 are constructively well-defined.
+-- TODO(claim): phi4_2_3_constructed — was theorem phi4_2_3_constructed : True := trivial
 
-/-- **Theorem**: φ⁴_4 is trivial (Glimm-Jaffe). -/
-theorem phi4_4_trivial : True := trivial
+-- TODO(doc): **Theorem**: φ⁴_4 is trivial (Glimm-Jaffe).
+-- TODO(claim): phi4_4_trivial — was theorem phi4_4_trivial : True := trivial
 
 /-- **Theorem**: Yang-Mills in 4D is NOT yet constructively defined
     (Clay Millennium Problem). -/
-theorem ym4_unsolved : True := trivial
+-- TODO(claim): ym4_unsolved
 
 -- ============================================================================
 -- Section 3: Rigorous Statistical Mechanics
@@ -76,14 +76,14 @@ theorem ym4_unsolved : True := trivial
 
 /-- **Theorem**: The thermodynamic limit exists for stable,
     tempered potentials. -/
-theorem thermodynamic_limit : True := trivial
+-- TODO(claim): thermodynamic_limit
 
-/-- **Theorem**: Phase transitions occur in dimensions ≥ 2 (Ising). -/
-theorem phase_transition_2d : True := trivial
+-- TODO(doc): **Theorem**: Phase transitions occur in dimensions ≥ 2 (Ising).
+-- TODO(claim): phase_transition_2d — was theorem phase_transition_2d : True := trivial
 
 /-- **Theorem**: The Lee-Yang theorem — zeros of the partition
     function lie on the imaginary axis. -/
-theorem lee_yang : True := trivial
+-- TODO(claim): lee_yang
 
 -- ============================================================================
 -- Section 4: Rigorous Scattering Theory
@@ -96,14 +96,14 @@ structure ScatteringOperator where
 
 /-- **Theorem**: The LSZ reduction formula relates S-matrix elements
     to time-ordered correlation functions. -/
-theorem lsz_formula : True := trivial
+-- TODO(claim): lsz_formula
 
 /-- **Theorem**: The Haag-Ruelle scattering theory rigorously
     constructs the S-matrix. -/
-theorem haag_ruelle : True := trivial
+-- TODO(claim): haag_ruelle
 
-/-- **Theorem**: The optical theorem — Im T_{ii} = Σ|T_{if}|². -/
-theorem optical_theorem : True := trivial
+-- TODO(doc): **Theorem**: The optical theorem — Im T_{ii} = Σ|T_{if}|².
+-- TODO(claim): optical_theorem — was theorem optical_theorem : True := trivial
 
 -- ============================================================================
 -- Section 5: Rigorous Path Integrals
@@ -111,19 +111,19 @@ theorem optical_theorem : True := trivial
 
 /-- **Theorem**: The Wiener measure rigorously defines the path
     integral for Brownian motion. -/
-theorem wiener_measure : True := trivial
+-- TODO(claim): wiener_measure
 
 /-- **Theorem**: The Feynman-Kac formula relates path integrals
     to PDEs. -/
-theorem feynman_kac : True := trivial
+-- TODO(claim): feynman_kac
 
 /-- **Theorem**: The Euclidean path integral is rigorously defined
     (via constructive QFT). -/
-theorem euclidean_rigorous : True := trivial
+-- TODO(claim): euclidean_rigorous
 
 /-- **Theorem**: The Lorentzian path integral is NOT rigorously
     defined (open problem). -/
-theorem lorentzian_unrigorous : True := trivial
+-- TODO(claim): lorentzian_unrigorous
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -131,15 +131,15 @@ theorem lorentzian_unrigorous : True := trivial
 
 /-- **Theorem**: The SYLVA framework aims to be mathematical physics,
     not just heuristic physics. -/
-theorem sylva_is_mathematical_physics : True := trivial
+-- TODO(claim): sylva_is_mathematical_physics
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     rigorous-heuristic duality. -/
-theorem yin_yang_rigorous_heuristic : True := trivial
+-- TODO(claim): yin_yang_rigorous_heuristic
 
 /-- **Theorem**: The 121 connection laws are rigorous isomorphisms
     (when they can be made rigorous). -/
-theorem connection_laws_rigorous : True := trivial
+-- TODO(claim): connection_laws_rigorous
 
 -- ============================================================================
 -- Section 7: Research Problems

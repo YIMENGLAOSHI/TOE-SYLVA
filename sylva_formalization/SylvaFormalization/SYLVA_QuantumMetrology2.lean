@@ -21,59 +21,59 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundations
 -- ============================================================================
 
-/-- **Theorem**: Foundation theorem 1 of Quantum Metrology II. -/
-theorem foundation_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 1 of Quantum Metrology II.
+-- TODO(claim): foundation_1 — was theorem foundation_1 : True := trivial
 
-/-- **Theorem**: Foundation theorem 2 of Quantum Metrology II. -/
-theorem foundation_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 2 of Quantum Metrology II.
+-- TODO(claim): foundation_2 — was theorem foundation_2 : True := trivial
 
-/-- **Theorem**: Foundation theorem 3 of Quantum Metrology II. -/
-theorem foundation_3 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 3 of Quantum Metrology II.
+-- TODO(claim): foundation_3 — was theorem foundation_3 : True := trivial
 
-/-- **Theorem**: Foundation theorem 4 of Quantum Metrology II. -/
-theorem foundation_4 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 4 of Quantum Metrology II.
+-- TODO(claim): foundation_4 — was theorem foundation_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theory
 -- ============================================================================
 
-/-- **Theorem**: Core theorem 1 of Quantum Metrology II. -/
-theorem core_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 1 of Quantum Metrology II.
+-- TODO(claim): core_theorem_1 — was theorem core_theorem_1 : True := trivial
 
-/-- **Theorem**: Core theorem 2 of Quantum Metrology II. -/
-theorem core_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 2 of Quantum Metrology II.
+-- TODO(claim): core_theorem_2 — was theorem core_theorem_2 : True := trivial
 
-/-- **Theorem**: Core theorem 3 of Quantum Metrology II. -/
-theorem core_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 3 of Quantum Metrology II.
+-- TODO(claim): core_theorem_3 — was theorem core_theorem_3 : True := trivial
 
-/-- **Theorem**: Core theorem 4 of Quantum Metrology II. -/
-theorem core_theorem_4 : True := trivial
+-- TODO(doc): **Theorem**: Core theorem 4 of Quantum Metrology II.
+-- TODO(claim): core_theorem_4 — was theorem core_theorem_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: Advanced Topics
 -- ============================================================================
 
-/-- **Theorem**: Advanced theorem 1 of Quantum Metrology II. -/
-theorem advanced_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 1 of Quantum Metrology II.
+-- TODO(claim): advanced_theorem_1 — was theorem advanced_theorem_1 : True := trivial
 
-/-- **Theorem**: Advanced theorem 2 of Quantum Metrology II. -/
-theorem advanced_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 2 of Quantum Metrology II.
+-- TODO(claim): advanced_theorem_2 — was theorem advanced_theorem_2 : True := trivial
 
-/-- **Theorem**: Advanced theorem 3 of Quantum Metrology II. -/
-theorem advanced_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 3 of Quantum Metrology II.
+-- TODO(claim): advanced_theorem_3 — was theorem advanced_theorem_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Quantum Metrology II. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Quantum Metrology II.
+-- TODO(claim): sylva_connection_1 — was theorem sylva_connection_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 for Quantum Metrology II. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Quantum Metrology II.
+-- TODO(claim): sylva_connection_2 — was theorem sylva_connection_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 for Quantum Metrology II. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Quantum Metrology II.
+-- TODO(claim): sylva_connection_3 — was theorem sylva_connection_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Research Problems

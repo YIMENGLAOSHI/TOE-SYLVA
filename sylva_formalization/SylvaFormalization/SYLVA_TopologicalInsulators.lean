@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Bulk-Boundary Correspondence**: The bulk topology determines boundary physics. 
 
-/-- **Theorem**: Bulk topology determines boundary states. -/
-theorem bulk_boundary_correspondence : True := trivial
+-- TODO(doc): **Theorem**: Bulk topology determines boundary states.
+-- TODO(claim): bulk_boundary_correspondence — was theorem bulk_boundary_correspondence : True := trivial
 
-/-- **Theorem**: Gapless edge states protected by topology. -/
-theorem edge_states : True := trivial
+-- TODO(doc): **Theorem**: Gapless edge states protected by topology.
+-- TODO(claim): edge_states — was theorem edge_states : True := trivial
 
-/-- **Theorem**: Dirac surface states in 3D TI. -/
-theorem surface_states : True := trivial
+-- TODO(doc): **Theorem**: Dirac surface states in 3D TI.
+-- TODO(claim): surface_states — was theorem surface_states : True := trivial
 
 -- ============================================================================
 -- Section 2: Z2 Invariants
@@ -40,14 +40,14 @@ theorem surface_states : True := trivial
 
 --  **Z2 Invariants**: Z2 topological invariants classify TIs. 
 
-/-- **Theorem**: Z2 invariant from time-reversal symmetry. -/
-theorem z2_invariant_definition : True := trivial
+-- TODO(doc): **Theorem**: Z2 invariant from time-reversal symmetry.
+-- TODO(claim): z2_invariant_definition — was theorem z2_invariant_definition : True := trivial
 
-/-- **Theorem**: Kane-Mele Z2 invariant. -/
-theorem kane_mele_invariant : True := trivial
+-- TODO(doc): **Theorem**: Kane-Mele Z2 invariant.
+-- TODO(claim): kane_mele_invariant — was theorem kane_mele_invariant : True := trivial
 
-/-- **Theorem**: Fu-Kane formula for Z2. -/
-theorem fu_kane_formula : True := trivial
+-- TODO(doc): **Theorem**: Fu-Kane formula for Z2.
+-- TODO(claim): fu_kane_formula — was theorem fu_kane_formula : True := trivial
 
 -- ============================================================================
 -- Section 3: Berry Phase Methods
@@ -55,14 +55,14 @@ theorem fu_kane_formula : True := trivial
 
 --  **Berry Phase Methods**: Berry phase computes topological invariants. 
 
-/-- **Theorem**: Berry phase quantization in TI. -/
-theorem berry_phase_ti : True := trivial
+-- TODO(doc): **Theorem**: Berry phase quantization in TI.
+-- TODO(claim): berry_phase_ti — was theorem berry_phase_ti : True := trivial
 
-/-- **Theorem**: Wilson loop computes Z2. -/
-theorem wilson_loop : True := trivial
+-- TODO(doc): **Theorem**: Wilson loop computes Z2.
+-- TODO(claim): wilson_loop — was theorem wilson_loop : True := trivial
 
-/-- **Theorem**: Wannier centers and topology. -/
-theorem wannier_centers : True := trivial
+-- TODO(doc): **Theorem**: Wannier centers and topology.
+-- TODO(claim): wannier_centers — was theorem wannier_centers : True := trivial
 
 -- ============================================================================
 -- Section 4: Symmetry Protection
@@ -70,14 +70,14 @@ theorem wannier_centers : True := trivial
 
 --  **Symmetry Protection**: Symmetries protect topological phases. 
 
-/-- **Theorem**: Time-reversal symmetry protects edge states. -/
-theorem time_reversal_protection : True := trivial
+-- TODO(doc): **Theorem**: Time-reversal symmetry protects edge states.
+-- TODO(claim): time_reversal_protection — was theorem time_reversal_protection : True := trivial
 
-/-- **Theorem**: Inversion symmetry simplifies Z2. -/
-theorem inversion_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Inversion symmetry simplifies Z2.
+-- TODO(claim): inversion_symmetry — was theorem inversion_symmetry : True := trivial
 
-/-- **Theorem**: Crystalline symmetries and topology. -/
-theorem crystalline_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Crystalline symmetries and topology.
+-- TODO(claim): crystalline_symmetry — was theorem crystalline_symmetry : True := trivial
 
 -- ============================================================================
 -- Section 5: Experimental Signatures
@@ -85,14 +85,14 @@ theorem crystalline_symmetry : True := trivial
 
 --  **Experimental Signatures**: Experimental detection of TI. 
 
-/-- **Theorem**: ARPES detects Dirac surface states. -/
-theorem arpes_detection : True := trivial
+-- TODO(doc): **Theorem**: ARPES detects Dirac surface states.
+-- TODO(claim): arpes_detection — was theorem arpes_detection : True := trivial
 
-/-- **Theorem**: Quantum spin Hall effect. -/
-theorem quantum_spin_hall : True := trivial
+-- TODO(doc): **Theorem**: Quantum spin Hall effect.
+-- TODO(claim): quantum_spin_hall — was theorem quantum_spin_hall : True := trivial
 
-/-- **Theorem**: Second harmonic generation probe. -/
-theorem shg_probe : True := trivial
+-- TODO(doc): **Theorem**: Second harmonic generation probe.
+-- TODO(claim): shg_probe — was theorem shg_probe : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem shg_probe : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Topology-matter connection in SYLVA. -/
-theorem sylva_topology_matter : True := trivial
+-- TODO(doc): **Theorem**: Topology-matter connection in SYLVA.
+-- TODO(claim): sylva_topology_matter — was theorem sylva_topology_matter : True := trivial
 
-/-- **Theorem**: Bulk-boundary as SYLVA duality. -/
-theorem sylva_bulk_boundary : True := trivial
+-- TODO(doc): **Theorem**: Bulk-boundary as SYLVA duality.
+-- TODO(claim): sylva_bulk_boundary — was theorem sylva_bulk_boundary : True := trivial
 
-/-- **Theorem**: Symmetry protection as SYLVA symmetry. -/
-theorem sylva_symmetry_protection : True := trivial
+-- TODO(doc): **Theorem**: Symmetry protection as SYLVA symmetry.
+-- TODO(claim): sylva_symmetry_protection — was theorem sylva_symmetry_protection : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Bulk-boundary duality exemplifies SYLVA Yin-Yang. -/
-theorem topological_insulator_sylva_duality : True := trivial
+-- TODO(doc): **Theorem**: Bulk-boundary duality exemplifies SYLVA Yin-Yang.
+-- TODO(claim): topological_insulator_sylva_duality — was theorem topological_insulator_sylva_duality : True := trivial
 
-/-- **Theorem**: Z2 invariants realize SYLVA topological protection. -/
-theorem z2_invariant_sylva_topology : True := trivial
+-- TODO(doc): **Theorem**: Z2 invariants realize SYLVA topological protection.
+-- TODO(claim): z2_invariant_sylva_topology — was theorem z2_invariant_sylva_topology : True := trivial
 
-/-- **Theorem**: Berry phase connects SYLVA geometry and physics. -/
-theorem berry_phase_sylva_geometry : True := trivial
+-- TODO(doc): **Theorem**: Berry phase connects SYLVA geometry and physics.
+-- TODO(claim): berry_phase_sylva_geometry — was theorem berry_phase_sylva_geometry : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

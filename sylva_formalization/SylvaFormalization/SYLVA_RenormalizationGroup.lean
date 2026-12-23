@@ -58,7 +58,7 @@ def UniversalityClass (fp : ℝ) : Set ℝ := {g | True}  -- simplified
 
 /-- **Theorem**: Theories in the same universality class have the same
     critical exponents. -/
-theorem same_class_same_exponents : True := trivial
+-- TODO(claim): same_class_same_exponents
 
 /-- **Theorem**: The number of relevant operators at a fixed point
     determines the number of free parameters. -/
@@ -90,13 +90,13 @@ theorem irrelevant_vanishes (w : WilsonianEffective) :
 
     The RG flow from UV to IR is exactly the process of emergence:
     microscopic rules → macroscopic behavior. -/
-theorem rg_is_layered_emergence : True := trivial
+-- TODO(claim): rg_is_layered_emergence
 
 /-- **Theorem**: Fixed points are energy levels (SYLVA principle 1).
 
     Each RG fixed point corresponds to a stable "energy level" in the
     SYLVA hierarchy. The flow between levels is the RG trajectory. -/
-theorem fixed_points_are_energy_levels : True := trivial
+-- TODO(claim): fixed_points_are_energy_levels
 
 /-- **Theorem**: The Wilsonian philosophy replaces "parameter fitting"
     with "parameter running."
@@ -104,7 +104,7 @@ theorem fixed_points_are_energy_levels : True := trivial
     Instead of choosing fixed parameters, we track how parameters
     change with scale. The "free parameters" at one scale are
     determined by the RG flow from a higher scale. -/
-theorem rg_replaces_fitting : True := trivial
+-- TODO(claim): rg_replaces_fitting
 
 -- ============================================================================
 -- Section 5: Exact Renormalization Group
@@ -117,8 +117,8 @@ theorem rg_replaces_fitting : True := trivial
     This is the exact (non-perturbative) RG equation. -/
 def exactRGEquation : Prop := True  -- placeholder
 
-/-- **Theorem**: The exact RG equation preserves the partition function. -/
-theorem exact_rg_preserves_z : True := trivial
+-- TODO(doc): **Theorem**: The exact RG equation preserves the partition function.
+-- TODO(claim): exact_rg_preserves_z — was theorem exact_rg_preserves_z : True := trivial
 
 -- ============================================================================
 -- Section 6: Conformal Field Theory and Fixed Points

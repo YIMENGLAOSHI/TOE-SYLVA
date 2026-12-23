@@ -35,15 +35,15 @@ structure ConvexOptimization where
   objective : Type → ℝ  -- f (convex)
   constraint : Type → Bool  -- C (convex set)
 
-/-- **Theorem**: Local minima are global minima for convex functions. -/
-theorem local_global_convex : True := trivial
+-- TODO(doc): **Theorem**: Local minima are global minima for convex functions.
+-- TODO(claim): local_global_convex — was theorem local_global_convex : True := trivial
 
 /-- **Theorem**: The KKT conditions are necessary and sufficient
     for convex problems. -/
-theorem kkt_conditions : True := trivial
+-- TODO(claim): kkt_conditions
 
-/-- **Theorem**: Duality — the dual problem provides bounds. -/
-theorem strong_duality : True := trivial
+-- TODO(doc): **Theorem**: Duality — the dual problem provides bounds.
+-- TODO(claim): strong_duality — was theorem strong_duality : True := trivial
 
 -- ============================================================================
 -- Section 2: Gradient Methods
@@ -54,18 +54,18 @@ def gradientDescent (f : Type → ℝ) (x : Type) (α : ℝ) : Type := x
 
 /-- **Theorem**: Gradient descent converges for convex, L-smooth
     functions with α = 1/L. -/
-theorem gd_convergence : True := trivial
+-- TODO(claim): gd_convergence
 
 /-- **Theorem**: Stochastic gradient descent (SGD) converges
     with decreasing step size. -/
-theorem sgd_convergence : True := trivial
+-- TODO(claim): sgd_convergence
 
 /-- **Theorem**: Momentum accelerates convergence (heavy ball,
     Nesterov). -/
-theorem momentum_acceleration : True := trivial
+-- TODO(claim): momentum_acceleration
 
-/-- **Theorem**: Adam combines momentum and adaptive learning rates. -/
-theorem adam : True := trivial
+-- TODO(doc): **Theorem**: Adam combines momentum and adaptive learning rates.
+-- TODO(claim): adam — was theorem adam : True := trivial
 
 -- ============================================================================
 -- Section 3: Second-Order Methods
@@ -76,32 +76,32 @@ def newtonMethod (f : Type → ℝ) (x : Type) : Type := x
 
 /-- **Theorem**: Newton's method has quadratic convergence near
     the optimum. -/
-theorem newton_quadratic : True := trivial
+-- TODO(claim): newton_quadratic
 
 /-- **Theorem**: Quasi-Newton methods (BFGS, L-BFGS) approximate
     the Hessian. -/
-theorem quasi_newton : True := trivial
+-- TODO(claim): quasi_newton
 
-/-- **Theorem**: Trust region methods ensure global convergence. -/
-theorem trust_region : True := trivial
+-- TODO(doc): **Theorem**: Trust region methods ensure global convergence.
+-- TODO(claim): trust_region — was theorem trust_region : True := trivial
 
 -- ============================================================================
 -- Section 4: Non-Convex Optimization
 -- ============================================================================
 
-/-- **Theorem**: Non-convex optimization is NP-hard in general. -/
-theorem nonconvex_hard : True := trivial
+-- TODO(doc): **Theorem**: Non-convex optimization is NP-hard in general.
+-- TODO(claim): nonconvex_hard — was theorem nonconvex_hard : True := trivial
 
 /-- **Theorem**: Saddle points are more common than local minima
     in high dimensions. -/
-theorem saddle_common : True := trivial
+-- TODO(claim): saddle_common
 
-/-- **Theorem**: SGD escapes saddle points efficiently. -/
-theorem sgd_escape_saddle : True := trivial
+-- TODO(doc): **Theorem**: SGD escapes saddle points efficiently.
+-- TODO(claim): sgd_escape_saddle — was theorem sgd_escape_saddle : True := trivial
 
 /-- **Theorem**: The lottery ticket hypothesis — sparse subnetworks
     exist. -/
-theorem lottery_ticket : True := trivial
+-- TODO(claim): lottery_ticket
 
 -- ============================================================================
 -- Section 5: Variational Methods
@@ -115,14 +115,14 @@ structure VariationalPrinciple where
 
 /-- **Theorem**: The Euler-Lagrange equations — δS = 0 gives
     the equations of motion. -/
-theorem euler_lagrange : True := trivial
+-- TODO(claim): euler_lagrange
 
-/-- **Theorem**: The action principle — physics minimizes the action. -/
-theorem action_principle : True := trivial
+-- TODO(doc): **Theorem**: The action principle — physics minimizes the action.
+-- TODO(claim): action_principle — was theorem action_principle : True := trivial
 
 /-- **Theorem**: The free energy principle — biology minimizes
     free energy. -/
-theorem free_energy_principle : True := trivial
+-- TODO(claim): free_energy_principle
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -130,15 +130,15 @@ theorem free_energy_principle : True := trivial
 
 /-- **Theorem**: Optimization is the SYLVA dynamics principle
     made purposeful. -/
-theorem optimization_is_dynamics : True := trivial
+-- TODO(claim): optimization_is_dynamics
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     exploration-exploitation duality. -/
-theorem yin_yang_explore_exploit : True := trivial
+-- TODO(claim): yin_yang_explore_exploit
 
 /-- **Theorem**: The 121 connection laws are optimization
     problems — they find the "best" mapping. -/
-theorem connection_laws_optimization : True := trivial
+-- TODO(claim): connection_laws_optimization
 
 -- ============================================================================
 -- Section 7: Research Problems

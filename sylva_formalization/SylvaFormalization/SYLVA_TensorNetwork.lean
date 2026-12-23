@@ -45,7 +45,7 @@ structure TensorNetwork where
 
 /-- **Theorem**: Tensor network contraction reduces to matrix multiplication
     for rank-2 tensors. -/
-theorem contraction_is_matrix_mult : True := trivial
+-- TODO(claim): contraction_is_matrix_mult
 
 -- ============================================================================
 -- Section 2: MPS (Matrix Product States)
@@ -108,8 +108,8 @@ structure HaPPYCode where
   boundaryPhysicalQubits : ℕ
   codeDistance : ℕ
 
-/-- **Theorem**: The RT formula emerges as the minimum cut in HaPPY. -/
-theorem rt_formula_from_happy : True := trivial
+-- TODO(doc): **Theorem**: The RT formula emerges as the minimum cut in HaPPY.
+-- TODO(claim): rt_formula_from_happy — was theorem rt_formula_from_happy : True := trivial
 
 /-- **Theorem**: HaPPY code distance equals bulk-boundary distance. -/
 theorem happy_distance (h : HaPPYCode) :
@@ -119,8 +119,8 @@ theorem happy_distance (h : HaPPYCode) :
 -- Section 5: Entanglement as Geometry
 -- ============================================================================
 
-/-- **Theorem**: Entanglement entropy = RT area (in HaPPY network). -/
-theorem entanglement_is_geometry : True := trivial
+-- TODO(doc): **Theorem**: Entanglement entropy = RT area (in HaPPY network).
+-- TODO(claim): entanglement_is_geometry — was theorem entanglement_is_geometry : True := trivial
 
 /-- **Theorem**: The tensor network bond dimension bounds entanglement. -/
 theorem bond_dimension_bounds_entanglement (D : ℕ) (h : D > 0) :
@@ -132,10 +132,10 @@ theorem bond_dimension_bounds_entanglement (D : ℕ) (h : D > 0) :
 
 /-- **Theorem**: Tensor networks realize the SYLVA Yin-Yang duality:
     bulk (Yang, actual geometry) ↔ boundary (Yin, potential information). -/
-theorem tensor_network_yin_yang : True := trivial
+-- TODO(claim): tensor_network_yin_yang
 
-/-- **Theorem**: MERA realizes layered emergence (SYLVA principle 2). -/
-theorem mera_is_layered_emergence : True := trivial
+-- TODO(doc): **Theorem**: MERA realizes layered emergence (SYLVA principle 2).
+-- TODO(claim): mera_is_layered_emergence — was theorem mera_is_layered_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

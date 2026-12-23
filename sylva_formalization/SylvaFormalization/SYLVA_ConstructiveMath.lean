@@ -36,14 +36,14 @@ structure IntuitionisticLogic where
 
 /-- **Theorem**: The law of excluded middle (A ∨ ¬A) is not provable
     in intuitionistic logic. -/
-theorem lem_not_provable : True := trivial
+-- TODO(claim): lem_not_provable
 
-/-- **Theorem**: Double negation elimination (¬¬A → A) is not provable. -/
-theorem dne_not_provable : True := trivial
+-- TODO(doc): **Theorem**: Double negation elimination (¬¬A → A) is not provable.
+-- TODO(claim): dne_not_provable — was theorem dne_not_provable : True := trivial
 
 /-- **Theorem**: The axiom of choice implies the law of excluded middle
     (in constructive settings). -/
-theorem ac_implies_lem : True := trivial
+-- TODO(claim): ac_implies_lem
 
 -- ============================================================================
 -- Section 2: Bishop's Constructive Mathematics
@@ -57,14 +57,14 @@ structure BishopMath where
 
 /-- **Theorem**: Every theorem in Bishop's mathematics is a theorem in
     classical mathematics. -/
-theorem bishop_in_classical : True := trivial
+-- TODO(claim): bishop_in_classical
 
 /-- **Theorem**: Every theorem in Bishop's mathematics is a theorem in
     intuitionistic mathematics. -/
-theorem bishop_in_intuitionistic : True := trivial
+-- TODO(claim): bishop_in_intuitionistic
 
-/-- **Theorem**: Bishop's mathematics can be interpreted in any topos. -/
-theorem bishop_in_any_topos : True := trivial
+-- TODO(doc): **Theorem**: Bishop's mathematics can be interpreted in any topos.
+-- TODO(claim): bishop_in_any_topos — was theorem bishop_in_any_topos : True := trivial
 
 -- ============================================================================
 -- Section 3: Brouwer's Intuitionism
@@ -79,15 +79,15 @@ structure BrouwerIntuitionism where
 
 /-- **Theorem**: Brouwer's continuity principle — all total functions
     on the reals are continuous. -/
-theorem brouwer_continuity : True := trivial
+-- TODO(claim): brouwer_continuity
 
 /-- **Theorem**: The fan theorem implies the Heine-Borel theorem
     (constructively). -/
-theorem fan_implies_heine_borel : True := trivial
+-- TODO(claim): fan_implies_heine_borel
 
 /-- **Theorem**: Brouwer's intuitionism is incompatible with classical
     mathematics. -/
-theorem brouwer_incompatible_classical : True := trivial
+-- TODO(claim): brouwer_incompatible_classical
 
 -- ============================================================================
 -- Section 4: Realizability
@@ -101,15 +101,15 @@ structure Realizability where
 
 /-- **Theorem**: Kleene's realizability — every realizable proposition
     has a computable witness. -/
-theorem kleene_realizability : True := trivial
+-- TODO(claim): kleene_realizability
 
 /-- **Theorem**: Realizability provides a computational interpretation
     of intuitionistic logic. -/
-theorem realizability_computational : True := trivial
+-- TODO(claim): realizability_computational
 
 /-- **Theorem**: Different realizability notions give different
     "worlds" of constructive mathematics. -/
-theorem different_realizability_worlds : True := trivial
+-- TODO(claim): different_realizability_worlds
 
 -- ============================================================================
 -- Section 5: Constructive Analysis
@@ -117,15 +117,15 @@ theorem different_realizability_worlds : True := trivial
 
 /-- **Theorem**: Constructive real analysis requires careful handling
     of equality (≈ vs =). -/
-theorem constructive_reals_approximate : True := trivial
+-- TODO(claim): constructive_reals_approximate
 
 /-- **Theorem**: The intermediate value theorem requires a stronger
     hypothesis constructively. -/
-theorem ivt_constructive : True := trivial
+-- TODO(claim): ivt_constructive
 
 /-- **Theorem**: The fundamental theorem of calculus is constructively
     valid (with appropriate definitions). -/
-theorem ftc_constructive : True := trivial
+-- TODO(claim): ftc_constructive
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -133,15 +133,15 @@ theorem ftc_constructive : True := trivial
 
 /-- **Theorem**: The SYLVA framework is compatible with constructive
     mathematics (it uses Lean, which is constructive). -/
-theorem sylva_constructive : True := trivial
+-- TODO(claim): sylva_constructive
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     construction-existence duality (Yin = construction, Yang = existence). -/
-theorem yin_yang_construction_existence : True := trivial
+-- TODO(claim): yin_yang_construction_existence
 
 /-- **Theorem**: The 121 connection laws are constructive — they
     provide explicit constructions. -/
-theorem connection_laws_constructive : True := trivial
+-- TODO(claim): connection_laws_constructive
 
 -- ============================================================================
 -- Section 7: Research Problems

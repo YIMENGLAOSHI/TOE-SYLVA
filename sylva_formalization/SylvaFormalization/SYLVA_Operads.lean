@@ -36,12 +36,12 @@ structure Operad where
   composition : Bool  -- ∘_i: P(m) × P(n) → P(m+n-1)
   symmetry : Bool  -- symmetric group action
 
-/-- **Theorem**: Operads generalize monoids (which are 1-ary operads). -/
-theorem operad_generalizes_monoid : True := trivial
+-- TODO(doc): **Theorem**: Operads generalize monoids (which are 1-ary operads).
+-- TODO(claim): operad_generalizes_monoid — was theorem operad_generalizes_monoid : True := trivial
 
 /-- **Theorem**: Non-symmetric operads don't have the symmetric group
     action. -/
-theorem nonsymmetric_operad : True := trivial
+-- TODO(claim): nonsymmetric_operad
 
 -- ============================================================================
 -- Section 2: Classical Operads
@@ -56,11 +56,11 @@ def commOperad : Operad := ⟨_, _, _, _⟩
 /-- **Lie operad (Lie)**: Describes Lie algebras. -/
 def lieOperad : Operad := ⟨_, _, _, _⟩
 
-/-- **Theorem**: The associative operad has one operation in each arity. -/
-theorem assoc_one_per_arity : True := trivial
+-- TODO(doc): **Theorem**: The associative operad has one operation in each arity.
+-- TODO(claim): assoc_one_per_arity — was theorem assoc_one_per_arity : True := trivial
 
-/-- **Theorem**: The Lie operad's operations are bracketings. -/
-theorem lie_bracketings : True := trivial
+-- TODO(doc): **Theorem**: The Lie operad's operations are bracketings.
+-- TODO(claim): lie_bracketings — was theorem lie_bracketings : True := trivial
 
 -- ============================================================================
 -- Section 3: Algebras over an Operad
@@ -73,14 +73,14 @@ structure OperadAlgebra (P : Operad) where
 
 /-- **Theorem**: Algebras over the associative operad are associative
     algebras. -/
-theorem assoc_algebras : True := trivial
+-- TODO(claim): assoc_algebras
 
-/-- **Theorem**: Algebras over the Lie operad are Lie algebras. -/
-theorem lie_algebras : True := trivial
+-- TODO(doc): **Theorem**: Algebras over the Lie operad are Lie algebras.
+-- TODO(claim): lie_algebras — was theorem lie_algebras : True := trivial
 
 /-- **Theorem**: Algebras over the commutative operad are commutative
     algebras. -/
-theorem comm_algebras : True := trivial
+-- TODO(claim): comm_algebras
 
 -- ============================================================================
 -- Section 4: Operad Morphisms
@@ -94,13 +94,13 @@ structure OperadMorphism (P Q : Operad) where
 
 /-- **Theorem**: Operad morphisms induce functors between categories
     of algebras. -/
-theorem morphism_induces_functor : True := trivial
+-- TODO(claim): morphism_induces_functor
 
-/-- **Theorem**: The morphism Comm → Assoc forgets commutativity. -/
-theorem comm_to_assoc_forgetful : True := trivial
+-- TODO(doc): **Theorem**: The morphism Comm → Assoc forgets commutativity.
+-- TODO(claim): comm_to_assoc_forgetful — was theorem comm_to_assoc_forgetful : True := trivial
 
-/-- **Theorem**: The morphism Lie → Assoc is the symmetrization. -/
-theorem lie_to_assoc_symmetrization : True := trivial
+-- TODO(doc): **Theorem**: The morphism Lie → Assoc is the symmetrization.
+-- TODO(claim): lie_to_assoc_symmetrization — was theorem lie_to_assoc_symmetrization : True := trivial
 
 -- ============================================================================
 -- Section 5: Little Disks Operads
@@ -112,15 +112,15 @@ def littleDisksOperad (n : ℕ) : Operad := ⟨_, _, _, _⟩
 
 /-- **Theorem**: The little 2-disks operad is equivalent to the
     braid group operad. -/
-theorem little_disks_braid : True := trivial
+-- TODO(claim): little_disks_braid
 
 /-- **Theorem**: Algebras over the little n-disks operad are
     n-fold loop spaces (May's recognition principle). -/
-theorem may_recognition : True := trivial
+-- TODO(claim): may_recognition
 
 /-- **Theorem**: The little n-disks operad is formal over the reals
     (for n ≥ 2). -/
-theorem little_disks_formal : True := trivial
+-- TODO(claim): little_disks_formal
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -128,15 +128,15 @@ theorem little_disks_formal : True := trivial
 
 /-- **Theorem**: The SYLVA connection laws are operad morphisms —
     they preserve the algebraic structure. -/
-theorem connection_laws_operad_morphisms : True := trivial
+-- TODO(claim): connection_laws_operad_morphisms
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     operad-algebra duality (operations vs spaces). -/
-theorem yin_yang_operad_algebra : True := trivial
+-- TODO(claim): yin_yang_operad_algebra
 
 /-- **Theorem**: The SYLVA hierarchy is an algebra over the
     "hierarchy operad." -/
-theorem sylva_hierarchy_algebra : True := trivial
+-- TODO(claim): sylva_hierarchy_algebra
 
 -- ============================================================================
 -- Section 7: Research Problems

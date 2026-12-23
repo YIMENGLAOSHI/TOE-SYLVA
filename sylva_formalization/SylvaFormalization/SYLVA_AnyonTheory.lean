@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Anyon Classification**: Anyons have fractional statistics. 
 
-/-- **Theorem**: Abelian anyons: phase under exchange. -/
-theorem abelian_anyons : True := trivial
+-- TODO(doc): **Theorem**: Abelian anyons: phase under exchange.
+-- TODO(claim): abelian_anyons — was theorem abelian_anyons : True := trivial
 
-/-- **Theorem**: Non-abelian anyons: matrix under exchange. -/
-theorem non_abelian_anyons : True := trivial
+-- TODO(doc): **Theorem**: Non-abelian anyons: matrix under exchange.
+-- TODO(claim): non_abelian_anyons — was theorem non_abelian_anyons : True := trivial
 
-/-- **Theorem**: Spin-statistics in 2D allows anyons. -/
-theorem spin_statistics_2d : True := trivial
+-- TODO(doc): **Theorem**: Spin-statistics in 2D allows anyons.
+-- TODO(claim): spin_statistics_2d — was theorem spin_statistics_2d : True := trivial
 
 -- ============================================================================
 -- Section 2: Braid Group Representations
@@ -40,14 +40,14 @@ theorem spin_statistics_2d : True := trivial
 
 --  **Braid Group Representations**: Anyons = braid group reps. 
 
-/-- **Theorem**: Braid group represents anyon exchange. -/
-theorem braid_anyon : True := trivial
+-- TODO(doc): **Theorem**: Braid group represents anyon exchange.
+-- TODO(claim): braid_anyon — was theorem braid_anyon : True := trivial
 
-/-- **Theorem**: Yang-Baxter equation for anyons. -/
-theorem yang_baxter_anyon : True := trivial
+-- TODO(doc): **Theorem**: Yang-Baxter equation for anyons.
+-- TODO(claim): yang_baxter_anyon — was theorem yang_baxter_anyon : True := trivial
 
-/-- **Theorem**: R-matrix for anyon braiding. -/
-theorem r_matrix_anyon : True := trivial
+-- TODO(doc): **Theorem**: R-matrix for anyon braiding.
+-- TODO(claim): r_matrix_anyon — was theorem r_matrix_anyon : True := trivial
 
 -- ============================================================================
 -- Section 3: Anyon Models
@@ -55,14 +55,14 @@ theorem r_matrix_anyon : True := trivial
 
 --  **Anyon Models**: Key anyon theories. 
 
-/-- **Theorem**: Ising anyon model. -/
-theorem ising_anyons : True := trivial
+-- TODO(doc): **Theorem**: Ising anyon model.
+-- TODO(claim): ising_anyons — was theorem ising_anyons : True := trivial
 
-/-- **Theorem**: Fibonacci anyon model. -/
-theorem fibonacci_anyons : True := trivial
+-- TODO(doc): **Theorem**: Fibonacci anyon model.
+-- TODO(claim): fibonacci_anyons — was theorem fibonacci_anyons : True := trivial
 
-/-- **Theorem**: Laughlin anyon model. -/
-theorem laughlin_anyons : True := trivial
+-- TODO(doc): **Theorem**: Laughlin anyon model.
+-- TODO(claim): laughlin_anyons — was theorem laughlin_anyons : True := trivial
 
 -- ============================================================================
 -- Section 4: Topological Quantum Field Theory
@@ -70,14 +70,14 @@ theorem laughlin_anyons : True := trivial
 
 --  **Topological Quantum Field Theory**: TQFT describes anyons. 
 
-/-- **Theorem**: Chern-Simons TQFT for anyons. -/
-theorem cs_anyon : True := trivial
+-- TODO(doc): **Theorem**: Chern-Simons TQFT for anyons.
+-- TODO(claim): cs_anyon — was theorem cs_anyon : True := trivial
 
-/-- **Theorem**: Modular tensor categories. -/
-theorem modular_tensor_category : True := trivial
+-- TODO(doc): **Theorem**: Modular tensor categories.
+-- TODO(claim): modular_tensor_category — was theorem modular_tensor_category : True := trivial
 
-/-- **Theorem**: Fusion rules and F-symbols. -/
-theorem fusion_rules : True := trivial
+-- TODO(doc): **Theorem**: Fusion rules and F-symbols.
+-- TODO(claim): fusion_rules — was theorem fusion_rules : True := trivial
 
 -- ============================================================================
 -- Section 5: Physical Realizations
@@ -85,14 +85,14 @@ theorem fusion_rules : True := trivial
 
 --  **Physical Realizations**: Where anyons live. 
 
-/-- **Theorem**: Anyons in fractional QHE. -/
-theorem fqhe_anyons : True := trivial
+-- TODO(doc): **Theorem**: Anyons in fractional QHE.
+-- TODO(claim): fqhe_anyons — was theorem fqhe_anyons : True := trivial
 
-/-- **Theorem**: Kitaev honeycomb model. -/
-theorem kitaev_honeycomb : True := trivial
+-- TODO(doc): **Theorem**: Kitaev honeycomb model.
+-- TODO(claim): kitaev_honeycomb — was theorem kitaev_honeycomb : True := trivial
 
-/-- **Theorem**: Majorana anyons. -/
-theorem majorana_anyons : True := trivial
+-- TODO(doc): **Theorem**: Majorana anyons.
+-- TODO(claim): majorana_anyons — was theorem majorana_anyons : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem majorana_anyons : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: Anyon statistics in SYLVA. -/
-theorem anyon_sylva_statistics : True := trivial
+-- TODO(doc): **Theorem**: Anyon statistics in SYLVA.
+-- TODO(claim): anyon_sylva_statistics — was theorem anyon_sylva_statistics : True := trivial
 
-/-- **Theorem**: Braid groups in SYLVA topology. -/
-theorem braid_sylva_topology : True := trivial
+-- TODO(doc): **Theorem**: Braid groups in SYLVA topology.
+-- TODO(claim): braid_sylva_topology — was theorem braid_sylva_topology : True := trivial
 
-/-- **Theorem**: Fusion as SYLVA algebra. -/
-theorem fusion_sylva_algebra : True := trivial
+-- TODO(doc): **Theorem**: Fusion as SYLVA algebra.
+-- TODO(claim): fusion_sylva_algebra — was theorem fusion_sylva_algebra : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Fractional statistics generalizes SYLVA duality. -/
-theorem anyon_fractional_sylva : True := trivial
+-- TODO(doc): **Theorem**: Fractional statistics generalizes SYLVA duality.
+-- TODO(claim): anyon_fractional_sylva — was theorem anyon_fractional_sylva : True := trivial
 
-/-- **Theorem**: Braid reps realize SYLVA topological algebra. -/
-theorem braid_representation_sylva : True := trivial
+-- TODO(doc): **Theorem**: Braid reps realize SYLVA topological algebra.
+-- TODO(claim): braid_representation_sylva — was theorem braid_representation_sylva : True := trivial
 
-/-- **Theorem**: Fusion categories embody SYLVA categorical structure. -/
-theorem fusion_category_sylva : True := trivial
+-- TODO(doc): **Theorem**: Fusion categories embody SYLVA categorical structure.
+-- TODO(claim): fusion_category_sylva — was theorem fusion_category_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

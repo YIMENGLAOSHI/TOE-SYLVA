@@ -38,15 +38,15 @@ structure CausalDAG where
 
 /-- **Theorem**: The Markov property — a node is independent of its
     non-descendants given its parents. -/
-theorem markov_property : True := trivial
+-- TODO(claim): markov_property
 
 /-- **Theorem**: The d-separation criterion determines conditional
     independence from the DAG. -/
-theorem d_separation : True := trivial
+-- TODO(claim): d_separation
 
 /-- **Theorem**: The causal Markov condition is the bridge between
     causation and probability. -/
-theorem causal_markov_bridge : True := trivial
+-- TODO(claim): causal_markov_bridge
 
 -- ============================================================================
 -- Section 2: Structural Causal Models
@@ -61,15 +61,15 @@ structure SCM where
 
 /-- **Theorem**: Interventions (do(X=x)) correspond to replacing
     structural equations. -/
-theorem intervention_replaces_equation : True := trivial
+-- TODO(claim): intervention_replaces_equation
 
 /-- **Theorem**: The post-intervention distribution differs from
     the observational distribution (causal effect). -/
-theorem causal_effect : True := trivial
+-- TODO(claim): causal_effect
 
 /-- **Theorem**: Confounding variables create spurious correlations
     that do-calculus can correct. -/
-theorem confounding_correction : True := trivial
+-- TODO(claim): confounding_correction
 
 -- ============================================================================
 -- Section 3: Do-Calculus
@@ -80,19 +80,19 @@ def doOperator (X : String) (x : String) : String := s!"do({X}={x})"
 
 /-- **Theorem**: The three rules of do-calculus are complete for
     identifying causal effects. -/
-theorem do_calculus_complete : True := trivial
+-- TODO(claim): do_calculus_complete
 
 /-- **Theorem**: Some causal effects are not identifiable (need
     additional assumptions). -/
-theorem non_identifiable_exists : True := trivial
+-- TODO(claim): non_identifiable_exists
 
 /-- **Theorem**: The back-door criterion identifies causal effects
     when a sufficient adjustment set exists. -/
-theorem back_door_criterion : True := trivial
+-- TODO(claim): back_door_criterion
 
 /-- **Theorem**: The front-door criterion identifies causal effects
     through a mediator. -/
-theorem front_door_criterion : True := trivial
+-- TODO(claim): front_door_criterion
 
 -- ============================================================================
 -- Section 4: Counterfactuals
@@ -107,15 +107,15 @@ structure Counterfactual where
 
 /-- **Theorem**: Counterfactuals require the "abduction-action-prediction"
     procedure. -/
-theorem counterfactual_procedure : True := trivial
+-- TODO(claim): counterfactual_procedure
 
 /-- **Theorem**: Counterfactuals are strictly stronger than
     interventional queries. -/
-theorem counterfactuals_stronger : True := trivial
+-- TODO(claim): counterfactuals_stronger
 
 /-- **Theorem**: The "ladder of causation": observation < intervention
     < counterfactual. -/
-theorem ladder_of_causation : True := trivial
+-- TODO(claim): ladder_of_causation
 
 -- ============================================================================
 -- Section 5: Causal Discovery
@@ -129,15 +129,15 @@ structure CausalDiscovery where
 
 /-- **Theorem**: Causal discovery is impossible without assumptions
     (faithfulness, causal sufficiency). -/
-theorem discovery_needs_assumptions : True := trivial
+-- TODO(claim): discovery_needs_assumptions
 
 /-- **Theorem**: The PC algorithm recovers the correct DAG up to
     Markov equivalence. -/
-theorem pc_algorithm : True := trivial
+-- TODO(claim): pc_algorithm
 
 /-- **Theorem**: Markov equivalent DAGs cannot be distinguished
     from observational data alone. -/
-theorem markov_equivalence : True := trivial
+-- TODO(claim): markov_equivalence
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -145,15 +145,15 @@ theorem markov_equivalence : True := trivial
 
 /-- **Theorem**: The SYLVA connection laws are CAUSAL, not merely
     correlational — they encode structural relationships. -/
-theorem connection_laws_causal : True := trivial
+-- TODO(claim): connection_laws_causal
 
 /-- **Theorem**: The SYLVA hierarchy is a causal DAG — higher
     layers cause lower layers (emergence). -/
-theorem hierarchy_is_causal_dag : True := trivial
+-- TODO(claim): hierarchy_is_causal_dag
 
 /-- **Theorem**: The Yin-Yang duality is a counterfactual —
     "what if the dual theory were the actual theory?" -/
-theorem yin_yang_counterfactual : True := trivial
+-- TODO(claim): yin_yang_counterfactual
 
 -- ============================================================================
 -- Section 7: Research Problems

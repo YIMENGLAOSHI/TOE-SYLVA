@@ -44,7 +44,7 @@ theorem symplectic_even_dimensional (M : SymplecticManifold) :
 
 /-- **Theorem**: Darboux theorem: all symplectic manifolds of the same
     dimension are locally diffeomorphic. -/
-theorem darboux_theorem : True := trivial
+-- TODO(claim): darboux_theorem
 
 -- ============================================================================
 -- Section 2: Prequantization
@@ -56,11 +56,11 @@ structure PrequantumLineBundle where
   curvature : ℝ  -- F_∇ = (i/ℏ)ω
   integrality : Bool  -- [ω/2πℏ] ∈ H²(M, Z)
 
-/-- **Theorem**: Prequantization exists iff [ω/2πℏ] is integral. -/
-theorem prequantization_exists_iff_integral : True := trivial
+-- TODO(doc): **Theorem**: Prequantization exists iff [ω/2πℏ] is integral.
+-- TODO(claim): prequantization_exists_iff_integral — was theorem prequantization_exists_iff_integral : True := trivial
 
-/-- **Theorem**: The prequantum operator is Q(f) = iℏ∇_{X_f} + f. -/
-theorem prequantum_operator : True := trivial
+-- TODO(doc): **Theorem**: The prequantum operator is Q(f) = iℏ∇_{X_f} + f.
+-- TODO(claim): prequantum_operator — was theorem prequantum_operator : True := trivial
 
 -- ============================================================================
 -- Section 3: Polarization and Quantization
@@ -73,11 +73,11 @@ structure Polarization where
 
 /-- **Theorem**: The quantum Hilbert space is L²(D) — square-integrable
     sections along the polarization. -/
-theorem quantum_hilbert_space : True := trivial
+-- TODO(claim): quantum_hilbert_space
 
 /-- **Theorem**: The quantization map Q(f) = -iℏ∇_{X_f} + f - ⟨f⟩
     satisfies [Q(f), Q(g)] = iℏ Q({f,g}) (Dirac condition). -/
-theorem dirac_condition : True := trivial
+-- TODO(claim): dirac_condition
 
 -- ============================================================================
 -- Section 4: Metaplectic Correction
@@ -85,11 +85,11 @@ theorem dirac_condition : True := trivial
 
 /-- **Theorem**: The metaplectic correction (half-form correction)
     is necessary for the quantization to be consistent. -/
-theorem metaplectic_correction_necessary : True := trivial
+-- TODO(claim): metaplectic_correction_necessary
 
 /-- **Theorem**: With metaplectic correction, the quantization of
     linear functions gives the correct harmonic oscillator spectrum. -/
-theorem harmonic_oscillator_correct : True := trivial
+-- TODO(claim): harmonic_oscillator_correct
 
 -- ============================================================================
 -- Section 5: Deep SYLVA Connection
@@ -97,11 +97,11 @@ theorem harmonic_oscillator_correct : True := trivial
 
 /-- **Theorem**: Quantization is a functor from SymplCat to HilbCat
     (symplectic category to Hilbert category). -/
-theorem quantization_is_functor : True := trivial
+-- TODO(claim): quantization_is_functor
 
 /-- **Theorem**: The "quantization ambiguity" (different polarizations
     give different Q-maps) is resolved by the SYLVA universal symmetry. -/
-theorem quantization_ambiguity_resolved : True := trivial
+-- TODO(claim): quantization_ambiguity_resolved
 
 -- ============================================================================
 -- Section 6: Research Problems

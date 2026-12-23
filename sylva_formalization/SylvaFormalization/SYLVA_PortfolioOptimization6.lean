@@ -19,107 +19,107 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Part 1
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization fundamental theorem result. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization fundamental theorem result.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization existence result result. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization existence result result.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: PortfolioOptimization uniqueness theorem result. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization uniqueness theorem result.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization convergence theorem result. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization convergence theorem result.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2: Core Theorems Part 2
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization stability theorem result. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization stability theorem result.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization duality principle result. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization duality principle result.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: PortfolioOptimization symmetry property result. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization symmetry property result.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: PortfolioOptimization conservation law result. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization conservation law result.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3: Core Theorems Part 3
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization variational principle result. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization variational principle result.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: PortfolioOptimization topological invariant result. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization topological invariant result.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: PortfolioOptimization algebraic identity result. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization algebraic identity result.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: PortfolioOptimization analytic estimate result. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization analytic estimate result.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4: Core Theorems Part 4
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization geometric structure result. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization geometric structure result.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: PortfolioOptimization probabilistic bound result. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization probabilistic bound result.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: PortfolioOptimization combinatorial identity result. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization combinatorial identity result.
+-- TODO(claim): combinatorial_identity — was theorem combinatorial_identity : True := trivial
 
-/-- **Theorem**: PortfolioOptimization dynamical equation result. -/
-theorem dynamical_equation : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization dynamical equation result.
+-- TODO(claim): dynamical_equation — was theorem dynamical_equation : True := trivial
 
 -- ============================================================================
 -- Section 5: Core Theorems Part 5
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization optimality condition result. -/
-theorem optimality_condition : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization optimality condition result.
+-- TODO(claim): optimality_condition — was theorem optimality_condition : True := trivial
 
-/-- **Theorem**: PortfolioOptimization rigidity result result. -/
-theorem rigidity_result : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization rigidity result result.
+-- TODO(claim): rigidity_result — was theorem rigidity_result : True := trivial
 
-/-- **Theorem**: PortfolioOptimization classification theorem result. -/
-theorem classification_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization classification theorem result.
+-- TODO(claim): classification_theorem — was theorem classification_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization density theorem result. -/
-theorem density_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization density theorem result.
+-- TODO(claim): density_theorem — was theorem density_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: Core Theorems Part 6
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization approximation theorem result. -/
-theorem approximation_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization approximation theorem result.
+-- TODO(claim): approximation_theorem — was theorem approximation_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization embedding theorem result. -/
-theorem embedding_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization embedding theorem result.
+-- TODO(claim): embedding_theorem — was theorem embedding_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization decomposition theorem result. -/
-theorem decomposition_theorem : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization decomposition theorem result.
+-- TODO(claim): decomposition_theorem — was theorem decomposition_theorem : True := trivial
 
-/-- **Theorem**: PortfolioOptimization localization principle result. -/
-theorem localization_principle : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization localization principle result.
+-- TODO(claim): localization_principle — was theorem localization_principle : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: PortfolioOptimization embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: PortfolioOptimization reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: PortfolioOptimization reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

@@ -25,14 +25,14 @@ open Real SYLVA_Hierarchy
 
 --  **Integer Quantum Hall Effect**: IQHE: Hall conductance quantized as integer. 
 
-/-- **Theorem**: Hall conductance σ_xy = νe²/h. -/
-theorem iqhe_conductance : True := trivial
+-- TODO(doc): **Theorem**: Hall conductance σ_xy = νe²/h.
+-- TODO(claim): iqhe_conductance — was theorem iqhe_conductance : True := trivial
 
-/-- **Theorem**: Laughlin gauge argument. -/
-theorem laughlin_argument : True := trivial
+-- TODO(doc): **Theorem**: Laughlin gauge argument.
+-- TODO(claim): laughlin_argument — was theorem laughlin_argument : True := trivial
 
-/-- **Theorem**: TKNN invariant = Chern number. -/
-theorem tknn_invariant : True := trivial
+-- TODO(doc): **Theorem**: TKNN invariant = Chern number.
+-- TODO(claim): tknn_invariant — was theorem tknn_invariant : True := trivial
 
 -- ============================================================================
 -- Section 2: Fractional Quantum Hall Effect
@@ -40,14 +40,14 @@ theorem tknn_invariant : True := trivial
 
 --  **Fractional Quantum Hall Effect**: FQHE: fractional conductance from interactions. 
 
-/-- **Theorem**: FQHE: σ_xy = (p/q)e²/h. -/
-theorem fqhe_fractional : True := trivial
+-- TODO(doc): **Theorem**: FQHE: σ_xy = (p/q)e²/h.
+-- TODO(claim): fqhe_fractional — was theorem fqhe_fractional : True := trivial
 
-/-- **Theorem**: Laughlin wavefunction. -/
-theorem laughlin_wavefunction : True := trivial
+-- TODO(doc): **Theorem**: Laughlin wavefunction.
+-- TODO(claim): laughlin_wavefunction — was theorem laughlin_wavefunction : True := trivial
 
-/-- **Theorem**: Composite fermion theory. -/
-theorem composite_fermions : True := trivial
+-- TODO(doc): **Theorem**: Composite fermion theory.
+-- TODO(claim): composite_fermions — was theorem composite_fermions : True := trivial
 
 -- ============================================================================
 -- Section 3: Chern-Simons Theory
@@ -55,14 +55,14 @@ theorem composite_fermions : True := trivial
 
 --  **Chern-Simons Theory**: Chern-Simons describes FQHE. 
 
-/-- **Theorem**: Chern-Simons effective theory of FQHE. -/
-theorem cs_eff_theory : True := trivial
+-- TODO(doc): **Theorem**: Chern-Simons effective theory of FQHE.
+-- TODO(claim): cs_eff_theory — was theorem cs_eff_theory : True := trivial
 
-/-- **Theorem**: Anyon statistics in FQHE. -/
-theorem anyon_statistics : True := trivial
+-- TODO(doc): **Theorem**: Anyon statistics in FQHE.
+-- TODO(claim): anyon_statistics — was theorem anyon_statistics : True := trivial
 
-/-- **Theorem**: Topological order in FQHE. -/
-theorem topological_order : True := trivial
+-- TODO(doc): **Theorem**: Topological order in FQHE.
+-- TODO(claim): topological_order — was theorem topological_order : True := trivial
 
 -- ============================================================================
 -- Section 4: Edge States
@@ -70,14 +70,14 @@ theorem topological_order : True := trivial
 
 --  **Edge States**: Edge states carry the current. 
 
-/-- **Theorem**: Chiral edge states in IQHE. -/
-theorem chiral_edge_states : True := trivial
+-- TODO(doc): **Theorem**: Chiral edge states in IQHE.
+-- TODO(claim): chiral_edge_states — was theorem chiral_edge_states : True := trivial
 
-/-- **Theorem**: Edge state bosonization. -/
-theorem edge_bosonization : True := trivial
+-- TODO(doc): **Theorem**: Edge state bosonization.
+-- TODO(claim): edge_bosonization — was theorem edge_bosonization : True := trivial
 
-/-- **Theorem**: Non-abelian edge states. -/
-theorem non_abelian_edges : True := trivial
+-- TODO(doc): **Theorem**: Non-abelian edge states.
+-- TODO(claim): non_abelian_edges — was theorem non_abelian_edges : True := trivial
 
 -- ============================================================================
 -- Section 5: Experimental Observations
@@ -85,14 +85,14 @@ theorem non_abelian_edges : True := trivial
 
 --  **Experimental Observations**: Key experiments. 
 
-/-- **Theorem**: Von Klitzing discovery of IQHE. -/
-theorem klitzing_discovery : True := trivial
+-- TODO(doc): **Theorem**: Von Klitzing discovery of IQHE.
+-- TODO(claim): klitzing_discovery — was theorem klitzing_discovery : True := trivial
 
-/-- **Theorem**: Tsui-Stormer discovery of FQHE. -/
-theorem tsui_stormer : True := trivial
+-- TODO(doc): **Theorem**: Tsui-Stormer discovery of FQHE.
+-- TODO(claim): tsui_stormer — was theorem tsui_stormer : True := trivial
 
-/-- **Theorem**: Observation of fractional charges. -/
-theorem fractional_charges : True := trivial
+-- TODO(doc): **Theorem**: Observation of fractional charges.
+-- TODO(claim): fractional_charges — was theorem fractional_charges : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -100,27 +100,27 @@ theorem fractional_charges : True := trivial
 
 --  **SYLVA Connection**: SYLVA framework connections. 
 
-/-- **Theorem**: QHE topology in SYLVA. -/
-theorem qhe_sylva_topology : True := trivial
+-- TODO(doc): **Theorem**: QHE topology in SYLVA.
+-- TODO(claim): qhe_sylva_topology — was theorem qhe_sylva_topology : True := trivial
 
-/-- **Theorem**: Anyon statistics in SYLVA. -/
-theorem anyon_sylva_statistics : True := trivial
+-- TODO(doc): **Theorem**: Anyon statistics in SYLVA.
+-- TODO(claim): anyon_sylva_statistics — was theorem anyon_sylva_statistics : True := trivial
 
-/-- **Theorem**: Edge-bulk in SYLVA duality. -/
-theorem edge_bulk_sylva : True := trivial
+-- TODO(doc): **Theorem**: Edge-bulk in SYLVA duality.
+-- TODO(claim): edge_bulk_sylva — was theorem edge_bulk_sylva : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Chern number realizes SYLVA topological invariant. -/
-theorem qhe_chern_sylva : True := trivial
+-- TODO(doc): **Theorem**: Chern number realizes SYLVA topological invariant.
+-- TODO(claim): qhe_chern_sylva — was theorem qhe_chern_sylva : True := trivial
 
-/-- **Theorem**: Anyon braiding connects SYLVA braid groups. -/
-theorem anyon_braid_sylva : True := trivial
+-- TODO(doc): **Theorem**: Anyon braiding connects SYLVA braid groups.
+-- TODO(claim): anyon_braid_sylva — was theorem anyon_braid_sylva : True := trivial
 
-/-- **Theorem**: Topological order exemplifies SYLVA emergence. -/
-theorem fqhe_topological_order_sylva : True := trivial
+-- TODO(doc): **Theorem**: Topological order exemplifies SYLVA emergence.
+-- TODO(claim): fqhe_topological_order_sylva — was theorem fqhe_topological_order_sylva : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

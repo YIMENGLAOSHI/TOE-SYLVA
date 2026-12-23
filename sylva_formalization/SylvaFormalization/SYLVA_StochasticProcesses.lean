@@ -36,15 +36,15 @@ structure BrownianMotion where
   gaussianIncrements : Bool  -- W(t) - W(s) ~ N(0, t-s)
   continuousPaths : Bool  -- t ↦ W(t) is continuous
 
-/-- **Theorem**: Brownian motion exists (Wiener's theorem). -/
-theorem brownian_exists : True := trivial
+-- TODO(doc): **Theorem**: Brownian motion exists (Wiener's theorem).
+-- TODO(claim): brownian_exists — was theorem brownian_exists : True := trivial
 
 /-- **Theorem**: Brownian paths are almost surely nowhere
     differentiable. -/
-theorem brownian_nowhere_differentiable : True := trivial
+-- TODO(claim): brownian_nowhere_differentiable
 
-/-- **Theorem**: The quadratic variation of Brownian motion is t. -/
-theorem brownian_quadratic_variation : True := trivial
+-- TODO(doc): **Theorem**: The quadratic variation of Brownian motion is t.
+-- TODO(claim): brownian_quadratic_variation — was theorem brownian_quadratic_variation : True := trivial
 
 -- ============================================================================
 -- Section 2: Martingales
@@ -57,16 +57,16 @@ structure Martingale where
   filtration : ℝ → Type  -- F(t)
   martingaleProperty : Bool  -- E[M(t)|F(s)] = M(s)
 
-/-- **Theorem**: Brownian motion is a martingale. -/
-theorem brownian_martingale : True := trivial
+-- TODO(doc): **Theorem**: Brownian motion is a martingale.
+-- TODO(claim): brownian_martingale — was theorem brownian_martingale : True := trivial
 
 /-- **Theorem**: The optional stopping theorem — for a bounded
     stopping time τ, E[M(τ)] = E[M(0)]. -/
-theorem optional_stopping : True := trivial
+-- TODO(claim): optional_stopping
 
 /-- **Theorem**: The martingale convergence theorem — a bounded
     martingale converges almost surely. -/
-theorem martingale_convergence : True := trivial
+-- TODO(claim): martingale_convergence
 
 -- ============================================================================
 -- Section 3: Stochastic Differential Equations
@@ -80,28 +80,28 @@ structure SDE where
 
 /-- **Theorem**: SDEs have unique strong solutions (under Lipschitz
     conditions). -/
-theorem sde_unique_strong : True := trivial
+-- TODO(claim): sde_unique_strong
 
-/-- **Theorem**: Itô's lemma — for f(X(t)), d f = f' dX + (1/2) f'' d⟨X⟩. -/
-theorem ito_lemma : True := trivial
+-- TODO(doc): **Theorem**: Itô's lemma — for f(X(t)), d f = f' dX + (1/2) f'' d⟨X⟩.
+-- TODO(claim): ito_lemma — was theorem ito_lemma : True := trivial
 
 /-- **Theorem**: The Itô and Stratonovich integrals differ by a
     drift correction. -/
-theorem ito_stratonovich_difference : True := trivial
+-- TODO(claim): ito_stratonovich_difference
 
 -- ============================================================================
 -- Section 4: Stochastic Calculus
 -- ============================================================================
 
-/-- **Theorem**: The Itô isometry — E[(∫f dW)²] = E[∫f² dt]. -/
-theorem ito_isometry : True := trivial
+-- TODO(doc): **Theorem**: The Itô isometry — E[(∫f dW)²] = E[∫f² dt].
+-- TODO(claim): ito_isometry — was theorem ito_isometry : True := trivial
 
 /-- **Theorem**: Girsanov's theorem — change of measure changes
     drift. -/
-theorem girsanov_theorem : True := trivial
+-- TODO(claim): girsanov_theorem
 
-/-- **Theorem**: The Feynman-Kac formula connects SDEs to PDEs. -/
-theorem feynman_kac : True := trivial
+-- TODO(doc): **Theorem**: The Feynman-Kac formula connects SDEs to PDEs.
+-- TODO(claim): feynman_kac — was theorem feynman_kac : True := trivial
 
 -- ============================================================================
 -- Section 5: Lévy Processes
@@ -117,14 +117,14 @@ structure LevyProcess where
 
 /-- **Theorem**: The Lévy-Khintchine formula characterizes Lévy
     processes. -/
-theorem levy_khintchine : True := trivial
+-- TODO(claim): levy_khintchine
 
 /-- **Theorem**: Lévy processes include Brownian motion, Poisson
     processes, and stable processes. -/
-theorem levy_examples : True := trivial
+-- TODO(claim): levy_examples
 
-/-- **Theorem**: Stable processes have power-law tails. -/
-theorem stable_power_law : True := trivial
+-- TODO(doc): **Theorem**: Stable processes have power-law tails.
+-- TODO(claim): stable_power_law — was theorem stable_power_law : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -132,15 +132,15 @@ theorem stable_power_law : True := trivial
 
 /-- **Theorem**: Stochastic processes are the SYLVA dynamics principle
     made random — the future is probabilistic. -/
-theorem stochastic_is_dynamics : True := trivial
+-- TODO(claim): stochastic_is_dynamics
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     drift-diffusion duality (deterministic vs random). -/
-theorem yin_yang_drift_diffusion : True := trivial
+-- TODO(claim): yin_yang_drift_diffusion
 
 /-- **Theorem**: The 121 connection laws are stochastic — they
     describe probabilistic relationships. -/
-theorem connection_laws_stochastic : True := trivial
+-- TODO(claim): connection_laws_stochastic
 
 -- ============================================================================
 -- Section 7: Research Problems

@@ -43,11 +43,11 @@ structure Interpretation where
 
 /-- **Theorem**: Every mathematical structure in physics requires
     an interpretation to be physically meaningful. -/
-theorem interpretation_required : True := trivial
+-- TODO(claim): interpretation_required
 
 /-- **Theorem**: The same mathematical structure can have multiple
     interpretations (underdetermination of interpretation). -/
-theorem multiple_interpretations_possible : True := trivial
+-- TODO(claim): multiple_interpretations_possible
 
 -- ============================================================================
 -- Section 2: The Three Levels of Meaning
@@ -60,12 +60,12 @@ inductive MeaningLevel
   | semantic  -- physical interpretation
   | operational  -- experimental procedure
 
-/-- **Theorem**: A complete physical theory needs all three levels. -/
-theorem all_three_levels_needed : True := trivial
+-- TODO(doc): **Theorem**: A complete physical theory needs all three levels.
+-- TODO(claim): all_three_levels_needed — was theorem all_three_levels_needed : True := trivial
 
 /-- **Theorem**: SYLVA is strong on formal, weaker on semantic,
     weakest on operational. -/
-theorem sylva_level_strengths : True := trivial
+-- TODO(claim): sylva_level_strengths
 
 -- ============================================================================
 -- Section 3: SYLVA Structure Interpretations
@@ -75,19 +75,19 @@ theorem sylva_level_strengths : True := trivial
     - Formal: adjoint functors / duality
     - Semantic: potential ↔ actual
     - Operational: unmeasured ↔ measured -/
-theorem yin_yang_three_levels : True := trivial
+-- TODO(claim): yin_yang_three_levels
 
 /-- **Theorem**: The SYLVA connection laws mean:
     - Formal: functors between categories
     - Semantic: structural isomorphisms between domains
     - Operational: methods transferable between fields -/
-theorem connection_laws_three_levels : True := trivial
+-- TODO(claim): connection_laws_three_levels
 
 /-- **Theorem**: The SYLVA universal symmetry means:
     - Formal: group of all symmetries
     - Semantic: deepest invariance
     - Operational: conservation laws -/
-theorem universal_symmetry_three_levels : True := trivial
+-- TODO(claim): universal_symmetry_three_levels
 
 -- ============================================================================
 -- Section 4: The Problem of Uninterpreted Mathematics
@@ -101,25 +101,25 @@ structure UninterpretedStructure where
 
 /-- **Theorem**: SYLVA has some uninterpreted structures (e.g.,
     the 15-constant algebra GF(3)⊗Λ⁵ lacks clear physical meaning). -/
-theorem sylva_has_uninterpreted : True := trivial
+-- TODO(claim): sylva_has_uninterpreted
 
-/-- **Theorem**: Uninterpreted structures are not wrong, but incomplete. -/
-theorem uninterpreted_is_incomplete : True := trivial
+-- TODO(doc): **Theorem**: Uninterpreted structures are not wrong, but incomplete.
+-- TODO(claim): uninterpreted_is_incomplete — was theorem uninterpreted_is_incomplete : True := trivial
 
 -- ============================================================================
 -- Section 5: The Map-Territory Distinction
 -- ============================================================================
 
-/-- **Map-territory**: The mathematics (map) is not the physics (territory). -/
-theorem map_not_territory : True := trivial
+-- TODO(doc): **Map-territory**: The mathematics (map) is not the physics (territory).
+-- TODO(claim): map_not_territory — was theorem map_not_territory : True := trivial
 
 /-- **Theorem**: Confusing map for territory is the cardinal sin of
     mathematical physics. -/
-theorem confusing_map_territory_sin : True := trivial
+-- TODO(claim): confusing_map_territory_sin
 
 /-- **Theorem**: SYLVA must always distinguish the mathematical model
     from the physical reality it describes. -/
-theorem sylva_must_distinguish : True := trivial
+-- TODO(claim): sylva_must_distinguish
 
 -- ============================================================================
 -- Section 6: Interpretive Frameworks
@@ -133,12 +133,12 @@ inductive InterpretiveFramework
   | operationalist  -- structures are measurement procedures
   | structuralist  -- structures are relations
 
-/-- **Theorem**: SYLVA is compatible with multiple interpretive frameworks. -/
-theorem sylva_multiple_frameworks_compatible : True := trivial
+-- TODO(doc): **Theorem**: SYLVA is compatible with multiple interpretive frameworks.
+-- TODO(claim): sylva_multiple_frameworks_compatible — was theorem sylva_multiple_frameworks_compatible : True := trivial
 
 /-- **Theorem**: The choice of interpretive framework is philosophical,
     not scientific. -/
-theorem framework_choice_philosophical : True := trivial
+-- TODO(claim): framework_choice_philosophical
 
 -- ============================================================================
 -- Section 7: The Hard Problem of Physical Meaning
@@ -146,15 +146,15 @@ theorem framework_choice_philosophical : True := trivial
 
 /-- **Hard problem**: Why do mathematical structures have physical
     meaning at all? (Analogue of the hard problem of consciousness.) -/
-theorem hard_problem_physical_meaning : True := trivial
+-- TODO(claim): hard_problem_physical_meaning
 
 /-- **Theorem**: The unreasonable effectiveness of mathematics (Wigner)
     is the hard problem restated. -/
-theorem wigner_unreasonable_effectiveness : True := trivial
+-- TODO(claim): wigner_unreasonable_effectiveness
 
 /-- **Theorem**: SYLVA does not solve the hard problem, but provides
     a framework for it (connection laws = the "bridge"). -/
-theorem sylva_framework_not_solution : True := trivial
+-- TODO(claim): sylva_framework_not_solution
 
 -- ============================================================================
 -- Section 8: Research Problems

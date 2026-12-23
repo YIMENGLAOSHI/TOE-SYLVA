@@ -21,11 +21,11 @@ namespace Sylva.QuantumErrorCorrection
 
 --  Quantum errors include bit-flip (X), phase-flip (Z), and combined (Y) errors. Unlike classical errors, quantum errors are continuous. The SYLVA resilience principle addresses quantum error types. 
 
-/-- **Theorem**: Quantum errors decompose into Pauli X, Y, Z errors. -/
-theorem quantum_error_types : True := trivial
+-- TODO(doc): **Theorem**: Quantum errors decompose into Pauli X, Y, Z errors.
+-- TODO(claim): quantum_error_types — was theorem quantum_error_types : True := trivial
 
-/-- **Theorem**: No-cloning theorem necessitates error correction. -/
-theorem no_cloning_prohibits_copying : True := trivial
+-- TODO(doc): **Theorem**: No-cloning theorem necessitates error correction.
+-- TODO(claim): no_cloning_prohibits_copying — was theorem no_cloning_prohibits_copying : True := trivial
 
 -- ============================================================================
 -- Section 2: Stabilizer Codes
@@ -33,11 +33,11 @@ theorem no_cloning_prohibits_copying : True := trivial
 
 --  Stabilizer codes encode quantum information in the simultaneous eigenspace of commuting Pauli operators. The SYLVA symmetry principle underlies stabilizer code structure. 
 
-/-- **Theorem**: Shor's 9-qubit code corrects arbitrary single-qubit errors. -/
-theorem shor_code_corrects_errors : True := trivial
+-- TODO(doc): **Theorem**: Shor's 9-qubit code corrects arbitrary single-qubit errors.
+-- TODO(claim): shor_code_corrects_errors — was theorem shor_code_corrects_errors : True := trivial
 
-/-- **Theorem**: Stabilizer groups consist of commuting Pauli operators. -/
-theorem stabilizer_commuting_pauli : True := trivial
+-- TODO(doc): **Theorem**: Stabilizer groups consist of commuting Pauli operators.
+-- TODO(claim): stabilizer_commuting_pauli — was theorem stabilizer_commuting_pauli : True := trivial
 
 -- ============================================================================
 -- Section 3: Surface Codes
@@ -45,11 +45,11 @@ theorem stabilizer_commuting_pauli : True := trivial
 
 --  Surface codes encode quantum information in topological properties of 2D lattices. They achieve high error thresholds. The SYLVA space principle manifests as topological protection. 
 
-/-- **Theorem**: Surface codes use topological properties for protection. -/
-theorem surface_code_topological : True := trivial
+-- TODO(doc): **Theorem**: Surface codes use topological properties for protection.
+-- TODO(claim): surface_code_topological — was theorem surface_code_topological : True := trivial
 
-/-- **Theorem**: Below threshold, reliable quantum computation is possible. -/
-theorem threshold_theorem : True := trivial
+-- TODO(doc): **Theorem**: Below threshold, reliable quantum computation is possible.
+-- TODO(claim): threshold_theorem — was theorem threshold_theorem : True := trivial
 
 -- ============================================================================
 -- Section 4: Fault-Tolerant Computation
@@ -57,11 +57,11 @@ theorem threshold_theorem : True := trivial
 
 --  Fault-tolerant quantum computation performs reliable operations on encoded qubits. The threshold theorem guarantees scalable quantum computation. The SYLVA resilience principle enables fault tolerance. 
 
-/-- **Theorem**: Syndrome measurements identify errors without collapsing data. -/
-theorem syndrome_identifies_error : True := trivial
+-- TODO(doc): **Theorem**: Syndrome measurements identify errors without collapsing data.
+-- TODO(claim): syndrome_identifies_error — was theorem syndrome_identifies_error : True := trivial
 
-/-- **Theorem**: Minimum-weight decoding is NP-hard in general. -/
-theorem minimum_weight_decoding : True := trivial
+-- TODO(doc): **Theorem**: Minimum-weight decoding is NP-hard in general.
+-- TODO(claim): minimum_weight_decoding — was theorem minimum_weight_decoding : True := trivial
 
 -- ============================================================================
 -- Section 5: Error Syndromes
@@ -69,11 +69,11 @@ theorem minimum_weight_decoding : True := trivial
 
 --  Error syndromes are measurement outcomes that identify errors without disturbing the encoded information. The SYLVA observation principle governs syndrome measurement. 
 
-/-- **Theorem**: Color codes are dual to surface codes on trivalent lattices. -/
-theorem color_codes_dual : True := trivial
+-- TODO(doc): **Theorem**: Color codes are dual to surface codes on trivalent lattices.
+-- TODO(claim): color_codes_dual — was theorem color_codes_dual : True := trivial
 
-/-- **Theorem**: Topological codes exhibit topological order. -/
-theorem topological_order : True := trivial
+-- TODO(doc): **Theorem**: Topological codes exhibit topological order.
+-- TODO(claim): topological_order — was theorem topological_order : True := trivial
 
 -- ============================================================================
 -- Section 6: Decoding Algorithms
@@ -81,11 +81,11 @@ theorem topological_order : True := trivial
 
 --  Decoding algorithms infer errors from syndromes. Minimum-weight matching and belief propagation are common decoders. The SYLVA information principle guides efficient decoding. 
 
-/-- **Theorem**: Surface codes support anyonic excitations. -/
-theorem anyonic_excitations : True := trivial
+-- TODO(doc): **Theorem**: Surface codes support anyonic excitations.
+-- TODO(claim): anyonic_excitations — was theorem anyonic_excitations : True := trivial
 
-/-- **Theorem**: Code distance determines error-correcting capability. -/
-theorem code_distance_parameter : True := trivial
+-- TODO(doc): **Theorem**: Code distance determines error-correcting capability.
+-- TODO(claim): code_distance_parameter — was theorem code_distance_parameter : True := trivial
 
 -- ============================================================================
 -- Section 7: Topological Protection
@@ -93,11 +93,11 @@ theorem code_distance_parameter : True := trivial
 
 --  Topological quantum codes protect information through topological properties immune to local perturbations. The SYLVA space principle provides topological protection. 
 
-/-- **Theorem**: Knill-Laflamme conditions characterize quantum error correction. -/
-theorem knill_laflamme_conditions : True := trivial
+-- TODO(doc): **Theorem**: Knill-Laflamme conditions characterize quantum error correction.
+-- TODO(claim): knill_laflamme_conditions — was theorem knill_laflamme_conditions : True := trivial
 
-/-- **Theorem**: Logical error rates are exponentially suppressed below threshold. -/
-theorem logical_error_rate_suppressed : True := trivial
+-- TODO(doc): **Theorem**: Logical error rates are exponentially suppressed below threshold.
+-- TODO(claim): logical_error_rate_suppressed — was theorem logical_error_rate_suppressed : True := trivial
 
 -- ============================================================================
 -- Section 8: Code Thresholds
@@ -105,21 +105,21 @@ theorem logical_error_rate_suppressed : True := trivial
 
 --  Error thresholds determine the maximum error rate for reliable computation. Surface codes have thresholds around 1%. The SYLVA resilience principle quantifies code thresholds. 
 
-/-- **Theorem**: Fault-tolerant gates can be implemented on encoded qubits. -/
-theorem fault_tolerant_gates : True := trivial
+-- TODO(doc): **Theorem**: Fault-tolerant gates can be implemented on encoded qubits.
+-- TODO(claim): fault_tolerant_gates — was theorem fault_tolerant_gates : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Quantum error correction is the quantum apex of the SYLVA resilience principle. -/
-theorem error_correction_is_sylva_resilience : True := trivial
+-- TODO(doc): **Theorem**: Quantum error correction is the quantum apex of the SYLVA resilience principle.
+-- TODO(claim): error_correction_is_sylva_resilience — was theorem error_correction_is_sylva_resilience : True := trivial
 
-/-- **Theorem**: Stabilizer codes exploit the SYLVA symmetry principle for protection. -/
-theorem stabilizer_is_sylva_symmetry : True := trivial
+-- TODO(doc): **Theorem**: Stabilizer codes exploit the SYLVA symmetry principle for protection.
+-- TODO(claim): stabilizer_is_sylva_symmetry — was theorem stabilizer_is_sylva_symmetry : True := trivial
 
-/-- **Theorem**: Topological codes embody the SYLVA space principle in their protection mechanism. -/
-theorem topological_code_is_sylva_space : True := trivial
+-- TODO(doc): **Theorem**: Topological codes embody the SYLVA space principle in their protection mechanism.
+-- TODO(claim): topological_code_is_sylva_space — was theorem topological_code_is_sylva_space : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

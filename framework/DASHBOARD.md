@@ -1,20 +1,20 @@
 # DASHBOARD — 真实证明率 (机器复算)
 
-> 由 `scripts/proof_rate.py` 生成 · 日期 2026-12-03 · 口径: DEVELOPMENT_DIRECTIONS §5.1
+> 由 `scripts/proof_rate.py` 生成 · 日期 2026-12-23 · 口径: DEVELOPMENT_DIRECTIONS §5.1
 > 定义: 真实证明率 = 零公理·零postulate·非平凡 的独立推导定理 ÷ 声称定理总数。人工/批量分开, 不合并。
 
 ## 人工策划核心 (non-Proven, `sylva_formalization/SylvaFormalization/`)
 
 | 指标 | 数值 |
 |---|---:|
-| curated .lean 文件数 | 22,311 |
-| theorem/lemma 总数 | 547,189 |
-| 证明为 trivial/rfl | 544,628 (99.53%) |
+| curated .lean 文件数 | 22,310 |
+| theorem/lemma 总数 | 547,282 |
+| 证明为 trivial/rfl | 544,631 (99.52%) |
 | 含 sorry/admit | 98 |
-| 非平凡独立推导 | 2,463 |
-| **真实证明率** | **0.4501%** |
+| 非平凡独立推导 | 2,553 |
+| **真实证明率** | **0.4665%** |
 | 声明 axiom 数 | 194 |
-| 声明 postulate 数 | 12 |
+| 声明 postulate 数 | 18 |
 | 跨文件重复 axiom 名 | 22 |
 
 ## 批量模块 (SYLVA_Proven*)

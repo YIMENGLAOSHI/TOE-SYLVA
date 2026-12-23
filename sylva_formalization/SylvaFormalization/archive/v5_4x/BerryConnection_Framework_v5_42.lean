@@ -1281,9 +1281,7 @@ theorem BerryCurvature_explicit_formula
        • γ' = γ（Berry相位在单值规范变换下不变）
     
     5. **主丛解释**: Berry联络是布里渊区上U(1)主丛的Ehresmann联络 -/
-theorem BerryConnection_framework_summary :
-  True := by
-  trivial
+-- TODO(claim): BerryConnection_framework_summary
 
 end BerryConnectionFramework
 

@@ -21,53 +21,53 @@ open Real SYLVA_Hierarchy
 -- Section 1: Foundations
 -- ============================================================================
 
-/-- **Theorem**: Foundation theorem 1: core property of AdS/CFT III. -/
-theorem foundation_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 1: core property of AdS/CFT III.
+-- TODO(claim): foundation_theorem_1 — was -- TODO(claim): foundation_theorem_1
 
-/-- **Theorem**: Foundation theorem 2: core property of AdS/CFT III. -/
-theorem foundation_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 2: core property of AdS/CFT III.
+-- TODO(claim): foundation_theorem_2 — was -- TODO(claim): foundation_theorem_2
 
-/-- **Theorem**: Foundation theorem 3: core property of AdS/CFT III. -/
-theorem foundation_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Foundation theorem 3: core property of AdS/CFT III.
+-- TODO(claim): foundation_theorem_3 — was -- TODO(claim): foundation_theorem_3
 
 -- ============================================================================
 -- Section 2: Core Structures
 -- ============================================================================
 
-/-- **Theorem**: Core structure 1: key construction in AdS/CFT III. -/
-theorem core_structure_1 : True := trivial
+-- TODO(doc): **Theorem**: Core structure 1: key construction in AdS/CFT III.
+-- TODO(claim): core_structure_1 — was -- TODO(claim): core_structure_1
 
-/-- **Theorem**: Core structure 2: key construction in AdS/CFT III. -/
-theorem core_structure_2 : True := trivial
+-- TODO(doc): **Theorem**: Core structure 2: key construction in AdS/CFT III.
+-- TODO(claim): core_structure_2 — was -- TODO(claim): core_structure_2
 
-/-- **Theorem**: Core structure 3: key construction in AdS/CFT III. -/
-theorem core_structure_3 : True := trivial
+-- TODO(doc): **Theorem**: Core structure 3: key construction in AdS/CFT III.
+-- TODO(claim): core_structure_3 — was -- TODO(claim): core_structure_3
 
 -- ============================================================================
 -- Section 3: Advanced Properties
 -- ============================================================================
 
-/-- **Theorem**: Advanced property 1: deep result in AdS/CFT III. -/
-theorem advanced_property_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced property 1: deep result in AdS/CFT III.
+-- TODO(claim): advanced_property_1 — was -- TODO(claim): advanced_property_1
 
-/-- **Theorem**: Advanced property 2: deep result in AdS/CFT III. -/
-theorem advanced_property_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced property 2: deep result in AdS/CFT III.
+-- TODO(claim): advanced_property_2 — was -- TODO(claim): advanced_property_2
 
-/-- **Theorem**: Advanced property 3: deep result in AdS/CFT III. -/
-theorem advanced_property_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced property 3: deep result in AdS/CFT III.
+-- TODO(claim): advanced_property_3 — was -- TODO(claim): advanced_property_3
 
 -- ============================================================================
 -- Section 4: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1: relationship to SYLVA framework. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1: relationship to SYLVA framework.
+-- TODO(claim): sylva_connection_1 — was -- TODO(claim): sylva_connection_1
 
-/-- **Theorem**: SYLVA connection 2: relationship to SYLVA framework. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2: relationship to SYLVA framework.
+-- TODO(claim): sylva_connection_2 — was -- TODO(claim): sylva_connection_2
 
-/-- **Theorem**: SYLVA connection 3: relationship to SYLVA framework. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3: relationship to SYLVA framework.
+-- TODO(claim): sylva_connection_3 — was -- TODO(claim): sylva_connection_3
 
 -- ============================================================================
 -- Section 5: Research Problems

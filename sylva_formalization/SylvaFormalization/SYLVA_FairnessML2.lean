@@ -19,91 +19,91 @@ open Real SYLVA_Hierarchy
 -- Section 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental theorem in FairnessML. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: fundamental theorem in FairnessML.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: existence result in FairnessML. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: existence result in FairnessML.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: uniqueness theorem in FairnessML. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: uniqueness theorem in FairnessML.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: convergence theorem in FairnessML. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: convergence theorem in FairnessML.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2
 -- ============================================================================
 
-/-- **Theorem**: stability theorem in FairnessML. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: stability theorem in FairnessML.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: duality principle in FairnessML. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: duality principle in FairnessML.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: symmetry property in FairnessML. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: symmetry property in FairnessML.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: conservation law in FairnessML. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: conservation law in FairnessML.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3
 -- ============================================================================
 
-/-- **Theorem**: variational principle in FairnessML. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: variational principle in FairnessML.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: topological invariant in FairnessML. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: topological invariant in FairnessML.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: algebraic identity in FairnessML. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: algebraic identity in FairnessML.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: analytic estimate in FairnessML. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: analytic estimate in FairnessML.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4
 -- ============================================================================
 
-/-- **Theorem**: geometric structure in FairnessML. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: geometric structure in FairnessML.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: probabilistic bound in FairnessML. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: probabilistic bound in FairnessML.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: information theoretic in FairnessML. -/
-theorem information_theoretic : True := trivial
+-- TODO(doc): **Theorem**: information theoretic in FairnessML.
+-- TODO(claim): information_theoretic — was theorem information_theoretic : True := trivial
 
-/-- **Theorem**: computational complexity in FairnessML. -/
-theorem computational_complexity : True := trivial
+-- TODO(doc): **Theorem**: computational complexity in FairnessML.
+-- TODO(claim): computational_complexity — was theorem computational_complexity : True := trivial
 
 -- ============================================================================
 -- Section 5
 -- ============================================================================
 
-/-- **Theorem**: optimality condition in FairnessML. -/
-theorem optimality_condition : True := trivial
+-- TODO(doc): **Theorem**: optimality condition in FairnessML.
+-- TODO(claim): optimality_condition — was theorem optimality_condition : True := trivial
 
-/-- **Theorem**: universality in FairnessML. -/
-theorem universality : True := trivial
+-- TODO(doc): **Theorem**: universality in FairnessML.
+-- TODO(claim): universality — was theorem universality : True := trivial
 
-/-- **Theorem**: emergence property in FairnessML. -/
-theorem emergence_property : True := trivial
+-- TODO(doc): **Theorem**: emergence property in FairnessML.
+-- TODO(claim): emergence_property — was theorem emergence_property : True := trivial
 
-/-- **Theorem**: self organization in FairnessML. -/
-theorem self_organization : True := trivial
+-- TODO(doc): **Theorem**: self organization in FairnessML.
+-- TODO(claim): self_organization — was theorem self_organization : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: FairnessML embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: FairnessML embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: FairnessML reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: FairnessML reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

@@ -37,13 +37,13 @@ structure Neuron where
 
 /-- **Theorem**: The Hodgkin-Huxley model describes action potential
     propagation. -/
-theorem hodgkin_huxley : True := trivial
+-- TODO(claim): hodgkin_huxley
 
-/-- **Theorem**: The integrate-and-fire model is a simplification. -/
-theorem integrate_fire : True := trivial
+-- TODO(doc): **Theorem**: The integrate-and-fire model is a simplification.
+-- TODO(claim): integrate_fire — was theorem integrate_fire : True := trivial
 
-/-- **Theorem**: Synaptic plasticity (LTP/LTD) underlies learning. -/
-theorem synaptic_plasticity : True := trivial
+-- TODO(doc): **Theorem**: Synaptic plasticity (LTP/LTD) underlies learning.
+-- TODO(claim): synaptic_plasticity — was theorem synaptic_plasticity : True := trivial
 
 -- ============================================================================
 -- Section 2: Neural Networks (Biological)
@@ -57,13 +57,13 @@ structure NeuralNetwork where
 
 /-- **Theorem**: The brain has small-world topology (high clustering,
     short path length). -/
-theorem brain_small_world : True := trivial
+-- TODO(claim): brain_small_world
 
-/-- **Theorem**: The brain operates near criticality (edge of chaos). -/
-theorem brain_critical : True := trivial
+-- TODO(doc): **Theorem**: The brain operates near criticality (edge of chaos).
+-- TODO(claim): brain_critical — was theorem brain_critical : True := trivial
 
-/-- **Theorem**: Neural avalanches follow power-law distributions. -/
-theorem neural_avalanches : True := trivial
+-- TODO(doc): **Theorem**: Neural avalanches follow power-law distributions.
+-- TODO(claim): neural_avalanches — was theorem neural_avalanches : True := trivial
 
 -- ============================================================================
 -- Section 3: Brain Dynamics
@@ -71,17 +71,17 @@ theorem neural_avalanches : True := trivial
 
 /-- **Theorem**: The brain exhibits oscillations (alpha, beta, gamma,
     theta, delta). -/
-theorem brain_oscillations : True := trivial
+-- TODO(claim): brain_oscillations
 
 /-- **Theorem**: Gamma oscillations (~40 Hz) correlate with
     consciousness. -/
-theorem gamma_consciousness : True := trivial
+-- TODO(claim): gamma_consciousness
 
-/-- **Theorem**: The default mode network is active during rest. -/
-theorem default_mode_network : True := trivial
+-- TODO(doc): **Theorem**: The default mode network is active during rest.
+-- TODO(claim): default_mode_network — was theorem default_mode_network : True := trivial
 
-/-- **Theorem**: The connectome — the brain's wiring diagram. -/
-theorem connectome : True := trivial
+-- TODO(doc): **Theorem**: The connectome — the brain's wiring diagram.
+-- TODO(claim): connectome — was theorem connectome : True := trivial
 
 -- ============================================================================
 -- Section 4: Learning and Memory
@@ -89,35 +89,35 @@ theorem connectome : True := trivial
 
 /-- **Theorem**: Hebbian learning — "neurons that fire together
     wire together." -/
-theorem hebbian_learning : True := trivial
+-- TODO(claim): hebbian_learning
 
-/-- **Theorem**: Spike-timing-dependent plasticity (STDP). -/
-theorem stdp : True := trivial
+-- TODO(doc): **Theorem**: Spike-timing-dependent plasticity (STDP).
+-- TODO(claim): stdp — was theorem stdp : True := trivial
 
-/-- **Theorem**: Memory is distributed (not localized). -/
-theorem memory_distributed : True := trivial
+-- TODO(doc): **Theorem**: Memory is distributed (not localized).
+-- TODO(claim): memory_distributed — was theorem memory_distributed : True := trivial
 
-/-- **Theorem**: The hippocampus implements a cognitive map. -/
-theorem hippocampus_map : True := trivial
+-- TODO(doc): **Theorem**: The hippocampus implements a cognitive map.
+-- TODO(claim): hippocampus_map — was theorem hippocampus_map : True := trivial
 
 -- ============================================================================
 -- Section 5: Consciousness (Neuroscience)
 -- ============================================================================
 
-/-- **Theorem**: The neural correlates of consciousness (NCC). -/
-theorem ncc : True := trivial
+-- TODO(doc): **Theorem**: The neural correlates of consciousness (NCC).
+-- TODO(claim): ncc — was theorem ncc : True := trivial
 
 /-- **Theorem**: Integrated information theory (IIT) — Φ measures
     consciousness. -/
-theorem iit : True := trivial
+-- TODO(claim): iit
 
 /-- **Theorem**: Global workspace theory — consciousness as
     broadcast. -/
-theorem global_workspace : True := trivial
+-- TODO(claim): global_workspace
 
 /-- **Theorem**: The hard problem — why is there subjective
     experience at all? -/
-theorem hard_problem : True := trivial
+-- TODO(claim): hard_problem
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -125,15 +125,15 @@ theorem hard_problem : True := trivial
 
 /-- **Theorem**: The brain realizes the SYLVA layered emergence
     principle — consciousness emerges from neural dynamics. -/
-theorem brain_is_emergence : True := trivial
+-- TODO(claim): brain_is_emergence
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     excitation-inhibition duality. -/
-theorem yin_yang_excitation_inhibition : True := trivial
+-- TODO(claim): yin_yang_excitation_inhibition
 
 /-- **Theorem**: The 121 connection laws are neural connectome
     patterns. -/
-theorem connection_laws_connectome : True := trivial
+-- TODO(claim): connection_laws_connectome
 
 -- ============================================================================
 -- Section 7: Research Problems

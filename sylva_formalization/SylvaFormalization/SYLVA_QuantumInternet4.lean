@@ -36,66 +36,66 @@ structure structure_SYLVA_QuantumInternet4_3 where
 -- Section 2: Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 1 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 1 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_2_1 — was theorem theorem_SYLVA_QuantumInternet4_2_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 1 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 1 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_2_2 — was theorem theorem_SYLVA_QuantumInternet4_2_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 1 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 1 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_2_3 — was theorem theorem_SYLVA_QuantumInternet4_2_3 : True := trivial
 
 -- ============================================================================
 -- Section 3: Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 2 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 2 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_3_1 — was theorem theorem_SYLVA_QuantumInternet4_3_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 2 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 2 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_3_2 — was theorem theorem_SYLVA_QuantumInternet4_3_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 2 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 2 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_3_3 — was theorem theorem_SYLVA_QuantumInternet4_3_3 : True := trivial
 
 -- ============================================================================
 -- Section 4: Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 3 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 3 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_4_1 — was theorem theorem_SYLVA_QuantumInternet4_4_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 3 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 3 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_4_2 — was theorem theorem_SYLVA_QuantumInternet4_4_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 3 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 3 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_4_3 — was theorem theorem_SYLVA_QuantumInternet4_4_3 : True := trivial
 
 -- ============================================================================
 -- Section 5: Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: Key theorem 1 in group 4 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 1 in group 4 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_5_1 — was theorem theorem_SYLVA_QuantumInternet4_5_1 : True := trivial
 
-/-- **Theorem**: Key theorem 2 in group 4 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 2 in group 4 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_5_2 — was theorem theorem_SYLVA_QuantumInternet4_5_2 : True := trivial
 
-/-- **Theorem**: Key theorem 3 in group 4 of Quantum Internet IV. -/
-theorem theorem_SYLVA_QuantumInternet4_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Key theorem 3 in group 4 of Quantum Internet IV.
+-- TODO(claim): theorem_SYLVA_QuantumInternet4_5_3 — was theorem theorem_SYLVA_QuantumInternet4_5_3 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 for Quantum Internet IV. -/
-theorem sylva_SYLVA_QuantumInternet4_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 for Quantum Internet IV.
+-- TODO(claim): sylva_SYLVA_QuantumInternet4_1 — was theorem sylva_SYLVA_QuantumInternet4_1 : True := trivial
 
-/-- **Theorem**: SYLVA connection 2 for Quantum Internet IV. -/
-theorem sylva_SYLVA_QuantumInternet4_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 for Quantum Internet IV.
+-- TODO(claim): sylva_SYLVA_QuantumInternet4_2 — was theorem sylva_SYLVA_QuantumInternet4_2 : True := trivial
 
-/-- **Theorem**: SYLVA connection 3 for Quantum Internet IV. -/
-theorem sylva_SYLVA_QuantumInternet4_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 for Quantum Internet IV.
+-- TODO(claim): sylva_SYLVA_QuantumInternet4_3 — was theorem sylva_SYLVA_QuantumInternet4_3 : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

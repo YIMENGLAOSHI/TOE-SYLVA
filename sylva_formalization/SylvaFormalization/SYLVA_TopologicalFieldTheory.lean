@@ -31,11 +31,11 @@ structure ChernSimons where
   level : ℤ
   connection : Type
 
-/-- **Theorem**: CS action: S_CS = k/(4π) ∫ Tr(A ∧ dA + 2/3 A³) — metric-independent. -/
-theorem chern_simons_action : True := trivial
+-- TODO(doc): **Theorem**: CS action: S_CS = k/(4π) ∫ Tr(A ∧ dA + 2/3 A³) — metric-independent.
+-- TODO(claim): chern_simons_action — was theorem chern_simons_action : True := trivial
 
-/-- **Theorem**: CS equations of motion: F = 0 (flat connections). -/
-theorem chern_simons_equations : True := trivial
+-- TODO(doc): **Theorem**: CS equations of motion: F = 0 (flat connections).
+-- TODO(claim): chern_simons_equations — was theorem chern_simons_equations : True := trivial
 
 -- ============================================================================
 -- Section 2: Witten-Jones Invariants
@@ -48,11 +48,11 @@ structure WittenJones where
   knot : Type
   jonesPolynomial : Type
 
-/-- **Theorem**: Witten's theorem: CS path integral = Jones polynomial V_K(q). -/
-theorem witten_jones_relation : True := trivial
+-- TODO(doc): **Theorem**: Witten's theorem: CS path integral = Jones polynomial V_K(q).
+-- TODO(claim): witten_jones_relation — was theorem witten_jones_relation : True := trivial
 
-/-- **Theorem**: Jones polynomial is a topological invariant of knots. -/
-theorem jones_polynomial_invariant : True := trivial
+-- TODO(doc): **Theorem**: Jones polynomial is a topological invariant of knots.
+-- TODO(claim): jones_polynomial_invariant — was theorem jones_polynomial_invariant : True := trivial
 
 -- ============================================================================
 -- Section 3: Atiyah-Segal Axioms
@@ -65,11 +65,11 @@ structure AtiyahSegalTQFT where
   cobordismCategory : Type
   vectorSpaceCategory : Type
 
-/-- **Theorem**: TQFT is a symmetric monoidal functor: Bord_n → Vect. -/
-theorem tqft_functor_axiom : True := trivial
+-- TODO(doc): **Theorem**: TQFT is a symmetric monoidal functor: Bord_n → Vect.
+-- TODO(claim): tqft_functor_axiom — was theorem tqft_functor_axiom : True := trivial
 
-/-- **Theorem**: Gluing axiom: Z(M₁ ∪_Σ M₂) = Z(M₁) ∘ Z(M₂). -/
-theorem tqft_gluing_axiom : True := trivial
+-- TODO(doc): **Theorem**: Gluing axiom: Z(M₁ ∪_Σ M₂) = Z(M₁) ∘ Z(M₂).
+-- TODO(claim): tqft_gluing_axiom — was theorem tqft_gluing_axiom : True := trivial
 
 -- ============================================================================
 -- Section 4: Donaldson-Witten Theory
@@ -82,11 +82,11 @@ structure DonaldsonWitten where
   fourManifold : Type
   twist : Type
 
-/-- **Theorem**: Topological twist: N=2 SUSY YM → topological theory. -/
-theorem topological_twist : True := trivial
+-- TODO(doc): **Theorem**: Topological twist: N=2 SUSY YM → topological theory.
+-- TODO(claim): topological_twist — was theorem topological_twist : True := trivial
 
-/-- **Theorem**: Donaldson invariants from path integral of twisted theory. -/
-theorem donaldson_invariants : True := trivial
+-- TODO(doc): **Theorem**: Donaldson invariants from path integral of twisted theory.
+-- TODO(claim): donaldson_invariants — was theorem donaldson_invariants : True := trivial
 
 -- ============================================================================
 -- Section 5: Floer Homology
@@ -99,11 +99,11 @@ structure FloerHomology where
   criticalPoints : Type
   gradientFlow : Type
 
-/-- **Theorem**: Instanton Floer homology: HF_*(Y) from CS critical points. -/
-theorem instanton_floer_homology : True := trivial
+-- TODO(doc): **Theorem**: Instanton Floer homology: HF_*(Y) from CS critical points.
+-- TODO(claim): instanton_floer_homology — was theorem instanton_floer_homology : True := trivial
 
-/-- **Theorem**: Floer gluing: HF(Y₁ # Y₂) relates to HF(Y₁) ⊗ HF(Y₂). -/
-theorem floer_gluing_theorem : True := trivial
+-- TODO(doc): **Theorem**: Floer gluing: HF(Y₁ # Y₂) relates to HF(Y₁) ⊗ HF(Y₂).
+-- TODO(claim): floer_gluing_theorem — was theorem floer_gluing_theorem : True := trivial
 
 -- ============================================================================
 -- Section 6: Categorification and Khovanov Homology
@@ -116,24 +116,24 @@ structure KhovanovHomology where
   knot : Type
   gradedGroups : Type
 
-/-- **Theorem**: Khovanov homology categorifies Jones: χ(Kh(K)) = V_K(-1). -/
-theorem khovanov_categorifies_jones : True := trivial
+-- TODO(doc): **Theorem**: Khovanov homology categorifies Jones: χ(Kh(K)) = V_K(-1).
+-- TODO(claim): khovanov_categorifies_jones — was theorem khovanov_categorifies_jones : True := trivial
 
-/-- **Theorem**: Khovanov homology distinguishes knots with same Jones polynomial. -/
-theorem khovanov_stronger_invariant : True := trivial
+-- TODO(doc): **Theorem**: Khovanov homology distinguishes knots with same Jones polynomial.
+-- TODO(claim): khovanov_stronger_invariant — was theorem khovanov_stronger_invariant : True := trivial
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: TQFT realizes the SYLVA hierarchy at its topological level. -/
-theorem tqft_topological_hierarchy : True := trivial
+-- TODO(doc): **Theorem**: TQFT realizes the SYLVA hierarchy at its topological level.
+-- TODO(claim): tqft_topological_hierarchy — was theorem tqft_topological_hierarchy : True := trivial
 
-/-- **Theorem**: Chern-Simons theory is a 3D manifestation of the SYLVA connection laws. -/
-theorem chern_simons_connection_law : True := trivial
+-- TODO(doc): **Theorem**: Chern-Simons theory is a 3D manifestation of the SYLVA connection laws.
+-- TODO(claim): chern_simons_connection_law — was theorem chern_simons_connection_law : True := trivial
 
-/-- **Theorem**: Knot invariants emerge from the SYLVA topological structure. -/
-theorem knot_invariant_emergence : True := trivial
+-- TODO(doc): **Theorem**: Knot invariants emerge from the SYLVA topological structure.
+-- TODO(claim): knot_invariant_emergence — was theorem knot_invariant_emergence : True := trivial
 
 -- ============================================================================
 -- Section 8: Research Problems

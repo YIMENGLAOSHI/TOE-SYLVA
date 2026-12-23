@@ -21,53 +21,53 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Definitions
 -- ============================================================================
 
-/-- **Theorem**: Core definition 1 of Additive Combinatorics. -/
-theorem core_definition_1 : True := trivial
+-- TODO(doc): **Theorem**: Core definition 1 of Additive Combinatorics.
+-- TODO(claim): core_definition_1 — was -- TODO(claim): core_definition_1
 
-/-- **Theorem**: Core definition 2 of Additive Combinatorics. -/
-theorem core_definition_2 : True := trivial
+-- TODO(doc): **Theorem**: Core definition 2 of Additive Combinatorics.
+-- TODO(claim): core_definition_2 — was -- TODO(claim): core_definition_2
 
-/-- **Theorem**: Core definition 3 of Additive Combinatorics. -/
-theorem core_definition_3 : True := trivial
+-- TODO(doc): **Theorem**: Core definition 3 of Additive Combinatorics.
+-- TODO(claim): core_definition_3 — was -- TODO(claim): core_definition_3
 
 -- ============================================================================
 -- Section 2: Fundamental Properties
 -- ============================================================================
 
-/-- **Theorem**: Fundamental property 1 of Additive Combinatorics. -/
-theorem fundamental_property_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental property 1 of Additive Combinatorics.
+-- TODO(claim): fundamental_property_1 — was -- TODO(claim): fundamental_property_1
 
-/-- **Theorem**: Fundamental property 2 of Additive Combinatorics. -/
-theorem fundamental_property_2 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental property 2 of Additive Combinatorics.
+-- TODO(claim): fundamental_property_2 — was -- TODO(claim): fundamental_property_2
 
-/-- **Theorem**: Fundamental property 3 of Additive Combinatorics. -/
-theorem fundamental_property_3 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental property 3 of Additive Combinatorics.
+-- TODO(claim): fundamental_property_3 — was -- TODO(claim): fundamental_property_3
 
 -- ============================================================================
 -- Section 3: Advanced Theorems
 -- ============================================================================
 
-/-- **Theorem**: Advanced theorem 1 of Additive Combinatorics. -/
-theorem advanced_theorem_1 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 1 of Additive Combinatorics.
+-- TODO(claim): advanced_theorem_1 — was -- TODO(claim): advanced_theorem_1
 
-/-- **Theorem**: Advanced theorem 2 of Additive Combinatorics. -/
-theorem advanced_theorem_2 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 2 of Additive Combinatorics.
+-- TODO(claim): advanced_theorem_2 — was -- TODO(claim): advanced_theorem_2
 
-/-- **Theorem**: Advanced theorem 3 of Additive Combinatorics. -/
-theorem advanced_theorem_3 : True := trivial
+-- TODO(doc): **Theorem**: Advanced theorem 3 of Additive Combinatorics.
+-- TODO(claim): advanced_theorem_3 — was -- TODO(claim): advanced_theorem_3
 
 -- ============================================================================
 -- Section 4: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA connection 1 of Additive Combinatorics. -/
-theorem sylva_connection_1 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 1 of Additive Combinatorics.
+-- TODO(claim): sylva_connection_1 — was -- TODO(claim): sylva_connection_1
 
-/-- **Theorem**: SYLVA connection 2 of Additive Combinatorics. -/
-theorem sylva_connection_2 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 2 of Additive Combinatorics.
+-- TODO(claim): sylva_connection_2 — was -- TODO(claim): sylva_connection_2
 
-/-- **Theorem**: SYLVA connection 3 of Additive Combinatorics. -/
-theorem sylva_connection_3 : True := trivial
+-- TODO(doc): **Theorem**: SYLVA connection 3 of Additive Combinatorics.
+-- TODO(claim): sylva_connection_3 — was -- TODO(claim): sylva_connection_3
 
 -- ============================================================================
 -- Section 5: Research Problems

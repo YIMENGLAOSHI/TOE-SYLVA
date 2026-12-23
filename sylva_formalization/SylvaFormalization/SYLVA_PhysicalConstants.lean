@@ -24,17 +24,17 @@ open Real SYLVA_Hierarchy
 
 --  **Dimensional Constants**: Dimensional fundamental constants. 
 
-/-- **Theorem**: Speed of light c. -/
-theorem SpeedOfLight : True := trivial
+-- TODO(doc): **Theorem**: Speed of light c.
+-- TODO(claim): SpeedOfLight — was theorem SpeedOfLight : True := trivial
 
-/-- **Theorem**: Planck constant ℏ. -/
-theorem PlanckConstant : True := trivial
+-- TODO(doc): **Theorem**: Planck constant ℏ.
+-- TODO(claim): PlanckConstant — was theorem PlanckConstant : True := trivial
 
-/-- **Theorem**: Gravitational constant G. -/
-theorem GravitationalConstant : True := trivial
+-- TODO(doc): **Theorem**: Gravitational constant G.
+-- TODO(claim): GravitationalConstant — was theorem GravitationalConstant : True := trivial
 
-/-- **Theorem**: Boltzmann constant k_B. -/
-theorem BoltzmannConstant : True := trivial
+-- TODO(doc): **Theorem**: Boltzmann constant k_B.
+-- TODO(claim): BoltzmannConstant — was theorem BoltzmannConstant : True := trivial
 
 -- ============================================================================
 -- Section 2: Dimensionless Constants
@@ -42,17 +42,17 @@ theorem BoltzmannConstant : True := trivial
 
 --  **Dimensionless Constants**: Dimensionless fundamental constants. 
 
-/-- **Theorem**: Fine structure constant α. -/
-theorem FineStructure : True := trivial
+-- TODO(doc): **Theorem**: Fine structure constant α.
+-- TODO(claim): FineStructure — was theorem FineStructure : True := trivial
 
-/-- **Theorem**: Electron mass (in Planck units). -/
-theorem ElectronMass : True := trivial
+-- TODO(doc): **Theorem**: Electron mass (in Planck units).
+-- TODO(claim): ElectronMass — was theorem ElectronMass : True := trivial
 
-/-- **Theorem**: Proon mass (in Planck units). -/
-theorem ProtonMass : True := trivial
+-- TODO(doc): **Theorem**: Proon mass (in Planck units).
+-- TODO(claim): ProtonMass — was theorem ProtonMass : True := trivial
 
-/-- **Theorem**: Cosmological constant Λ. -/
-theorem CosmologicalConstant : True := trivial
+-- TODO(doc): **Theorem**: Cosmological constant Λ.
+-- TODO(claim): CosmologicalConstant — was theorem CosmologicalConstant : True := trivial
 
 -- ============================================================================
 -- Section 3: Derived Constants
@@ -60,17 +60,17 @@ theorem CosmologicalConstant : True := trivial
 
 --  **Derived Constants**: Constants derived from fundamental ones. 
 
-/-- **Theorem**: Planck length ℓ_P. -/
-theorem PlanckLength : True := trivial
+-- TODO(doc): **Theorem**: Planck length ℓ_P.
+-- TODO(claim): PlanckLength — was theorem PlanckLength : True := trivial
 
-/-- **Theorem**: Planck time t_P. -/
-theorem PlanckTime : True := trivial
+-- TODO(doc): **Theorem**: Planck time t_P.
+-- TODO(claim): PlanckTime — was theorem PlanckTime : True := trivial
 
-/-- **Theorem**: Planck mass m_P. -/
-theorem PlanckMass : True := trivial
+-- TODO(doc): **Theorem**: Planck mass m_P.
+-- TODO(claim): PlanckMass — was theorem PlanckMass : True := trivial
 
-/-- **Theorem**: Planck energy E_P. -/
-theorem PlanckEnergy : True := trivial
+-- TODO(doc): **Theorem**: Planck energy E_P.
+-- TODO(claim): PlanckEnergy — was theorem PlanckEnergy : True := trivial
 
 -- ============================================================================
 -- Section 4: Constant Relationships
@@ -78,17 +78,17 @@ theorem PlanckEnergy : True := trivial
 
 --  **Constant Relationships**: Relationships between constants. 
 
-/-- **Theorem**: α = e²/(4πε₀ℏc). -/
-theorem AlphaExpression : True := trivial
+-- TODO(doc): **Theorem**: α = e²/(4πε₀ℏc).
+-- TODO(claim): AlphaExpression — was theorem AlphaExpression : True := trivial
 
-/-- **Theorem**: Planck units from G, ℏ, c. -/
-theorem PlanckUnitsExpression : True := trivial
+-- TODO(doc): **Theorem**: Planck units from G, ℏ, c.
+-- TODO(claim): PlanckUnitsExpression — was theorem PlanckUnitsExpression : True := trivial
 
-/-- **Theorem**: Dimensionless combinations. -/
-theorem DimensionlessCombinations : True := trivial
+-- TODO(doc): **Theorem**: Dimensionless combinations.
+-- TODO(claim): DimensionlessCombinations — was theorem DimensionlessCombinations : True := trivial
 
-/-- **Theorem**: Anthropic constraints. -/
-theorem AnthropicConstraints : True := trivial
+-- TODO(doc): **Theorem**: Anthropic constraints.
+-- TODO(claim): AnthropicConstraints — was theorem AnthropicConstraints : True := trivial
 
 -- ============================================================================
 -- Section 5: Derivation Attempts
@@ -96,17 +96,17 @@ theorem AnthropicConstraints : True := trivial
 
 --  **Derivation Attempts**: Attempts to derive constants from first principles. 
 
-/-- **Theorem**: Derivation of α (Eddington, Wyler). -/
-theorem AlphaDerivation : True := trivial
+-- TODO(doc): **Theorem**: Derivation of α (Eddington, Wyler).
+-- TODO(claim): AlphaDerivation — was theorem AlphaDerivation : True := trivial
 
-/-- **Theorem**: Mass ratio derivations. -/
-theorem MassRatioDerivation : True := trivial
+-- TODO(doc): **Theorem**: Mass ratio derivations.
+-- TODO(claim): MassRatioDerivation — was theorem MassRatioDerivation : True := trivial
 
-/-- **Theorem**: Λ derivation attempts. -/
-theorem CosmologicalConstantDerivation : True := trivial
+-- TODO(doc): **Theorem**: Λ derivation attempts.
+-- TODO(claim): CosmologicalConstantDerivation — was theorem CosmologicalConstantDerivation : True := trivial
 
-/-- **Theorem**: SYLVA framework derivation attempts. -/
-theorem SYLVA_DerivationAttempts : True := trivial
+-- TODO(doc): **Theorem**: SYLVA framework derivation attempts.
+-- TODO(claim): SYLVA_DerivationAttempts — was theorem SYLVA_DerivationAttempts : True := trivial
 
 -- ============================================================================
 -- Section 6: Measurement Precision
@@ -114,17 +114,17 @@ theorem SYLVA_DerivationAttempts : True := trivial
 
 --  **Measurement Precision**: Precision of constant measurements. 
 
-/-- **Theorem**: CODATA recommended values. -/
-theorem CODATA_Values : True := trivial
+-- TODO(doc): **Theorem**: CODATA recommended values.
+-- TODO(claim): CODATA_Values — was theorem CODATA_Values : True := trivial
 
-/-- **Theorem**: Measurement uncertainty. -/
-theorem MeasurementUncertainty : True := trivial
+-- TODO(doc): **Theorem**: Measurement uncertainty.
+-- TODO(claim): MeasurementUncertainty — was theorem MeasurementUncertainty : True := trivial
 
-/-- **Theorem**: Time variation constraints. -/
-theorem TimeVariation : True := trivial
+-- TODO(doc): **Theorem**: Time variation constraints.
+-- TODO(claim): TimeVariation — was theorem TimeVariation : True := trivial
 
-/-- **Theorem**: Consistency checks. -/
-theorem ConsistencyChecks : True := trivial
+-- TODO(doc): **Theorem**: Consistency checks.
+-- TODO(claim): ConsistencyChecks — was theorem ConsistencyChecks : True := trivial
 
 -- ============================================================================
 -- Section 7: Constant Hierarchy
@@ -132,17 +132,17 @@ theorem ConsistencyChecks : True := trivial
 
 --  **Constant Hierarchy**: Hierarchy of constants in SYLVA. 
 
-/-- **Theorem**: Fundamental layer constants. -/
-theorem FundamentalLayer : True := trivial
+-- TODO(doc): **Theorem**: Fundamental layer constants.
+-- TODO(claim): FundamentalLayer — was theorem FundamentalLayer : True := trivial
 
-/-- **Theorem**: Derived layer constants. -/
-theorem DerivedLayer : True := trivial
+-- TODO(doc): **Theorem**: Derived layer constants.
+-- TODO(claim): DerivedLayer — was theorem DerivedLayer : True := trivial
 
-/-- **Theorem**: Emergent layer constants. -/
-theorem EmergentLayer : True := trivial
+-- TODO(doc): **Theorem**: Emergent layer constants.
+-- TODO(claim): EmergentLayer — was theorem EmergentLayer : True := trivial
 
-/-- **Theorem**: Hierarchy principle for constants. -/
-theorem HierarchyPrinciple : True := trivial
+-- TODO(doc): **Theorem**: Hierarchy principle for constants.
+-- TODO(claim): HierarchyPrinciple — was theorem HierarchyPrinciple : True := trivial
 
 -- ============================================================================
 -- Section 8: Open Problems
@@ -150,30 +150,30 @@ theorem HierarchyPrinciple : True := trivial
 
 --  **Open Problems**: Open problems about physical constants. 
 
-/-- **Theorem**: Large number problem (Dirac). -/
-theorem LargeNumberProblem : True := trivial
+-- TODO(doc): **Theorem**: Large number problem (Dirac).
+-- TODO(claim): LargeNumberProblem — was theorem LargeNumberProblem : True := trivial
 
-/-- **Theorem**: Hierarchy problem (Higgs mass). -/
-theorem HierarchyProblem : True := trivial
+-- TODO(doc): **Theorem**: Hierarchy problem (Higgs mass).
+-- TODO(claim): HierarchyProblem — was theorem HierarchyProblem : True := trivial
 
-/-- **Theorem**: Cosmological constant problem. -/
-theorem CosmologicalConstantProblem : True := trivial
+-- TODO(doc): **Theorem**: Cosmological constant problem.
+-- TODO(claim): CosmologicalConstantProblem — was theorem CosmologicalConstantProblem : True := trivial
 
-/-- **Theorem**: Fine-tuning problem. -/
-theorem FineTuningProblem : True := trivial
+-- TODO(doc): **Theorem**: Fine-tuning problem.
+-- TODO(claim): FineTuningProblem — was theorem FineTuningProblem : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: Constants are the empirical input to SYLVA. -/
-theorem constants_are_sylva_input : True := trivial
+-- TODO(doc): **Theorem**: Constants are the empirical input to SYLVA.
+-- TODO(claim): constants_are_sylva_input — was theorem constants_are_sylva_input : True := trivial
 
-/-- **Theorem**: The hierarchy organizes constants. -/
-theorem hierarchy_organizes_constants : True := trivial
+-- TODO(doc): **Theorem**: The hierarchy organizes constants.
+-- TODO(claim): hierarchy_organizes_constants — was theorem hierarchy_organizes_constants : True := trivial
 
-/-- **Theorem**: SYLVA seeks to derive constants. -/
-theorem sylva_seeks_derivation : True := trivial
+-- TODO(doc): **Theorem**: SYLVA seeks to derive constants.
+-- TODO(claim): sylva_seeks_derivation — was theorem sylva_seeks_derivation : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

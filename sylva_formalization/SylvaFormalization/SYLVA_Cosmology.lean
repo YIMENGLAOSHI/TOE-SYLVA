@@ -40,12 +40,12 @@ structure FLRWMetric where
   radiationDensity : ℝ  -- Ω_r
   darkEnergyDensity : ℝ  -- Ω_Λ
 
-/-- **Theorem**: The Friedmann equations govern the scale factor. -/
-theorem friedmann_equations : True := trivial
+-- TODO(doc): **Theorem**: The Friedmann equations govern the scale factor.
+-- TODO(claim): friedmann_equations — was theorem friedmann_equations : True := trivial
 
 /-- **Theorem**: The universe is flat (Ω = 1) to high precision
     (Planck 2018: Ω_k = 0.001 ± 0.002). -/
-theorem universe_flat : True := trivial
+-- TODO(claim): universe_flat
 
 -- ============================================================================
 -- Section 2: Inflation
@@ -60,18 +60,18 @@ structure Inflation where
 
 /-- **Theorem**: Inflation solves the horizon problem (causal
     contact before inflation). -/
-theorem inflation_solves_horizon : True := trivial
+-- TODO(claim): inflation_solves_horizon
 
-/-- **Theorem**: Inflation solves the flatness problem (drives Ω → 1). -/
-theorem inflation_solves_flatness : True := trivial
+-- TODO(doc): **Theorem**: Inflation solves the flatness problem (drives Ω → 1).
+-- TODO(claim): inflation_solves_flatness — was theorem inflation_solves_flatness : True := trivial
 
 /-- **Theorem**: Inflation generates primordial fluctuations
     (quantum fluctuations → CMB anisotropies). -/
-theorem inflation_generates_fluctuations : True := trivial
+-- TODO(claim): inflation_generates_fluctuations
 
 /-- **Theorem**: The spectral index n_s ≈ 0.96 (Planck measurement)
     is a prediction of simple inflation models. -/
-theorem spectral_index_prediction : True := trivial
+-- TODO(claim): spectral_index_prediction
 
 -- ============================================================================
 -- Section 3: Baryogenesis
@@ -84,15 +84,15 @@ structure Baryogenesis where
 
 /-- **Theorem**: Sakharov's three conditions are necessary for
     baryogenesis. -/
-theorem sakharov_conditions : True := trivial
+-- TODO(claim): sakharov_conditions
 
 /-- **Theorem**: Electroweak baryogenesis is insufficient (CP
     violation too small in SM). -/
-theorem ew_baryogenesis_insufficient : True := trivial
+-- TODO(claim): ew_baryogenesis_insufficient
 
 /-- **Theorem**: Leptogenesis (via right-handed neutrino decay)
     is a viable mechanism. -/
-theorem leptogenesis_viable : True := trivial
+-- TODO(claim): leptogenesis_viable
 
 -- ============================================================================
 -- Section 4: Dark Energy
@@ -105,11 +105,11 @@ structure DarkEnergy where
 
 /-- **Theorem**: The cosmological constant problem — the observed
     Λ is 10^120 times smaller than the QFT prediction. -/
-theorem cc_problem : True := trivial
+-- TODO(claim): cc_problem
 
 /-- **Theorem**: Quintessence (w > -1) is distinguishable from
     cosmological constant (w = -1). -/
-theorem quintessence_distinguishable : True := trivial
+-- TODO(claim): quintessence_distinguishable
 
 -- ============================================================================
 -- Section 5: The Multiverse
@@ -121,16 +121,16 @@ structure Multiverse where
   landscape : Bool  -- string theory landscape
   selection : String  -- anthropic or dynamical
 
-/-- **Theorem**: Eternal inflation produces a multiverse. -/
-theorem eternal_inflation_multiverse : True := trivial
+-- TODO(doc): **Theorem**: Eternal inflation produces a multiverse.
+-- TODO(claim): eternal_inflation_multiverse — was theorem eternal_inflation_multiverse : True := trivial
 
 /-- **Theorem**: The anthropic principle explains the small Λ
     (we live in a universe that allows observers). -/
-theorem anthropic_explains_cc : True := trivial
+-- TODO(claim): anthropic_explains_cc
 
 /-- **Theorem**: The multiverse is unfalsifiable (cannot observe
     other universes). -/
-theorem multiverse_unfalsifiable : True := trivial
+-- TODO(claim): multiverse_unfalsifiable
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -138,15 +138,15 @@ theorem multiverse_unfalsifiable : True := trivial
 
 /-- **Theorem**: The SYLVA framework explains the flatness of the
     universe (Ω = 1) as a consequence of universal symmetry. -/
-theorem sylva_explains_flatness : True := trivial
+-- TODO(claim): sylva_explains_flatness
 
 /-- **Theorem**: The SYLVA framework explains the matter-antimatter
     asymmetry as a Yin-Yang asymmetry (Yang > Yin). -/
-theorem sylva_explains_baryogenesis : True := trivial
+-- TODO(claim): sylva_explains_baryogenesis
 
 /-- **Theorem**: The SYLVA framework explains dark energy as the
     "potential energy" of the SYLVA hierarchy. -/
-theorem sylva_explains_dark_energy : True := trivial
+-- TODO(claim): sylva_explains_dark_energy
 
 -- ============================================================================
 -- Section 7: Research Problems

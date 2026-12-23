@@ -80,7 +80,7 @@ def prediction_no_fifth_force : ExperimentalPrediction :=
 
 /-- **Theorem**: The dark energy prediction follows from the SYLVA
     universal symmetry constraining w = -1. -/
-theorem dark_energy_from_symmetry : True := trivial
+-- TODO(claim): dark_energy_from_symmetry
 
 -- ============================================================================
 -- Section 3: Particle Physics Predictions
@@ -109,7 +109,7 @@ def prediction_higgs_self_coupling : ExperimentalPrediction :=
 
 /-- **Theorem**: The no-new-particles prediction follows from the
     spectral action principle (NCG). -/
-theorem no_new_particles_from_ncc : True := trivial
+-- TODO(claim): no_new_particles_from_ncc
 
 -- ============================================================================
 -- Section 4: Quantum Information Predictions
@@ -193,15 +193,15 @@ def prediction_connection_laws_functors : ExperimentalPrediction :=
 
 /-- **Theorem**: The number of testable predictions is non-decreasing
     as the framework develops. -/
-theorem predictions_non_decreasing : True := trivial
+-- TODO(claim): predictions_non_decreasing
 
 /-- **Theorem**: Every prediction has a falsification criterion
     (Popperian falsifiability). -/
-theorem all_predictions_falsifiable : True := trivial
+-- TODO(claim): all_predictions_falsifiable
 
 /-- **Theorem**: Confidence level "A" predictions are derived from
     first principles, not fitted. -/
-theorem confidence_A_not_fitted : True := trivial
+-- TODO(claim): confidence_A_not_fitted
 
 -- ============================================================================
 -- Section 8: Research Problems

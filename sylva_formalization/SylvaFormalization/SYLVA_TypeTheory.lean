@@ -33,17 +33,17 @@ structure CurryHoward where
   proposition : Type  -- A proposition
   proof : Type  -- a proof (program)
 
-/-- **Theorem**: A → B (implication) corresponds to function type. -/
-theorem implication_is_function : True := trivial
+-- TODO(doc): **Theorem**: A → B (implication) corresponds to function type.
+-- TODO(claim): implication_is_function — was theorem implication_is_function : True := trivial
 
-/-- **Theorem**: A ∧ B (conjunction) corresponds to product type. -/
-theorem conjunction_is_product : True := trivial
+-- TODO(doc): **Theorem**: A ∧ B (conjunction) corresponds to product type.
+-- TODO(claim): conjunction_is_product — was theorem conjunction_is_product : True := trivial
 
-/-- **Theorem**: A ∨ B (disjunction) corresponds to sum type. -/
-theorem disjunction_is_sum : True := trivial
+-- TODO(doc): **Theorem**: A ∨ B (disjunction) corresponds to sum type.
+-- TODO(claim): disjunction_is_sum — was theorem disjunction_is_sum : True := trivial
 
-/-- **Theorem**: ¬A (negation) corresponds to A → Empty. -/
-theorem negation_is_to_empty : True := trivial
+-- TODO(doc): **Theorem**: ¬A (negation) corresponds to A → Empty.
+-- TODO(claim): negation_is_to_empty — was theorem negation_is_to_empty : True := trivial
 
 -- ============================================================================
 -- Section 2: Dependent Types
@@ -54,14 +54,14 @@ structure DependentType where
   index : Type  -- i : I
   fiber : Type → Type  -- A(i)
 
-/-- **Theorem**: Π-types (dependent functions) correspond to ∀. -/
-theorem pi_type_is_forall : True := trivial
+-- TODO(doc): **Theorem**: Π-types (dependent functions) correspond to ∀.
+-- TODO(claim): pi_type_is_forall — was theorem pi_type_is_forall : True := trivial
 
-/-- **Theorem**: Σ-types (dependent pairs) correspond to ∃. -/
-theorem sigma_type_is_exists : True := trivial
+-- TODO(doc): **Theorem**: Σ-types (dependent pairs) correspond to ∃.
+-- TODO(claim): sigma_type_is_exists — was theorem sigma_type_is_exists : True := trivial
 
-/-- **Theorem**: Identity type Id_A(x,y) corresponds to equality. -/
-theorem identity_type_is_equality : True := trivial
+-- TODO(doc): **Theorem**: Identity type Id_A(x,y) corresponds to equality.
+-- TODO(claim): identity_type_is_equality — was theorem identity_type_is_equality : True := trivial
 
 -- ============================================================================
 -- Section 3: Intuitionistic Logic
@@ -69,56 +69,56 @@ theorem identity_type_is_equality : True := trivial
 
 /-- **Theorem**: Intuitionistic logic rejects the law of excluded middle
     (A ∨ ¬A is not provable in general). -/
-theorem lem_not_provable : True := trivial
+-- TODO(claim): lem_not_provable
 
 /-- **Theorem**: Intuitionistic logic rejects double negation elimination
     (¬¬A → A is not provable in general). -/
-theorem dne_not_provable : True := trivial
+-- TODO(claim): dne_not_provable
 
 /-- **Theorem**: Intuitionistic logic is constructive — every proof of
     ∃x. P(x) provides a witness. -/
-theorem intuitionistic_constructive : True := trivial
+-- TODO(claim): intuitionistic_constructive
 
 -- ============================================================================
 -- Section 4: Computation
 -- ============================================================================
 
-/-- **Theorem**: β-reduction: (λx. M) N → M[N/x]. -/
-theorem beta_reduction : True := trivial
+-- TODO(doc): **Theorem**: β-reduction: (λx. M) N → M[N/x].
+-- TODO(claim): beta_reduction — was theorem beta_reduction : True := trivial
 
-/-- **Theorem**: α-equivalence: λx. M = λy. M[y/x]. -/
-theorem alpha_equivalence : True := trivial
+-- TODO(doc): **Theorem**: α-equivalence: λx. M = λy. M[y/x].
+-- TODO(claim): alpha_equivalence — was theorem alpha_equivalence : True := trivial
 
-/-- **Theorem**: η-equivalence: λx. (f x) = f (if x not free in f). -/
-theorem eta_equivalence : True := trivial
+-- TODO(doc): **Theorem**: η-equivalence: λx. (f x) = f (if x not free in f).
+-- TODO(claim): eta_equivalence — was theorem eta_equivalence : True := trivial
 
 -- ============================================================================
 -- Section 5: Strong Normalization
 -- ============================================================================
 
-/-- **Theorem**: Strong normalization — every term reduces to a normal form. -/
-theorem strong_normalization : True := trivial
+-- TODO(doc): **Theorem**: Strong normalization — every term reduces to a normal form.
+-- TODO(claim): strong_normalization — was theorem strong_normalization : True := trivial
 
-/-- **Theorem**: Confluence — reduction order doesn't matter. -/
-theorem confluence : True := trivial
+-- TODO(doc): **Theorem**: Confluence — reduction order doesn't matter.
+-- TODO(claim): confluence — was theorem confluence : True := trivial
 
 /-- **Theorem**: Church-Rosser property — if M →* P and M →* Q, then
     ∃N. P →* N and Q →* N. -/
-theorem church_rosser : True := trivial
+-- TODO(claim): church_rosser
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: The SYLVA framework's Lean formalization IS type theory. -/
-theorem sylva_lean_is_type_theory : True := trivial
+-- TODO(doc): **Theorem**: The SYLVA framework's Lean formalization IS type theory.
+-- TODO(claim): sylva_lean_is_type_theory — was theorem sylva_lean_is_type_theory : True := trivial
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     proposition-program duality (Curry-Howard). -/
-theorem yin_yang_curry_howard : True := trivial
+-- TODO(claim): yin_yang_curry_howard
 
-/-- **Theorem**: The 121 connection laws are type-theoretic isomorphisms. -/
-theorem connection_laws_type_isomorphism : True := trivial
+-- TODO(doc): **Theorem**: The 121 connection laws are type-theoretic isomorphisms.
+-- TODO(claim): connection_laws_type_isomorphism — was theorem connection_laws_type_isomorphism : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

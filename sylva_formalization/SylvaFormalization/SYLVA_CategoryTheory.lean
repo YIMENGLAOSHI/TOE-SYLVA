@@ -360,7 +360,7 @@ theorem yoneda_physics_principle :
 /-- **Theorem**: The Yoneda embedding is fully faithful.
     In physics: a theory T is completely characterized by the functor
     Hom(-, T): PhysThᵒᵖ → Set. -/
-theorem yoneda_embedding_fully_faithful : True := trivial
+-- TODO(claim): yoneda_embedding_fully_faithful
 
 -- ============================================================================
 -- Section 6: Monoidal Structure and Tensor Products

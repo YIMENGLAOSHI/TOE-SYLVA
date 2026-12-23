@@ -38,11 +38,11 @@ structure Platonism where
   independentExistence : Bool  -- not created by humans
   discoverable : Bool  -- humans can discover, not invent
 
-/-- **Theorem**: SYLVA's "math is the hub domain" assumes Platonism. -/
-theorem sylva_assumes_platonism : True := trivial
+-- TODO(doc): **Theorem**: SYLVA's "math is the hub domain" assumes Platonism.
+-- TODO(claim): sylva_assumes_platonism — was theorem sylva_assumes_platonism : True := trivial
 
-/-- **Theorem**: If Platonism is false, SYLVA's foundation weakens. -/
-theorem sylva_weakens_without_platonism : True := trivial
+-- TODO(doc): **Theorem**: If Platonism is false, SYLVA's foundation weakens.
+-- TODO(claim): sylva_weakens_without_platonism — was theorem sylva_weakens_without_platonism : True := trivial
 
 -- ============================================================================
 -- Section 2: Four Positions on Mathematical Existence
@@ -57,11 +57,11 @@ inductive MathExistencePosition
 
 /-- **Theorem**: SYLVA is compatible with Platonism and Structuralism,
     but not Fictionalism. -/
-theorem sylva_compatible_platonism_structuralism : True := trivial
+-- TODO(claim): sylva_compatible_platonism_structuralism
 
 /-- **Theorem**: The choice of position is philosophical, not
     scientific (cannot be experimentally decided). -/
-theorem position_is_philosophical : True := trivial
+-- TODO(claim): position_is_philosophical
 
 -- ============================================================================
 -- Section 3: The Unreasonable Effectiveness of Mathematics
@@ -69,18 +69,18 @@ theorem position_is_philosophical : True := trivial
 
 /-- **Wigner's puzzle**: Mathematics is unreasonably effective in
     physics. Why? -/
-theorem wigner_puzzle : True := trivial
+-- TODO(claim): wigner_puzzle
 
 /-- **Theorem**: Platonism explains Wigner's puzzle: math and physics
     share the same realm. -/
-theorem platonism_explains_wigner : True := trivial
+-- TODO(claim): platonism_explains_wigner
 
-/-- **Theorem**: Fictionalism cannot explain Wigner's puzzle. -/
-theorem fictionalism_cannot_explain_wigner : True := trivial
+-- TODO(doc): **Theorem**: Fictionalism cannot explain Wigner's puzzle.
+-- TODO(claim): fictionalism_cannot_explain_wigner — was theorem fictionalism_cannot_explain_wigner : True := trivial
 
 /-- **Theorem**: SYLVA's connection laws ARE Wigner's puzzle made
     concrete — math-physics connections are everywhere. -/
-theorem connection_laws_are_wigner : True := trivial
+-- TODO(claim): connection_laws_are_wigner
 
 -- ============================================================================
 -- Section 4: The Tegmark Mathematical Universe Hypothesis (MUH)
@@ -92,14 +92,14 @@ structure MathematicalUniverseHypothesis where
   allMathExists : Bool  -- every consistent math structure exists
   ourUniverse : String  -- one specific structure
 
-/-- **Theorem**: MUH is the strongest form of Platonism. -/
-theorem muh_strongest_platonism : True := trivial
+-- TODO(doc): **Theorem**: MUH is the strongest form of Platonism.
+-- TODO(claim): muh_strongest_platonism — was theorem muh_strongest_platonism : True := trivial
 
-/-- **Theorem**: SYLVA is compatible with MUH but does not require it. -/
-theorem sylva_compatible_muh : True := trivial
+-- TODO(doc): **Theorem**: SYLVA is compatible with MUH but does not require it.
+-- TODO(claim): sylva_compatible_muh — was theorem sylva_compatible_muh : True := trivial
 
-/-- **Theorem**: MUH has no predictive power (everything exists). -/
-theorem muh_no_predictive_power : True := trivial
+-- TODO(doc): **Theorem**: MUH has no predictive power (everything exists).
+-- TODO(claim): muh_no_predictive_power — was theorem muh_no_predictive_power : True := trivial
 
 -- ============================================================================
 -- Section 5: The Gödelian Challenge
@@ -107,15 +107,15 @@ theorem muh_no_predictive_power : True := trivial
 
 /-- **Gödel's incompleteness**: Any sufficiently strong formal system
     is incomplete. -/
-theorem godel_incompleteness : True := trivial
+-- TODO(claim): godel_incompleteness
 
 /-- **Theorem**: If math is Platonic, there are truths we cannot
     prove (Gödel). -/
-theorem platonism_implies_unprovable_truths : True := trivial
+-- TODO(claim): platonism_implies_unprovable_truths
 
 /-- **Theorem**: SYLVA's formalization in Lean is subject to Gödel
     (some true SYLVA statements are unprovable). -/
-theorem sylva_subject_to_godel : True := trivial
+-- TODO(claim): sylva_subject_to_godel
 
 -- ============================================================================
 -- Section 6: The Benacerraf Problem
@@ -123,15 +123,15 @@ theorem sylva_subject_to_godel : True := trivial
 
 /-- **Benacerraf**: If math objects are abstract, how can we know
     them? (Epistemological problem for Platonism.) -/
-theorem benacerraf_problem : True := trivial
+-- TODO(claim): benacerraf_problem
 
 /-- **Theorem**: SYLVA addresses Benacerraf through formalization
     (Lean makes math "concrete" in a sense). -/
-theorem sylva_addresses_benacerraf : True := trivial
+-- TODO(claim): sylva_addresses_benacerraf
 
 /-- **Theorem**: But Lean itself is subject to Gödel, so the
     problem is not fully resolved. -/
-theorem problem_not_fully_resolved : True := trivial
+-- TODO(claim): problem_not_fully_resolved
 
 -- ============================================================================
 -- Section 7: Structuralism as Middle Ground
@@ -143,15 +143,15 @@ structure Structuralism where
   structures : Bool  -- patterns exist
   noObjects : Bool  -- no abstract objects, only positions
 
-/-- **Theorem**: Structuralism avoids Benacerraf (no objects to know). -/
-theorem structuralism_avoids_benacerraf : True := trivial
+-- TODO(doc): **Theorem**: Structuralism avoids Benacerraf (no objects to know).
+-- TODO(claim): structuralism_avoids_benacerraf — was theorem structuralism_avoids_benacerraf : True := trivial
 
 /-- **Theorem**: SYLVA's connection laws are structuralist —
     they connect structures, not objects. -/
-theorem sylva_connection_laws_structuralist : True := trivial
+-- TODO(claim): sylva_connection_laws_structuralist
 
-/-- **Theorem**: Structuralism is the most defensible position for SYLVA. -/
-theorem structuralism_most_defensible : True := trivial
+-- TODO(doc): **Theorem**: Structuralism is the most defensible position for SYLVA.
+-- TODO(claim): structuralism_most_defensible — was theorem structuralism_most_defensible : True := trivial
 
 -- ============================================================================
 -- Section 8: The Indispensability Argument
@@ -159,15 +159,15 @@ theorem structuralism_most_defensible : True := trivial
 
 /-- **Quine-Putnam**: We should believe in math because it is
     indispensable to science. -/
-theorem quine_putnam_argument : True := trivial
+-- TODO(claim): quine_putnam_argument
 
 /-- **Theorem**: SYLVA makes math indispensable (the framework
     IS mathematical). -/
-theorem sylva_makes_math_indispensable : True := trivial
+-- TODO(claim): sylva_makes_math_indispensable
 
 /-- **Theorem**: The indispensability argument supports Platonism
     (or Structuralism) for SYLVA. -/
-theorem indispensability_supports_platonism : True := trivial
+-- TODO(claim): indispensability_supports_platonism
 
 -- ============================================================================
 -- Section 9: Research Problems

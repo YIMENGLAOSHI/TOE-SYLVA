@@ -73,6 +73,7 @@ def main(argv=None):
     ap.add_argument("--root", default=".")
     ap.add_argument("--report", default="framework/hollow_demote_dryrun.json")
     ap.add_argument("--apply", action="store_true", help="真正写盘（破坏性）")
+    ap.add_argument("--limit", type=int, default=0, help="只处理前 N 个受影响文件（试点用）")
     ap.add_argument("--confirm-token", default="")
     args = ap.parse_args(argv)
 
@@ -115,7 +116,7 @@ def main(argv=None):
                         "before": t[m.start():m.start() + 220] if m else t[:120],
                         "after": new[m.start():m.start() + 260] if m else new[:140],
                     })
-                if args.apply:
+                if args.apply and (not args.limit or len(per_file) <= args.limit):
                     p.write_text(new, encoding="utf-8")
 
     report = {

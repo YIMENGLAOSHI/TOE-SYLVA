@@ -36,16 +36,16 @@ structure SymplecticManifold where
   closed : Bool  -- dω = 0
   nonDegenerate : Bool  -- ω^n ≠ 0
 
-/-- **Theorem**: Symplectic manifolds are even-dimensional. -/
-theorem symplectic_even_dimension : True := trivial
+-- TODO(doc): **Theorem**: Symplectic manifolds are even-dimensional.
+-- TODO(claim): symplectic_even_dimension — was theorem symplectic_even_dimension : True := trivial
 
 /-- **Theorem**: Darboux's theorem — all symplectic manifolds of the
     same dimension are locally isomorphic. -/
-theorem darboux_theorem : True := trivial
+-- TODO(claim): darboux_theorem
 
 /-- **Theorem**: The cotangent bundle T*Q is canonically symplectic
     with ω = dθ (Liouville form). -/
-theorem cotangent_symplectic : True := trivial
+-- TODO(claim): cotangent_symplectic
 
 -- ============================================================================
 -- Section 2: Hamiltonian Mechanics
@@ -56,16 +56,16 @@ structure HamiltonianVectorField where
   hamiltonian : ℝ → ℝ  -- H
   vectorField : Type  -- X_H
 
-/-- **Theorem**: Hamilton's equations: ẋ = ∂H/∂p, ṗ = -∂H/∂x. -/
-theorem hamiltons_equations : True := trivial
+-- TODO(doc): **Theorem**: Hamilton's equations: ẋ = ∂H/∂p, ṗ = -∂H/∂x.
+-- TODO(claim): hamiltons_equations — was theorem hamiltons_equations : True := trivial
 
 /-- **Theorem**: The Hamiltonian is conserved along its own flow
     (energy conservation). -/
-theorem hamiltonian_conserved : True := trivial
+-- TODO(claim): hamiltonian_conserved
 
 /-- **Theorem**: Liouville's theorem — symplectic flow preserves
     phase space volume. -/
-theorem liouville_theorem : True := trivial
+-- TODO(claim): liouville_theorem
 
 -- ============================================================================
 -- Section 3: Poisson Brackets
@@ -74,14 +74,14 @@ theorem liouville_theorem : True := trivial
 /-- **Poisson bracket**: {f, g} = ω(X_f, X_g). -/
 def poissonBracket (f g : ℝ → ℝ) : ℝ → ℝ := fun _ => 0  -- placeholder
 
-/-- **Theorem**: The Poisson bracket satisfies the Jacobi identity. -/
-theorem poisson_jacobi : True := trivial
+-- TODO(doc): **Theorem**: The Poisson bracket satisfies the Jacobi identity.
+-- TODO(claim): poisson_jacobi — was theorem poisson_jacobi : True := trivial
 
-/-- **Theorem**: The Poisson bracket makes C∞(M) a Lie algebra. -/
-theorem poisson_lie_algebra : True := trivial
+-- TODO(doc): **Theorem**: The Poisson bracket makes C∞(M) a Lie algebra.
+-- TODO(claim): poisson_lie_algebra — was theorem poisson_lie_algebra : True := trivial
 
-/-- **Theorem**: {f, g} = 0 iff f and g are in involution. -/
-theorem involution : True := trivial
+-- TODO(doc): **Theorem**: {f, g} = 0 iff f and g are in involution.
+-- TODO(claim): involution — was theorem involution : True := trivial
 
 -- ============================================================================
 -- Section 4: Moment Maps and Symmetry
@@ -92,15 +92,15 @@ structure MomentMap where
   map : Type  -- μ: M → g*
   equivariant : Bool  -- μ is equivariant
 
-/-- **Theorem**: The moment map encodes Hamiltonian group actions. -/
-theorem moment_map_encodes_action : True := trivial
+-- TODO(doc): **Theorem**: The moment map encodes Hamiltonian group actions.
+-- TODO(claim): moment_map_encodes_action — was theorem moment_map_encodes_action : True := trivial
 
 /-- **Theorem**: Noether's theorem — every symmetry has a conserved
     quantity (the moment map component). -/
-theorem noether_symplectic : True := trivial
+-- TODO(claim): noether_symplectic
 
-/-- **Theorem**: Symplectic reduction — M//G = μ⁻¹(0)/G is symplectic. -/
-theorem symplectic_reduction : True := trivial
+-- TODO(doc): **Theorem**: Symplectic reduction — M//G = μ⁻¹(0)/G is symplectic.
+-- TODO(claim): symplectic_reduction — was theorem symplectic_reduction : True := trivial
 
 -- ============================================================================
 -- Section 5: Contact Geometry
@@ -112,16 +112,16 @@ structure ContactManifold where
   contactForm : Type  -- α
   maximallyNonIntegrable : Bool
 
-/-- **Theorem**: Contact manifolds are odd-dimensional. -/
-theorem contact_odd_dimension : True := trivial
+-- TODO(doc): **Theorem**: Contact manifolds are odd-dimensional.
+-- TODO(claim): contact_odd_dimension — was theorem contact_odd_dimension : True := trivial
 
 /-- **Theorem**: The symplectization of a contact manifold is
     symplectic. -/
-theorem symplectization : True := trivial
+-- TODO(claim): symplectization
 
 /-- **Theorem**: Contact geometry describes thermodynamics (Legendre
     transform). -/
-theorem contact_thermodynamics : True := trivial
+-- TODO(claim): contact_thermodynamics
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
@@ -129,15 +129,15 @@ theorem contact_thermodynamics : True := trivial
 
 /-- **Theorem**: Symplectic geometry is the SYLVA dynamics principle
     made geometric. -/
-theorem symplectic_is_dynamics : True := trivial
+-- TODO(claim): symplectic_is_dynamics
 
 /-- **Theorem**: The SYLVA Yin-Yang duality is the
     position-momentum duality (q vs p). -/
-theorem yin_yang_position_momentum : True := trivial
+-- TODO(claim): yin_yang_position_momentum
 
 /-- **Theorem**: The 121 connection laws are symplectomorphisms —
     they preserve the symplectic structure. -/
-theorem connection_laws_symplectomorphisms : True := trivial
+-- TODO(claim): connection_laws_symplectomorphisms
 
 -- ============================================================================
 -- Section 7: Research Problems

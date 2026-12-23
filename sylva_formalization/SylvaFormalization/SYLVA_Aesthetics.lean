@@ -28,8 +28,8 @@ namespace Sylva.Aesthetics
 
 --  Classical theories: harmony, proportion, and unity in variety. Kant's disinterested pleasure and the sublime. Schopenhauer's aesthetic contemplation. 
 
-/-- **Theorem**: Kant: aesthetic pleasure is disinterested, without desire for the object. -/
-theorem kant_disinterested_pleasure : True := trivial
+-- TODO(doc): **Theorem**: Kant: aesthetic pleasure is disinterested, without desire for the object.
+-- TODO(claim): kant_disinterested_pleasure — was theorem kant_disinterested_pleasure : True := trivial
 
 -- ============================================================================
 -- Section 2: The Definition of Art
@@ -37,11 +37,11 @@ theorem kant_disinterested_pleasure : True := trivial
 
 --  Institutional theory (Danto, Dickie), historical definition (Levinson), and cluster concepts. The problem of borderline cases and anti-art. 
 
-/-- **Theorem**: Kant: aesthetic judgments claim universal validity despite subjectivity. -/
-theorem kant_universal_validity : True := trivial
+-- TODO(doc): **Theorem**: Kant: aesthetic judgments claim universal validity despite subjectivity.
+-- TODO(claim): kant_universal_validity — was theorem kant_universal_validity : True := trivial
 
-/-- **Theorem**: Kant: sensus communis grounds the universal claim of taste. -/
-theorem sensus_communis : True := trivial
+-- TODO(doc): **Theorem**: Kant: sensus communis grounds the universal claim of taste.
+-- TODO(claim): sensus_communis — was theorem sensus_communis : True := trivial
 
 -- ============================================================================
 -- Section 3: Aesthetic Experience
@@ -49,11 +49,11 @@ theorem sensus_communis : True := trivial
 
 --  Bullough's psychical distance. The aesthetic attitude controversy. Flow states and aesthetic absorption. 
 
-/-- **Theorem**: Burke: sublime arises from terror and vastness producing awe. -/
-theorem burke_sublime : True := trivial
+-- TODO(doc): **Theorem**: Burke: sublime arises from terror and vastness producing awe.
+-- TODO(claim): burke_sublime — was theorem burke_sublime : True := trivial
 
-/-- **Theorem**: Kant: mathematical sublime overwhelms imagination before reason. -/
-theorem kant_mathematical_sublime : True := trivial
+-- TODO(doc): **Theorem**: Kant: mathematical sublime overwhelms imagination before reason.
+-- TODO(claim): kant_mathematical_sublime — was theorem kant_mathematical_sublime : True := trivial
 
 -- ============================================================================
 -- Section 4: Mathematical Beauty
@@ -61,11 +61,11 @@ theorem kant_mathematical_sublime : True := trivial
 
 --  Hardy's apology: beauty as criterion for serious mathematics. The roles of elegance, depth, and unexpectedness. Dirac's beauty principle. 
 
-/-- **Theorem**: Kant: dynamical sublime reveals moral superiority over nature. -/
-theorem kant_dynamical_sublime : True := trivial
+-- TODO(doc): **Theorem**: Kant: dynamical sublime reveals moral superiority over nature.
+-- TODO(claim): kant_dynamical_sublime — was theorem kant_dynamical_sublime : True := trivial
 
-/-- **Theorem**: Hardy: beauty is a criterion for serious mathematics. -/
-theorem hardy_beauty_criterion : True := trivial
+-- TODO(doc): **Theorem**: Hardy: beauty is a criterion for serious mathematics.
+-- TODO(claim): hardy_beauty_criterion — was theorem hardy_beauty_criterion : True := trivial
 
 -- ============================================================================
 -- Section 5: Symmetry and Beauty
@@ -73,11 +73,11 @@ theorem hardy_beauty_criterion : True := trivial
 
 --  Symmetry as aesthetic principle in art and nature. Weyl's analysis. The tension between symmetry and asymmetry in composition. 
 
-/-- **Theorem**: Dirac: prefer the more mathematically beautiful theory. -/
-theorem dirac_beauty_principle : True := trivial
+-- TODO(doc): **Theorem**: Dirac: prefer the more mathematically beautiful theory.
+-- TODO(claim): dirac_beauty_principle — was theorem dirac_beauty_principle : True := trivial
 
-/-- **Theorem**: Weyl: symmetry is a powerful aesthetic and scientific principle. -/
-theorem weyl_symmetry_beauty : True := trivial
+-- TODO(doc): **Theorem**: Weyl: symmetry is a powerful aesthetic and scientific principle.
+-- TODO(claim): weyl_symmetry_beauty — was theorem weyl_symmetry_beauty : True := trivial
 
 -- ============================================================================
 -- Section 6: The Sublime
@@ -85,11 +85,11 @@ theorem weyl_symmetry_beauty : True := trivial
 
 --  Burke and Kant on the sublime: overwhelming magnitude and power. The mathematical and dynamical sublime. Sublimity in modern science. 
 
-/-- **Theorem**: Danto/Dickie: art status conferred by artworld institution. -/
-theorem danto_institutional_theory : True := trivial
+-- TODO(doc): **Theorem**: Danto/Dickie: art status conferred by artworld institution.
+-- TODO(claim): danto_institutional_theory — was theorem danto_institutional_theory : True := trivial
 
-/-- **Theorem**: Levinson: art is what is intended for regard as pre-existing art. -/
-theorem levinson_historical : True := trivial
+-- TODO(doc): **Theorem**: Levinson: art is what is intended for regard as pre-existing art.
+-- TODO(claim): levinson_historical — was theorem levinson_historical : True := trivial
 
 -- ============================================================================
 -- Section 7: Aesthetic Judgment
@@ -97,11 +97,11 @@ theorem levinson_historical : True := trivial
 
 --  Kant: judgments of taste are subjective but claim universal validity. The sensus communis and aesthetic normativity. 
 
-/-- **Theorem**: Bullough: aesthetic experience requires psychical distance from practical concerns. -/
-theorem bullough_psychical_distance : True := trivial
+-- TODO(doc): **Theorem**: Bullough: aesthetic experience requires psychical distance from practical concerns.
+-- TODO(claim): bullough_psychical_distance — was theorem bullough_psychical_distance : True := trivial
 
-/-- **Theorem**: Tolstoy: art is communication of emotion from artist to audience. -/
-theorem tolstoy_expression : True := trivial
+-- TODO(doc): **Theorem**: Tolstoy: art is communication of emotion from artist to audience.
+-- TODO(claim): tolstoy_expression — was theorem tolstoy_expression : True := trivial
 
 -- ============================================================================
 -- Section 8: Art and Emotion
@@ -109,24 +109,24 @@ theorem tolstoy_expression : True := trivial
 
 --  Expression theories (Tolstoy, Collingwood). Arousal theory. The paradox of fiction: why we feel for fictional characters. 
 
-/-- **Theorem**: Collingwood: art is clarification of emotion, not arousal. -/
-theorem collingwood_expression : True := trivial
+-- TODO(doc): **Theorem**: Collingwood: art is clarification of emotion, not arousal.
+-- TODO(claim): collingwood_expression — was theorem collingwood_expression : True := trivial
 
-/-- **Theorem**: Paradox of fiction: we feel real emotions for fictional characters. -/
-theorem paradox_of_fiction : True := trivial
+-- TODO(doc): **Theorem**: Paradox of fiction: we feel real emotions for fictional characters.
+-- TODO(claim): paradox_of_fiction — was theorem paradox_of_fiction : True := trivial
 
 -- ============================================================================
 -- Section 9: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: SYLVA symmetry principle: beauty tracks underlying symmetry structure. -/
-theorem sylva_symmetry_beauty : True := trivial
+-- TODO(doc): **Theorem**: SYLVA symmetry principle: beauty tracks underlying symmetry structure.
+-- TODO(claim): sylva_symmetry_beauty — was theorem sylva_symmetry_beauty : True := trivial
 
-/-- **Theorem**: SYLVA: mathematical elegance is a guide to truth. -/
-theorem sylva_elegance_truth : True := trivial
+-- TODO(doc): **Theorem**: SYLVA: mathematical elegance is a guide to truth.
+-- TODO(claim): sylva_elegance_truth — was theorem sylva_elegance_truth : True := trivial
 
-/-- **Theorem**: SYLVA hierarchy: aesthetic experience occupies a high emergent level. -/
-theorem sylva_hierarchy_aesthetic : True := trivial
+-- TODO(doc): **Theorem**: SYLVA hierarchy: aesthetic experience occupies a high emergent level.
+-- TODO(claim): sylva_hierarchy_aesthetic — was theorem sylva_hierarchy_aesthetic : True := trivial
 
 -- ============================================================================
 -- Section 10: Research Problems

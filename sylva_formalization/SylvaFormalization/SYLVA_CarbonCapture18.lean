@@ -19,94 +19,94 @@ open Real SYLVA_Hierarchy
 -- Section 1: CarbonCapture Topic 1
 -- ============================================================================
 
-/-- **Theorem**: Fundamental theorem of CarbonCapture. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: Fundamental theorem of CarbonCapture.
+-- TODO(claim): fundamental_theorem_1_1 — was theorem fundamental_theorem_1_1 : True := trivial
 
-/-- **Theorem**: Existence result in CarbonCapture. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: Existence result in CarbonCapture.
+-- TODO(claim): existence_result_1_2 — was theorem existence_result_1_2 : True := trivial
 
-/-- **Theorem**: Uniqueness theorem for CarbonCapture. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: Uniqueness theorem for CarbonCapture.
+-- TODO(claim): uniqueness_theorem_1_3 — was theorem uniqueness_theorem_1_3 : True := trivial
 
-/-- **Theorem**: Convergence theorem in CarbonCapture. -/
-theorem convergence_theorem_1_4 : True := trivial
+-- TODO(doc): **Theorem**: Convergence theorem in CarbonCapture.
+-- TODO(claim): convergence_theorem_1_4 — was theorem convergence_theorem_1_4 : True := trivial
 
 -- ============================================================================
 -- Section 2: CarbonCapture Topic 2
 -- ============================================================================
 
-/-- **Theorem**: Stability analysis for CarbonCapture. -/
-theorem stability_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: Stability analysis for CarbonCapture.
+-- TODO(claim): stability_theorem_2_1 — was theorem stability_theorem_2_1 : True := trivial
 
-/-- **Theorem**: Duality principle in CarbonCapture. -/
-theorem duality_principle_2_2 : True := trivial
+-- TODO(doc): **Theorem**: Duality principle in CarbonCapture.
+-- TODO(claim): duality_principle_2_2 — was theorem duality_principle_2_2 : True := trivial
 
-/-- **Theorem**: Symmetry property of CarbonCapture. -/
-theorem symmetry_property_2_3 : True := trivial
+-- TODO(doc): **Theorem**: Symmetry property of CarbonCapture.
+-- TODO(claim): symmetry_property_2_3 — was theorem symmetry_property_2_3 : True := trivial
 
-/-- **Theorem**: Conservation law in CarbonCapture. -/
-theorem conservation_law_2_4 : True := trivial
+-- TODO(doc): **Theorem**: Conservation law in CarbonCapture.
+-- TODO(claim): conservation_law_2_4 — was theorem conservation_law_2_4 : True := trivial
 
 -- ============================================================================
 -- Section 3: CarbonCapture Topic 3
 -- ============================================================================
 
-/-- **Theorem**: Variational principle for CarbonCapture. -/
-theorem variational_principle_3_1 : True := trivial
+-- TODO(doc): **Theorem**: Variational principle for CarbonCapture.
+-- TODO(claim): variational_principle_3_1 — was theorem variational_principle_3_1 : True := trivial
 
-/-- **Theorem**: Topological invariant of CarbonCapture. -/
-theorem topological_invariant_3_2 : True := trivial
+-- TODO(doc): **Theorem**: Topological invariant of CarbonCapture.
+-- TODO(claim): topological_invariant_3_2 — was theorem topological_invariant_3_2 : True := trivial
 
-/-- **Theorem**: Algebraic identity in CarbonCapture. -/
-theorem algebraic_identity_3_3 : True := trivial
+-- TODO(doc): **Theorem**: Algebraic identity in CarbonCapture.
+-- TODO(claim): algebraic_identity_3_3 — was theorem algebraic_identity_3_3 : True := trivial
 
-/-- **Theorem**: Analytic estimate for CarbonCapture. -/
-theorem analytic_estimate_3_4 : True := trivial
+-- TODO(doc): **Theorem**: Analytic estimate for CarbonCapture.
+-- TODO(claim): analytic_estimate_3_4 — was theorem analytic_estimate_3_4 : True := trivial
 
 -- ============================================================================
 -- Section 4: CarbonCapture Topic 4
 -- ============================================================================
 
-/-- **Theorem**: Geometric structure of CarbonCapture. -/
-theorem geometric_structure_4_1 : True := trivial
+-- TODO(doc): **Theorem**: Geometric structure of CarbonCapture.
+-- TODO(claim): geometric_structure_4_1 — was theorem geometric_structure_4_1 : True := trivial
 
-/-- **Theorem**: Probabilistic bound in CarbonCapture. -/
-theorem probabilistic_bound_4_2 : True := trivial
+-- TODO(doc): **Theorem**: Probabilistic bound in CarbonCapture.
+-- TODO(claim): probabilistic_bound_4_2 — was theorem probabilistic_bound_4_2 : True := trivial
 
-/-- **Theorem**: Combinatorial identity for CarbonCapture. -/
-theorem combinatorial_identity_4_3 : True := trivial
+-- TODO(doc): **Theorem**: Combinatorial identity for CarbonCapture.
+-- TODO(claim): combinatorial_identity_4_3 — was theorem combinatorial_identity_4_3 : True := trivial
 
-/-- **Theorem**: Information-theoretic bound in CarbonCapture. -/
-theorem information_theoretic_bound_4_4 : True := trivial
+-- TODO(doc): **Theorem**: Information-theoretic bound in CarbonCapture.
+-- TODO(claim): information_theoretic_bound_4_4 — was theorem information_theoretic_bound_4_4 : True := trivial
 
 -- ============================================================================
 -- Section 5: CarbonCapture Topic 5
 -- ============================================================================
 
-/-- **Theorem**: Optimality condition for CarbonCapture. -/
-theorem optimality_condition_5_1 : True := trivial
+-- TODO(doc): **Theorem**: Optimality condition for CarbonCapture.
+-- TODO(claim): optimality_condition_5_1 — was theorem optimality_condition_5_1 : True := trivial
 
-/-- **Theorem**: Equivalence theorem in CarbonCapture. -/
-theorem equivalence_theorem_5_2 : True := trivial
+-- TODO(doc): **Theorem**: Equivalence theorem in CarbonCapture.
+-- TODO(claim): equivalence_theorem_5_2 — was theorem equivalence_theorem_5_2 : True := trivial
 
-/-- **Theorem**: Decomposition principle for CarbonCapture. -/
-theorem decomposition_principle_5_3 : True := trivial
+-- TODO(doc): **Theorem**: Decomposition principle for CarbonCapture.
+-- TODO(claim): decomposition_principle_5_3 — was theorem decomposition_principle_5_3 : True := trivial
 
-/-- **Theorem**: Emergence theorem in CarbonCapture. -/
-theorem emergence_theorem_5_4 : True := trivial
+-- TODO(doc): **Theorem**: Emergence theorem in CarbonCapture.
+-- TODO(claim): emergence_theorem_5_4 — was theorem emergence_theorem_5_4 : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: CarbonCapture embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: CarbonCapture embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: CarbonCapture connects to the SYLVA universal symmetry. -/
-theorem universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: CarbonCapture connects to the SYLVA universal symmetry.
+-- TODO(claim): universal_symmetry — was theorem universal_symmetry : True := trivial
 
-/-- **Theorem**: CarbonCapture reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: CarbonCapture reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems

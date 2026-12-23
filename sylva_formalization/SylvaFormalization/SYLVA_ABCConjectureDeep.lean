@@ -29,97 +29,97 @@ structure ABCConjectureDeepStructure where
 -- Section 2: Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: ABC猜想深度的existence_theorem. -/
-theorem existence_theorem : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的existence_theorem.
+-- TODO(claim): existence_theorem — was -- TODO(claim): existence_theorem
 
-/-- **Theorem**: ABC猜想深度的uniqueness_theorem. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的uniqueness_theorem.
+-- TODO(claim): uniqueness_theorem — was -- TODO(claim): uniqueness_theorem
 
-/-- **Theorem**: ABC猜想深度的convergence_theorem. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的convergence_theorem.
+-- TODO(claim): convergence_theorem — was -- TODO(claim): convergence_theorem
 
-/-- **Theorem**: ABC猜想深度的stability_theorem. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的stability_theorem.
+-- TODO(claim): stability_theorem — was -- TODO(claim): stability_theorem
 
 -- ============================================================================
 -- Section 3: Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: ABC猜想深度的duality_principle. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的duality_principle.
+-- TODO(claim): duality_principle — was -- TODO(claim): duality_principle
 
-/-- **Theorem**: ABC猜想深度的symmetry_property. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的symmetry_property.
+-- TODO(claim): symmetry_property — was -- TODO(claim): symmetry_property
 
-/-- **Theorem**: ABC猜想深度的conservation_law. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的conservation_law.
+-- TODO(claim): conservation_law — was -- TODO(claim): conservation_law
 
-/-- **Theorem**: ABC猜想深度的variational_principle. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的variational_principle.
+-- TODO(claim): variational_principle — was -- TODO(claim): variational_principle
 
 -- ============================================================================
 -- Section 4: Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: ABC猜想深度的topological_invariant. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的topological_invariant.
+-- TODO(claim): topological_invariant — was -- TODO(claim): topological_invariant
 
-/-- **Theorem**: ABC猜想深度的algebraic_identity. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的algebraic_identity.
+-- TODO(claim): algebraic_identity — was -- TODO(claim): algebraic_identity
 
-/-- **Theorem**: ABC猜想深度的analytic_estimate. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的analytic_estimate.
+-- TODO(claim): analytic_estimate — was -- TODO(claim): analytic_estimate
 
-/-- **Theorem**: ABC猜想深度的geometric_structure. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的geometric_structure.
+-- TODO(claim): geometric_structure — was -- TODO(claim): geometric_structure
 
 -- ============================================================================
 -- Section 5: Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: ABC猜想深度的probabilistic_bound. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的probabilistic_bound.
+-- TODO(claim): probabilistic_bound — was -- TODO(claim): probabilistic_bound
 
-/-- **Theorem**: ABC猜想深度的combinatorial_identity. -/
-theorem combinatorial_identity : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的combinatorial_identity.
+-- TODO(claim): combinatorial_identity — was -- TODO(claim): combinatorial_identity
 
-/-- **Theorem**: ABC猜想深度的spectral_property. -/
-theorem spectral_property : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的spectral_property.
+-- TODO(claim): spectral_property — was -- TODO(claim): spectral_property
 
-/-- **Theorem**: ABC猜想深度的dynamical_equation. -/
-theorem dynamical_equation : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的dynamical_equation.
+-- TODO(claim): dynamical_equation — was -- TODO(claim): dynamical_equation
 
 -- ============================================================================
 -- Section 6: Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: ABC猜想深度的quantum_correspondence. -/
-theorem quantum_correspondence : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的quantum_correspondence.
+-- TODO(claim): quantum_correspondence — was -- TODO(claim): quantum_correspondence
 
-/-- **Theorem**: ABC猜想深度的information_bound. -/
-theorem information_bound : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的information_bound.
+-- TODO(claim): information_bound — was -- TODO(claim): information_bound
 
-/-- **Theorem**: ABC猜想深度的computational_complexity. -/
-theorem computational_complexity : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的computational_complexity.
+-- TODO(claim): computational_complexity — was -- TODO(claim): computational_complexity
 
-/-- **Theorem**: ABC猜想深度的physical_prediction. -/
-theorem physical_prediction : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度的physical_prediction.
+-- TODO(claim): physical_prediction — was -- TODO(claim): physical_prediction
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: ABC猜想深度体现了SYLVA的Yin-Yang二元性. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度体现了SYLVA的Yin-Yang二元性.
+-- TODO(claim): yin_yang_duality — was -- TODO(claim): yin_yang_duality
 
-/-- **Theorem**: ABC猜想深度体现了SYLVA的层级涌现原理. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度体现了SYLVA的层级涌现原理.
+-- TODO(claim): hierarchical_emergence — was -- TODO(claim): hierarchical_emergence
 
-/-- **Theorem**: ABC猜想深度连接SYLVA的121个连接律. -/
-theorem connection_law_unity : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度连接SYLVA的121个连接律.
+-- TODO(claim): connection_law_unity — was -- TODO(claim): connection_law_unity
 
-/-- **Theorem**: ABC猜想深度体现SYLVA的通用对称性. -/
-theorem universal_symmetry : True := trivial
+-- TODO(doc): **Theorem**: ABC猜想深度体现SYLVA的通用对称性.
+-- TODO(claim): universal_symmetry — was -- TODO(claim): universal_symmetry
 
 -- ============================================================================
 -- Section 8: Research Problems

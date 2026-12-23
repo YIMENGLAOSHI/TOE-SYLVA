@@ -266,7 +266,7 @@ namespace RHAux
 
 /-- The first four zeros being on critical line is trivially true
     (this is a placeholder for numerical verification) -/
-@[simp] theorem first_four_zeros_placeholder : True := trivial
+@[simp] -- TODO(claim): first_four_zeros_placeholder
 
 end RHAux
 

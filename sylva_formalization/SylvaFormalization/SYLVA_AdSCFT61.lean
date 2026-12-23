@@ -19,89 +19,89 @@ open Real SYLVA_Hierarchy
 -- Section 1: Core Theorems Group 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental_theorem in AdSCFT6 module 1. -/
-theorem fundamental_theorem_1_1 : True := trivial
+-- TODO(doc): **Theorem**: fundamental_theorem in AdSCFT6 module 1.
+-- TODO(claim): fundamental_theorem_1_1 — was -- TODO(claim): fundamental_theorem_1_1
 
-/-- **Theorem**: existence_result in AdSCFT6 module 1. -/
-theorem existence_result_1_2 : True := trivial
+-- TODO(doc): **Theorem**: existence_result in AdSCFT6 module 1.
+-- TODO(claim): existence_result_1_2 — was -- TODO(claim): existence_result_1_2
 
-/-- **Theorem**: uniqueness_theorem in AdSCFT6 module 1. -/
-theorem uniqueness_theorem_1_3 : True := trivial
+-- TODO(doc): **Theorem**: uniqueness_theorem in AdSCFT6 module 1.
+-- TODO(claim): uniqueness_theorem_1_3 — was -- TODO(claim): uniqueness_theorem_1_3
 
 -- ============================================================================
 -- Section 2: Core Theorems Group 2
 -- ============================================================================
 
-/-- **Theorem**: convergence_theorem in AdSCFT6 module 1. -/
-theorem convergence_theorem_2_1 : True := trivial
+-- TODO(doc): **Theorem**: convergence_theorem in AdSCFT6 module 1.
+-- TODO(claim): convergence_theorem_2_1 — was -- TODO(claim): convergence_theorem_2_1
 
-/-- **Theorem**: stability_theorem in AdSCFT6 module 1. -/
-theorem stability_theorem_2_2 : True := trivial
+-- TODO(doc): **Theorem**: stability_theorem in AdSCFT6 module 1.
+-- TODO(claim): stability_theorem_2_2 — was -- TODO(claim): stability_theorem_2_2
 
-/-- **Theorem**: duality_principle in AdSCFT6 module 1. -/
-theorem duality_principle_2_3 : True := trivial
+-- TODO(doc): **Theorem**: duality_principle in AdSCFT6 module 1.
+-- TODO(claim): duality_principle_2_3 — was -- TODO(claim): duality_principle_2_3
 
 -- ============================================================================
 -- Section 3: Core Theorems Group 3
 -- ============================================================================
 
-/-- **Theorem**: symmetry_property in AdSCFT6 module 1. -/
-theorem symmetry_property_3_1 : True := trivial
+-- TODO(doc): **Theorem**: symmetry_property in AdSCFT6 module 1.
+-- TODO(claim): symmetry_property_3_1 — was -- TODO(claim): symmetry_property_3_1
 
-/-- **Theorem**: conservation_law in AdSCFT6 module 1. -/
-theorem conservation_law_3_2 : True := trivial
+-- TODO(doc): **Theorem**: conservation_law in AdSCFT6 module 1.
+-- TODO(claim): conservation_law_3_2 — was -- TODO(claim): conservation_law_3_2
 
-/-- **Theorem**: variational_principle in AdSCFT6 module 1. -/
-theorem variational_principle_3_3 : True := trivial
+-- TODO(doc): **Theorem**: variational_principle in AdSCFT6 module 1.
+-- TODO(claim): variational_principle_3_3 — was -- TODO(claim): variational_principle_3_3
 
 -- ============================================================================
 -- Section 4: Core Theorems Group 4
 -- ============================================================================
 
-/-- **Theorem**: topological_invariant in AdSCFT6 module 1. -/
-theorem topological_invariant_4_1 : True := trivial
+-- TODO(doc): **Theorem**: topological_invariant in AdSCFT6 module 1.
+-- TODO(claim): topological_invariant_4_1 — was -- TODO(claim): topological_invariant_4_1
 
-/-- **Theorem**: algebraic_identity in AdSCFT6 module 1. -/
-theorem algebraic_identity_4_2 : True := trivial
+-- TODO(doc): **Theorem**: algebraic_identity in AdSCFT6 module 1.
+-- TODO(claim): algebraic_identity_4_2 — was -- TODO(claim): algebraic_identity_4_2
 
-/-- **Theorem**: analytic_estimate in AdSCFT6 module 1. -/
-theorem analytic_estimate_4_3 : True := trivial
+-- TODO(doc): **Theorem**: analytic_estimate in AdSCFT6 module 1.
+-- TODO(claim): analytic_estimate_4_3 — was -- TODO(claim): analytic_estimate_4_3
 
 -- ============================================================================
 -- Section 5: Core Theorems Group 5
 -- ============================================================================
 
-/-- **Theorem**: geometric_structure in AdSCFT6 module 1. -/
-theorem geometric_structure_5_1 : True := trivial
+-- TODO(doc): **Theorem**: geometric_structure in AdSCFT6 module 1.
+-- TODO(claim): geometric_structure_5_1 — was -- TODO(claim): geometric_structure_5_1
 
-/-- **Theorem**: probabilistic_bound in AdSCFT6 module 1. -/
-theorem probabilistic_bound_5_2 : True := trivial
+-- TODO(doc): **Theorem**: probabilistic_bound in AdSCFT6 module 1.
+-- TODO(claim): probabilistic_bound_5_2 — was -- TODO(claim): probabilistic_bound_5_2
 
-/-- **Theorem**: combinatorial_identity in AdSCFT6 module 1. -/
-theorem combinatorial_identity_5_3 : True := trivial
+-- TODO(doc): **Theorem**: combinatorial_identity in AdSCFT6 module 1.
+-- TODO(claim): combinatorial_identity_5_3 — was -- TODO(claim): combinatorial_identity_5_3
 
 -- ============================================================================
 -- Section 6: Core Theorems Group 6
 -- ============================================================================
 
-/-- **Theorem**: dynamical_stability in AdSCFT6 module 1. -/
-theorem dynamical_stability_6_1 : True := trivial
+-- TODO(doc): **Theorem**: dynamical_stability in AdSCFT6 module 1.
+-- TODO(claim): dynamical_stability_6_1 — was -- TODO(claim): dynamical_stability_6_1
 
-/-- **Theorem**: information_theoretic_bound in AdSCFT6 module 1. -/
-theorem information_theoretic_bound_6_2 : True := trivial
+-- TODO(doc): **Theorem**: information_theoretic_bound in AdSCFT6 module 1.
+-- TODO(claim): information_theoretic_bound_6_2 — was -- TODO(claim): information_theoretic_bound_6_2
 
-/-- **Theorem**: complexity_result in AdSCFT6 module 1. -/
-theorem complexity_result_6_3 : True := trivial
+-- TODO(doc): **Theorem**: complexity_result in AdSCFT6 module 1.
+-- TODO(claim): complexity_result_6_3 — was -- TODO(claim): complexity_result_6_3
 
 -- ============================================================================
 -- Section 7: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: AdSCFT6 embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT6 embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was -- TODO(claim): yin_yang_duality
 
-/-- **Theorem**: AdSCFT6 reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: AdSCFT6 reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was -- TODO(claim): hierarchical_emergence
 
 -- ============================================================================
 -- Section 8: Research Problems

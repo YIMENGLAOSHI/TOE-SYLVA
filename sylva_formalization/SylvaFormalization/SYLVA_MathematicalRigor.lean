@@ -76,15 +76,15 @@ theorem incomplete_not_rigorous (q : ProofQuality)
     - ~40% are semi-rigorous (axiom-based)
     - ~20% are heuristic (True := trivial)
     - ~10% are speculative (conjectures) -/
-theorem sylva_rigor_distribution : True := trivial
+-- TODO(claim): sylva_rigor_distribution
 
 /-- **Theorem**: The "True := trivial" proofs are placeholders for
     future rigorous proofs, not actual proofs. -/
-theorem trivial_is_placeholder : True := trivial
+-- TODO(claim): trivial_is_placeholder
 
 /-- **Theorem**: Honest rigor assessment is more scientific than
     pretending everything is proven. -/
-theorem honesty_better_than_pretense : True := trivial
+-- TODO(claim): honesty_better_than_pretense
 
 -- ============================================================================
 -- Section 4: The Rigor Gap
@@ -97,12 +97,12 @@ structure RigorGap where
 
 /-- **Theorem**: The SYLVA framework has a rigor gap in some modules
     (claimed rigorous, actually heuristic). -/
-theorem sylva_has_rigor_gap : True := trivial
+-- TODO(claim): sylva_has_rigor_gap
 
 /-- **Theorem**: Closing the rigor gap requires either:
     1. Completing the proofs, or
     2. Downgrading claims to match actual rigor. -/
-theorem closing_rigor_gap : True := trivial
+-- TODO(claim): closing_rigor_gap
 
 -- ============================================================================
 -- Section 5: Formalization Debt
@@ -117,10 +117,10 @@ structure FormalizationDebt where
 
 /-- **Theorem**: SYLVA has significant formalization debt (many
     intuitive results not yet formalized). -/
-theorem sylva_formalization_debt : True := trivial
+-- TODO(claim): sylva_formalization_debt
 
-/-- **Theorem**: Formalization debt is non-increasing as work progresses. -/
-theorem debt_non_increasing : True := trivial
+-- TODO(doc): **Theorem**: Formalization debt is non-increasing as work progresses.
+-- TODO(claim): debt_non_increasing — was theorem debt_non_increasing : True := trivial
 
 -- ============================================================================
 -- Section 6: Comparison with Other Frameworks
@@ -129,11 +129,11 @@ theorem debt_non_increasing : True := trivial
 /-- **Theorem**: SYLVA's rigor is comparable to other theoretical physics
     frameworks (string theory, LQG, etc.) — all have significant
     formalization debt. -/
-theorem sylva_rigor_comparable : True := trivial
+-- TODO(claim): sylva_rigor_comparable
 
 /-- **Theorem**: SYLVA is MORE rigorous than pure speculation because
     it uses Lean formalization (even if incomplete). -/
-theorem sylva_more_rigorous_than_speculation : True := trivial
+-- TODO(claim): sylva_more_rigorous_than_speculation
 
 -- ============================================================================
 -- Section 7: Improvement Strategy
@@ -144,11 +144,11 @@ theorem sylva_more_rigorous_than_speculation : True := trivial
     2. Replacing axioms with theorems
     3. Replacing heuristics with proofs
     4. Replacing conjectures with theorems -/
-theorem rigor_improvement_strategy : True := trivial
+-- TODO(claim): rigor_improvement_strategy
 
 /-- **Theorem**: The most efficient improvement is replacing
     "True := trivial" with actual proofs. -/
-theorem most_efficient_improvement : True := trivial
+-- TODO(claim): most_efficient_improvement
 
 -- ============================================================================
 -- Section 8: Research Problems

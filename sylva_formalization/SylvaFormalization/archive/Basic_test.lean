@@ -117,117 +117,117 @@ def test_MetaAxiom_description (m : MetaAxiom) : String := m.description
 -- SECTION 6: GF3 Theorem Compilation Tests
 -- ============================================
 
-lemma compile_test_GF3_elems : True := by trivial
+-- TODO(claim): compile_test_GF3_elems
 #check GF3.elems
 
 -- ============================================
 -- SECTION 7: Phi Theorem Compilation Tests
 -- ============================================
 
-lemma compile_test_phi_sq_eq_phi_add_one : True := by trivial
+-- TODO(claim): compile_test_phi_sq_eq_phi_add_one
 #check Phi.phi_sq_eq_phi_add_one
 
-lemma compile_test_phi_gt_one : True := by trivial
+-- TODO(claim): compile_test_phi_gt_one
 #check Phi.phi_gt_one
 
-lemma compile_test_phi_pos : True := by trivial
+-- TODO(claim): compile_test_phi_pos
 #check Phi.phi_pos
 
-lemma compile_test_phi_explicit : True := by trivial
+-- TODO(claim): compile_test_phi_explicit
 #check Phi.phi_explicit
 
-lemma compile_test_phi_cubed_eq : True := by trivial
+-- TODO(claim): compile_test_phi_cubed_eq
 #check Phi.phi_cubed_eq
 
-lemma compile_test_phi_fourth_eq : True := by trivial
+-- TODO(claim): compile_test_phi_fourth_eq
 #check Phi.phi_fourth_eq
 
-lemma compile_test_phi_fifth_eq : True := by trivial
+-- TODO(claim): compile_test_phi_fifth_eq
 #check Phi.phi_fifth_eq
 
-lemma compile_test_phi_pow6_eq : True := by trivial
+-- TODO(claim): compile_test_phi_pow6_eq
 #check Phi.phi_pow6_eq
 
-lemma compile_test_phi_pow7_eq : True := by trivial
+-- TODO(claim): compile_test_phi_pow7_eq
 #check Phi.phi_pow7_eq
 
-lemma compile_test_phi_pow_eq_fibonacci_formula : True := by trivial
+-- TODO(claim): compile_test_phi_pow_eq_fibonacci_formula
 #check Phi.phi_pow_eq_fibonacci_formula
 
-lemma compile_test_phi_inv_eq : True := by trivial
+-- TODO(claim): compile_test_phi_inv_eq
 #check Phi.phi_inv_eq
 
-lemma compile_test_phi_plus_inv_eq_sqrt5 : True := by trivial
+-- TODO(claim): compile_test_phi_plus_inv_eq_sqrt5
 #check Phi.phi_plus_inv_eq_sqrt5
 
-lemma compile_test_D_c_eq : True := by trivial
+-- TODO(claim): compile_test_D_c_eq
 #check Phi.D_c_eq
 
-lemma compile_test_Lambda_strictMonoOn_pos : True := by trivial
+-- TODO(claim): compile_test_Lambda_strictMonoOn_pos
 #check Phi.Lambda_strictMonoOn_pos
 
-lemma compile_test_Lambda_continuous : True := by trivial
+-- TODO(claim): compile_test_Lambda_continuous
 #check Phi.Lambda_continuous
 
-lemma compile_test_Lambda_one_eq_one : True := by trivial
+-- TODO(claim): compile_test_Lambda_one_eq_one
 #check Phi.Lambda_one_eq_one
 
-lemma compile_test_Lambda_zero_eq_zero : True := by trivial
+-- TODO(claim): compile_test_Lambda_zero_eq_zero
 #check Phi.Lambda_zero_eq_zero
 
-lemma compile_test_Lambda_scale : True := by trivial
+-- TODO(claim): compile_test_Lambda_scale
 #check Phi.Lambda_scale
 
-lemma compile_test_Lambda_phi_gt_phi : True := by trivial
+-- TODO(claim): compile_test_Lambda_phi_gt_phi
 #check Phi.Lambda_phi_gt_phi
 
-lemma compile_test_Lambda_phi_formula : True := by trivial
+-- TODO(claim): compile_test_Lambda_phi_formula
 #check Phi.Lambda_phi_formula
 
-lemma compile_test_Lambda_phi_lt_phi_cubed : True := by trivial
+-- TODO(claim): compile_test_Lambda_phi_lt_phi_cubed
 #check Phi.Lambda_phi_lt_phi_cubed
 
-lemma compile_test_Lambda_relates_to_Phi_c : True := by trivial
+-- TODO(claim): compile_test_Lambda_relates_to_Phi_c
 #check Phi.Lambda_relates_to_Phi_c
 
-lemma compile_test_phi_cantor_dimension_approx : True := by trivial
+-- TODO(claim): compile_test_phi_cantor_dimension_approx
 #check Phi.phi_cantor_dimension_approx
 
-lemma compile_test_phi_conjugate_eq : True := by trivial
+-- TODO(claim): compile_test_phi_conjugate_eq
 #check Phi.phi_conjugate_eq
 
-lemma compile_test_phi_plus_conjugate_eq_one : True := by trivial
+-- TODO(claim): compile_test_phi_plus_conjugate_eq_one
 #check Phi.phi_plus_conjugate_eq_one
 
-lemma compile_test_phi_times_conjugate_eq_neg_one : True := by trivial
+-- TODO(claim): compile_test_phi_times_conjugate_eq_neg_one
 #check Phi.phi_times_conjugate_eq_neg_one
 
-lemma compile_test_binet_formula : True := by trivial
+-- TODO(claim): compile_test_binet_formula
 #check Phi.binet_formula
 
-lemma compile_test_phi_continued_fraction_converges : True := by trivial
+-- TODO(claim): compile_test_phi_continued_fraction_converges
 #check Phi.phi_continued_fraction_converges
 
 -- ============================================
 -- SECTION 8: Phi Lemma Compilation Tests
 -- ============================================
 
-lemma compile_test_sqrt5_lower : True := by trivial
+-- TODO(claim): compile_test_sqrt5_lower
 #check Phi.sqrt5_lower
 
-lemma compile_test_sqrt5_upper : True := by trivial
+-- TODO(claim): compile_test_sqrt5_upper
 #check Phi.sqrt5_upper
 
-lemma compile_test_phi_lower : True := by trivial
+-- TODO(claim): compile_test_phi_lower
 #check Phi.phi_lower
 
-lemma compile_test_phi_upper : True := by trivial
+-- TODO(claim): compile_test_phi_upper
 #check Phi.phi_upper
 
-lemma compile_test_phi_continued_fraction_pos : True := by trivial
+-- TODO(claim): compile_test_phi_continued_fraction_pos
 #check Phi.phi_continued_fraction_pos
 
-lemma compile_test_phi_continued_fraction_ge_one : True := by trivial
+-- TODO(claim): compile_test_phi_continued_fraction_ge_one
 #check Phi.phi_continued_fraction_ge_one
 
 -- ============================================

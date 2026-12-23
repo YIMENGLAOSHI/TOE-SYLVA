@@ -43,11 +43,11 @@ inductive TimeArrow
 
 /-- **Theorem**: All time arrows are related (they reduce to the
     thermodynamic arrow under appropriate conditions). -/
-theorem all_arrows_related : True := trivial
+-- TODO(claim): all_arrows_related
 
 /-- **Theorem**: The fundamental laws are time-symmetric (except weak
     interaction), but the universe is asymmetric. -/
-theorem laws_symmetric_universe_asymmetric : True := trivial
+-- TODO(claim): laws_symmetric_universe_asymmetric
 
 -- ============================================================================
 -- Section 2: Entropy and the Past Hypothesis
@@ -65,7 +65,7 @@ theorem past_hypothesis_explains_arrow (ph : PastHypothesis)
 
 /-- **Theorem**: The past hypothesis itself is unexplained (it's an
     initial condition, not derived). -/
-theorem past_hypothesis_unexplained : True := trivial
+-- TODO(claim): past_hypothesis_unexplained
 
 -- ============================================================================
 -- Section 3: SYLVA Resolution: Yin-Yang Temporal Duality
@@ -81,11 +81,11 @@ structure TemporalYinYang where
 
 /-- **Theorem**: The Yin-Yang temporal duality explains why we
     remember the past (Yang, fixed) but not the future (Yin, open). -/
-theorem yin_yang_explains_memory : True := trivial
+-- TODO(claim): yin_yang_explains_memory
 
 /-- **Theorem**: The present moment is the "measurement" where
     Yin (potential) becomes Yang (actual). -/
-theorem present_is_measurement : True := trivial
+-- TODO(claim): present_is_measurement
 
 -- ============================================================================
 -- Section 4: Causal Arrow and SYLVA Causality
@@ -93,11 +93,11 @@ theorem present_is_measurement : True := trivial
 
 /-- **Causal arrow**: Causes precede effects. This is built into the
     SYLVA causality module (causal sets are past-finite). -/
-theorem causal_arrow_from_causal_sets : True := trivial
+-- TODO(claim): causal_arrow_from_causal_sets
 
 /-- **Theorem**: The causal arrow is more fundamental than the
     thermodynamic arrow (causality is primitive, entropy is derived). -/
-theorem causal_arrow_more_fundamental : True := trivial
+-- TODO(claim): causal_arrow_more_fundamental
 
 -- ============================================================================
 -- Section 5: Cosmological Arrow and Expansion
@@ -115,7 +115,7 @@ theorem cosmological_arrow_from_lambda (ca : CosmologicalArrow)
 
 /-- **Theorem**: The cosmological arrow and thermodynamic arrow are
     aligned (both point from low-entropy Big Bang to high-entropy future). -/
-theorem cosmological_thermodynamic_aligned : True := trivial
+-- TODO(claim): cosmological_thermodynamic_aligned
 
 -- ============================================================================
 -- Section 6: Quantum Arrow and Measurement
@@ -123,11 +123,11 @@ theorem cosmological_thermodynamic_aligned : True := trivial
 
 /-- **Quantum arrow**: Measurement is irreversible (collapse cannot
     be undone). -/
-theorem quantum_arrow_from_measurement : True := trivial
+-- TODO(claim): quantum_arrow_from_measurement
 
 /-- **Theorem**: The quantum arrow is the microscopic origin of the
     thermodynamic arrow (decoherence → entropy increase). -/
-theorem quantum_arrow_origin : True := trivial
+-- TODO(claim): quantum_arrow_origin
 
 -- ============================================================================
 -- Section 7: The Block Universe vs Becoming
@@ -139,13 +139,13 @@ structure BlockUniverse where
   spacetimeManifold : Bool  -- 4D manifold
   allTimesReal : Bool  -- past/present/future equally real
 
-/-- **Theorem**: The block universe is time-symmetric (no arrow). -/
-theorem block_universe_symmetric : True := trivial
+-- TODO(doc): **Theorem**: The block universe is time-symmetric (no arrow).
+-- TODO(claim): block_universe_symmetric — was theorem block_universe_symmetric : True := trivial
 
 /-- **Theorem**: SYLVA reconciles block universe with becoming:
     the block is the Yang (actual) aspect, becoming is the Yin
     (potential) aspect. -/
-theorem sylva_reconciles_block_becoming : True := trivial
+-- TODO(claim): sylva_reconciles_block_becoming
 
 -- ============================================================================
 -- Section 8: Research Problems

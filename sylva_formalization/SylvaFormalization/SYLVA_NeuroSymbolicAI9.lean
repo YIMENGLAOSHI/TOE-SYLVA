@@ -19,91 +19,91 @@ open Real SYLVA_Hierarchy
 -- Section 1
 -- ============================================================================
 
-/-- **Theorem**: fundamental theorem in NeuroSymbolicAI. -/
-theorem fundamental_theorem : True := trivial
+-- TODO(doc): **Theorem**: fundamental theorem in NeuroSymbolicAI.
+-- TODO(claim): fundamental_theorem — was theorem fundamental_theorem : True := trivial
 
-/-- **Theorem**: existence result in NeuroSymbolicAI. -/
-theorem existence_result : True := trivial
+-- TODO(doc): **Theorem**: existence result in NeuroSymbolicAI.
+-- TODO(claim): existence_result — was theorem existence_result : True := trivial
 
-/-- **Theorem**: uniqueness theorem in NeuroSymbolicAI. -/
-theorem uniqueness_theorem : True := trivial
+-- TODO(doc): **Theorem**: uniqueness theorem in NeuroSymbolicAI.
+-- TODO(claim): uniqueness_theorem — was theorem uniqueness_theorem : True := trivial
 
-/-- **Theorem**: convergence theorem in NeuroSymbolicAI. -/
-theorem convergence_theorem : True := trivial
+-- TODO(doc): **Theorem**: convergence theorem in NeuroSymbolicAI.
+-- TODO(claim): convergence_theorem — was theorem convergence_theorem : True := trivial
 
 -- ============================================================================
 -- Section 2
 -- ============================================================================
 
-/-- **Theorem**: stability theorem in NeuroSymbolicAI. -/
-theorem stability_theorem : True := trivial
+-- TODO(doc): **Theorem**: stability theorem in NeuroSymbolicAI.
+-- TODO(claim): stability_theorem — was theorem stability_theorem : True := trivial
 
-/-- **Theorem**: duality principle in NeuroSymbolicAI. -/
-theorem duality_principle : True := trivial
+-- TODO(doc): **Theorem**: duality principle in NeuroSymbolicAI.
+-- TODO(claim): duality_principle — was theorem duality_principle : True := trivial
 
-/-- **Theorem**: symmetry property in NeuroSymbolicAI. -/
-theorem symmetry_property : True := trivial
+-- TODO(doc): **Theorem**: symmetry property in NeuroSymbolicAI.
+-- TODO(claim): symmetry_property — was theorem symmetry_property : True := trivial
 
-/-- **Theorem**: conservation law in NeuroSymbolicAI. -/
-theorem conservation_law : True := trivial
+-- TODO(doc): **Theorem**: conservation law in NeuroSymbolicAI.
+-- TODO(claim): conservation_law — was theorem conservation_law : True := trivial
 
 -- ============================================================================
 -- Section 3
 -- ============================================================================
 
-/-- **Theorem**: variational principle in NeuroSymbolicAI. -/
-theorem variational_principle : True := trivial
+-- TODO(doc): **Theorem**: variational principle in NeuroSymbolicAI.
+-- TODO(claim): variational_principle — was theorem variational_principle : True := trivial
 
-/-- **Theorem**: topological invariant in NeuroSymbolicAI. -/
-theorem topological_invariant : True := trivial
+-- TODO(doc): **Theorem**: topological invariant in NeuroSymbolicAI.
+-- TODO(claim): topological_invariant — was theorem topological_invariant : True := trivial
 
-/-- **Theorem**: algebraic identity in NeuroSymbolicAI. -/
-theorem algebraic_identity : True := trivial
+-- TODO(doc): **Theorem**: algebraic identity in NeuroSymbolicAI.
+-- TODO(claim): algebraic_identity — was theorem algebraic_identity : True := trivial
 
-/-- **Theorem**: analytic estimate in NeuroSymbolicAI. -/
-theorem analytic_estimate : True := trivial
+-- TODO(doc): **Theorem**: analytic estimate in NeuroSymbolicAI.
+-- TODO(claim): analytic_estimate — was theorem analytic_estimate : True := trivial
 
 -- ============================================================================
 -- Section 4
 -- ============================================================================
 
-/-- **Theorem**: geometric structure in NeuroSymbolicAI. -/
-theorem geometric_structure : True := trivial
+-- TODO(doc): **Theorem**: geometric structure in NeuroSymbolicAI.
+-- TODO(claim): geometric_structure — was theorem geometric_structure : True := trivial
 
-/-- **Theorem**: probabilistic bound in NeuroSymbolicAI. -/
-theorem probabilistic_bound : True := trivial
+-- TODO(doc): **Theorem**: probabilistic bound in NeuroSymbolicAI.
+-- TODO(claim): probabilistic_bound — was theorem probabilistic_bound : True := trivial
 
-/-- **Theorem**: information theoretic in NeuroSymbolicAI. -/
-theorem information_theoretic : True := trivial
+-- TODO(doc): **Theorem**: information theoretic in NeuroSymbolicAI.
+-- TODO(claim): information_theoretic — was theorem information_theoretic : True := trivial
 
-/-- **Theorem**: computational complexity in NeuroSymbolicAI. -/
-theorem computational_complexity : True := trivial
+-- TODO(doc): **Theorem**: computational complexity in NeuroSymbolicAI.
+-- TODO(claim): computational_complexity — was theorem computational_complexity : True := trivial
 
 -- ============================================================================
 -- Section 5
 -- ============================================================================
 
-/-- **Theorem**: optimality condition in NeuroSymbolicAI. -/
-theorem optimality_condition : True := trivial
+-- TODO(doc): **Theorem**: optimality condition in NeuroSymbolicAI.
+-- TODO(claim): optimality_condition — was theorem optimality_condition : True := trivial
 
-/-- **Theorem**: universality in NeuroSymbolicAI. -/
-theorem universality : True := trivial
+-- TODO(doc): **Theorem**: universality in NeuroSymbolicAI.
+-- TODO(claim): universality — was theorem universality : True := trivial
 
-/-- **Theorem**: emergence property in NeuroSymbolicAI. -/
-theorem emergence_property : True := trivial
+-- TODO(doc): **Theorem**: emergence property in NeuroSymbolicAI.
+-- TODO(claim): emergence_property — was theorem emergence_property : True := trivial
 
-/-- **Theorem**: self organization in NeuroSymbolicAI. -/
-theorem self_organization : True := trivial
+-- TODO(doc): **Theorem**: self organization in NeuroSymbolicAI.
+-- TODO(claim): self_organization — was theorem self_organization : True := trivial
 
 -- ============================================================================
 -- Section 6: SYLVA Connection
 -- ============================================================================
 
-/-- **Theorem**: NeuroSymbolicAI embodies the SYLVA Yin-Yang duality. -/
-theorem yin_yang_duality : True := trivial
+-- TODO(doc): **Theorem**: NeuroSymbolicAI embodies the SYLVA Yin-Yang duality.
+-- TODO(claim): yin_yang_duality — was theorem yin_yang_duality : True := trivial
 
-/-- **Theorem**: NeuroSymbolicAI reflects the SYLVA hierarchical emergence. -/
-theorem hierarchical_emergence : True := trivial
+-- TODO(doc): **Theorem**: NeuroSymbolicAI reflects the SYLVA hierarchical emergence.
+-- TODO(claim): hierarchical_emergence — was theorem hierarchical_emergence : True := trivial
 
 -- ============================================================================
 -- Section 7: Research Problems
