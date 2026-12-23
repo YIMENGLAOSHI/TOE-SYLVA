@@ -207,3 +207,22 @@ jobs:
           python framework/alpha_normalization_audit.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/alpha_normalization_receipt.json
           diff -u framework/alpha_normalization_results.json /tmp/alpha_normalization_receipt.json
           echo "PASS: alpha audit receipt core_sha256 verified and deterministic"
+
+  # ── RESIDUE-LOCAL-01 局域分组数值化探测 ──
+  locality-partition-probe:
+    name: Locality Partition Probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 10 known-answer self-tests
+        run: python framework/locality_partition_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/locality_partition_probe.py --verify-receipt framework/locality_partition_results.json
+          python framework/locality_partition_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/locality_partition_receipt.json
+          diff -u framework/locality_partition_results.json /tmp/locality_partition_receipt.json
+          echo "PASS: locality partition receipt core_sha256 verified and deterministic"
