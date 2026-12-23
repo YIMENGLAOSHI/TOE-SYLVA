@@ -169,3 +169,22 @@ jobs:
           python framework/interface_deconstruction.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/interface_deconstruction_receipt.json
           diff -u framework/interface_deconstruction_results.json /tmp/interface_deconstruction_receipt.json
           echo "PASS: receipt core_sha256 verified and deterministic"
+
+  # ── 一般双赋值定价接口：赋值载体抽象 + C(v) 规范化 + 协议敏感性 ──
+  generalized-two-error:
+    name: Generalized Two-Error Interface
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 8 known-answer self-tests
+        run: python framework/generalized_two_error_interface.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/generalized_two_error_interface.py --verify-receipt framework/generalized_two_error_results.json
+          python framework/generalized_two_error_interface.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/generalized_two_error_receipt.json
+          diff -u framework/generalized_two_error_results.json /tmp/generalized_two_error_receipt.json
+          echo "PASS: generalized receipt core_sha256 verified and deterministic"
