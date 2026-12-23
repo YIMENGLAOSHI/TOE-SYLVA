@@ -150,3 +150,22 @@ jobs:
         run: |
           python scripts/hollow_guard.py
           echo "PASS: hollow theorem count <= baseline"
+
+  # ── 接口解构探测器：7 已知答案对照 + 确定性回执防篡改 ──
+  interface-deconstruction:
+    name: Interface Deconstruction Probes
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 7 known-answer self-tests
+        run: python framework/interface_deconstruction.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/interface_deconstruction.py --verify-receipt framework/interface_deconstruction_results.json
+          python framework/interface_deconstruction.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/interface_deconstruction_receipt.json
+          diff -u framework/interface_deconstruction_results.json /tmp/interface_deconstruction_receipt.json
+          echo "PASS: receipt core_sha256 verified and deterministic"
