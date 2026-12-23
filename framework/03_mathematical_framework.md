@@ -64,6 +64,17 @@ $$C(v) = \sum_{u \in \mathcal{N}(v)} w(u,v) \cdot \delta(u,v)$$
 $$\delta(u,v) = \frac{1}{1 + d_G(u,v)^2}$$
 这里 $d_G(u,v)$ 是图 $G$ 中最短路径距离。
 
+**规范化协议 NORM-PROTO-03（$w$、$\delta$ 与两种拉普拉斯口径，v2.3 增补）**  
+为避免后续谱定理出现隐式的因子 2，本框架固定以下口径，任何引用必须显式声明所用拉普拉斯：
+
+1. **图与权重**：$G$ 为有限无自环图，边权 $w(u,v)=w(v,u)\ge 0$ 对称；邻域 $\mathcal{N}(v)$ 仅含 $d_G(u,v)=1$ 的直接关联节点。
+2. **衰减核**：$\delta(u,v)=1/(1+d_G(u,v)^2)$。由无自环假设 $d_G(u,v)\ge1$，故对一切邻域项恒有 $\delta(u,v)\equiv\delta_1=\tfrac12$；$C(v)=\delta_1\deg_w(v)=\tfrac12\deg_w(v)$（$\deg_w(v):=\sum_{u\sim v}w(u,v)$）。
+3. **口径 Q（电荷加权，推荐用于 §1.3 三定理）**：定义 $\tilde A_{ij}:=w(i,j)\delta(i,j)$、$\tilde D_{ii}:=\sum_j\tilde A_{ij}=C(v)$、$\tilde L:=\tilde D-\tilde A$，其特征值/特征函数记为 $\tilde\lambda_k,\tilde\phi_k$。
+4. **口径 W（纯权重，定义 1.3.1 原口径）**：$A_{ij}=w(i,j)$、$D_{ii}=\deg_w(v)$、$L=D-A$，特征值/特征函数记为 $\lambda_k,\phi_k$。
+5. **口径换算**：因 $\delta$ 在全部边上取常数 $\delta_1$，有 $\tilde A=\delta_1 A$、$\tilde D=\delta_1 D$、$\tilde L=\delta_1 L$，故 $\tilde\lambda_k=\delta_1\lambda_k$ 且 $\tilde\phi_k=\phi_k$。
+
+> **历史缺陷登记**：本框架早期文本在定义 1.2.1 取 $\delta_1=1/2$ 的同时，于定理 1.3.2/1.3.3/1.3.4 使用了纯权重 $D,L$ 而未声明换算因子，导致谱表示给出 $\deg_w(v)$ 而局部定义给出 $\deg_w(v)/2$（严格因子 2）。该不一致由 `RESIDUE-NORM-02` 记录，并已由下述修订的三条定理在明确口径后收口；机器复核见 `framework/generalized_two_error_interface.py` 的 `G-B2`。
+
 **定理 1.2.2** (连通性度量的物理意义)  
 在因果网络嵌入到物理时空的极限下，连通性度量 $C(v)$ 满足：
 $$C(v) \propto \int_{\mathcal{B}_r(v)} \rho(x) \, d\mu(x)$$
@@ -82,22 +93,26 @@ $$L = D - A$$
 - $D$ 是度矩阵：$D_{ii} = \sum_j A_{ij}$
 - $A$ 是加权邻接矩阵：$A_{ij} = w(i,j)$ 若 $(i,j) \in E$，否则为 0
 
-**定理 1.3.2** (连通性与拉普拉斯特征值)  
-设 $0 = \lambda_1 \leq \lambda_2 \leq \cdots \leq \lambda_{|V|}$ 是 $L$ 的特征值，则：
-$$\langle C \rangle := \frac{1}{|V|}\sum_{v \in V} C(v) = \frac{1}{|V|}\text{Tr}(D) = \frac{1}{|V|}\sum_{i=1}^{|V|} \lambda_i$$
+**定理 1.3.2** (连通性与拉普拉斯特征值，NORM-PROTO-03 口径化)  
+设 $n=|V|$，$0=\lambda_1\le\cdots\le\lambda_n$ 为口径 W 的 $L$ 之特征值，$0=\tilde\lambda_1\le\cdots\le\tilde\lambda_n$ 为口径 Q 的 $\tilde L$ 之特征值，则：
+$$\langle C\rangle:=\frac{1}{n}\sum_{v\in V}C(v)=\frac{1}{n}\mathrm{Tr}(\tilde D)=\frac{1}{n}\sum_{i=1}^{n}\tilde\lambda_i=\frac{\delta_1}{n}\mathrm{Tr}(D)=\frac{\delta_1}{n}\sum_{i=1}^{n}\lambda_i$$
+特别地，当 $w\equiv1$ 时 $\langle C\rangle=|E|/n$。（旧表述 $\langle C\rangle=\mathrm{Tr}(D)/n$ 只在把 $D$ 读作 $\tilde D$、或取 $\delta\equiv1$ 时成立；口径 W 下必须带 $\delta_1$。）
 
-**定理 1.3.3** (Fiedler连通性)  
-第二小特征值（代数连通性）$\lambda_2$ 与网络的整体连通性度量满足：
-$$\lambda_2 \leq \frac{n}{n-1} \cdot \min_{v} C(v)$$
+*证明*：$\sum_v C(v)=\sum_v\sum_{u\sim v}w(u,v)\delta(u,v)=\delta_1\sum_v\deg_w(v)=\delta_1\mathrm{Tr}(D)=\mathrm{Tr}(\tilde D)$，再用 $\mathrm{Tr}(\tilde L)=\sum_i\tilde\lambda_i$ 与 $\mathrm{Tr}(\tilde L)=\mathrm{Tr}(\tilde D)$。$\square$
 
-*证明*：由变分原理，
-$$\lambda_2 = \min_{\substack{x \neq 0 \\ \sum x_i = 0}} \frac{x^T L x}{x^T x}$$
-取 $x$ 为仅在最小连通性节点处有分量的向量，可得上述上界。
+**定理 1.3.3** (Fiedler连通性，修正证明与口径化)  
+设 $v_*$ 满足 $C(v_*)=\min_v C(v)$，则
+$$\tilde\lambda_2\le\frac{n}{n-1}\min_v C(v)\qquad\Longleftrightarrow\qquad \lambda_2\le\frac{n}{n-1}\cdot\frac{\min_v C(v)}{\delta_1}=\frac{2n}{n-1}\min_v C(v)$$
 
-**定理 1.3.4** (谱表示公式)  
-连通性度量 $C(v)$ 可通过拉普拉斯特征函数 $\{\phi_k\}$ 表示为：
-$$C(v) = \sum_{k=2}^{|V|} \lambda_k |\phi_k(v)|^2$$
-这表明 $C(v)$ 是各特征模式在节点 $v$ 处的叠加。
+*证明*（替换原证明中「仅在最小连通性节点处有分量」的错误取法——该向量与常向量不正交）：取 $x_{v_*}=-(n-1)$，其余 $x_j=1$，则 $\sum_j x_j=0$。由二次型
+$$x^\top Lx=\sum_{(p,q)\in E}w(p,q)(x_p-x_q)^2=n^2\deg_w(v_*),\qquad x^\top x=(n-1)+ (n-1)^2=n(n-1),$$
+代入 Rayleigh 商得 $\lambda_2\le\frac{n}{n-1}\deg_w(v_*)=\frac{n}{n-1}\frac{C(v_*)}{\delta_1}$；对口径 Q 同理由 $\tilde L=\delta_1L$ 得 $\tilde\lambda_2\le\frac{n}{n-1}C(v_*)$。$\square$
+
+**定理 1.3.4** (谱表示公式，NORM-PROTO-03 口径化)  
+由 $L$ 的谱分解，$\sum_{k=1}^{n}\lambda_k|\phi_k(v)|^2=L_{vv}=\deg_w(v)$ 且 $\lambda_1=0$，故
+$$\text{口径 Q：}\quad C(v)=\sum_{k=2}^{n}\tilde\lambda_k|\tilde\phi_k(v)|^2;\qquad
+\text{口径 W：}\quad C(v)=\delta_1\sum_{k=2}^{n}\lambda_k|\phi_k(v)|^2=\frac{1}{2}\sum_{k=2}^{n}\lambda_k|\phi_k(v)|^2.$$
+即 $C(v)$ 是各特征模式在节点 $v$ 处的叠加，但谱系数的归一化口径必须与 $\delta_1$ 一并声明。$\square$
 
 ---
 
@@ -321,6 +336,8 @@ $$\boxed{\alpha_{em} = \frac{\pi^3}{16} \cdot \left(\frac{\ell_{Planck}}{\ell_{c
 - $\ell_{causal}$ 是因果网络的特征尺度
 - $N_{nodes}$ 是有效节点数
 - $\langle C \rangle$ 是平均连通性
+
+> **口径依赖声明（NORM-PROTO-03）**：上式未注明 $\langle C\rangle$ 采用口径 Q 还是口径 W；二者相差 $\delta_1=1/2$，而公式对 $\langle C\rangle$ 为二次，故口径切换会使右边改变因子 4。本修复**不改动**该经验公式与 $1/137$ 的数值宣称，只登记其为下游口径依赖项，须在后续独立复核（不得借 §1.3 的口径收口自动视为该数值推导已成立）。
 
 ---
 

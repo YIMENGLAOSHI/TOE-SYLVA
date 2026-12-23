@@ -180,7 +180,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-      - name: Run 8 known-answer self-tests
+      - name: Run 11 known-answer self-tests (incl. NORM-PROTO-03 G-B2)
         run: python framework/generalized_two_error_interface.py --selftest
       - name: Verify committed receipt and byte-for-byte determinism
         run: |
