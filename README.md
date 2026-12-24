@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Lean` · 最近推送 2026-12-12 · 886 次提交 · **地基线 · TOE-SYLVA**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Lean` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/TOE-SYLVA/commits/main) · **地基线 · TOE-SYLVA**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 > **当前定位**：一个元理论研究工程，用明确模型、机器证明、数值计算和证据治理研究跨尺度结构。SYLVA 不是已经完成的万物理论，也不以文件数、定理数或综述数证明物理真实性。
 
@@ -11,9 +11,9 @@
 
 ## 生态导航
 
-- [PFE](https://github.com/yimeng2026/PFE)：TOE-SYLVA 的工程应用、精密拟合与数值验证主线。
-- [门户仓 yimeng2026/yimeng2026](https://github.com/yimeng2026/yimeng2026)：账户总入口，含九仓索引、在线入口与当前阶段。
-- [evidence-schema](https://github.com/yimeng2026/evidence-schema)：全生态证据标准的单一事实源，只放规范与校验器。
+- [PFE](https://github.com/YIMENGLAOSHI/PFE)：TOE-SYLVA 的工程应用、精密拟合与数值验证主线。
+- [门户仓 YIMENGLAOSHI/yimeng2026](https://github.com/YIMENGLAOSHI/yimeng2026)：账户总入口，含九仓索引、在线入口与当前阶段。
+- [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema)：全生态证据标准的单一事实源，只放规范与校验器。
 
 ## 1. 研究目标与边界
 
@@ -89,7 +89,7 @@ sylva_formalization/       Lean/Agda 源码与构建配置
 
 ## 5. 证据分级
 
-证据记录格式见 yimeng2026/evidence-schema（https://github.com/yimeng2026/evidence-schema）。
+证据记录格式见 YIMENGLAOSHI/evidence-schema（https://github.com/YIMENGLAOSHI/evidence-schema）。
 
 请同时阅读[实证验证制度](framework/104_cnf_empirical_validation_protocol.md)和[证明治理](framework/proof_status.md)。
 
@@ -169,12 +169,12 @@ python scripts/verify_honest_repo.py
 
 | 项目 | 关系 |
 |---|---|
-| [sylva-compile-baseline](https://github.com/yimeng2026/sylva-compile-baseline) | 可编译基线 |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式单一映射源 |
-| [ria-instruments](https://github.com/yimeng2026/ria-instruments) | 审计复算脚本 |
+| [sylva-compile-baseline](https://github.com/YIMENGLAOSHI/sylva-compile-baseline) | 可编译基线 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 证据格式单一映射源 |
+| [ria-instruments](https://github.com/YIMENGLAOSHI/ria-instruments) | 审计复算脚本 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
