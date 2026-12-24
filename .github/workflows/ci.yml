@@ -304,3 +304,28 @@ jobs:
           python framework/spectral_budget_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/spectral_budget_receipt.json
           diff -u framework/spectral_budget_results.json /tmp/spectral_budget_receipt.json
           echo "PASS: spectral budget receipt core_sha256 verified and deterministic"
+
+  # ── 外部收讫包完整性（P0 / EXTERNAL_RECEIPT_PACKAGE） ──
+  external-receipt-package:
+    name: External Receipt Package Integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 14 known-answer self-tests
+        run: python framework/external_receipt_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/external_receipt_probe.py --verify-receipt framework/external_receipt_results.json
+          python framework/external_receipt_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/external_receipt_receipt.json
+          diff -u framework/external_receipt_results.json /tmp/external_receipt_receipt.json
+          echo "PASS: external receipt package receipt core_sha256 verified and deterministic"
+      - name: Verify all four referenced gate receipts independently
+        run: |
+          python framework/two_error_composition_probe.py --verify-receipt framework/two_error_composition_results.json
+          python framework/local_proto_04_probe.py --verify-receipt framework/local_proto_04_results.json
+          python framework/spectral_budget_probe.py --verify-receipt framework/spectral_budget_results.json
+          python framework/generalized_two_error_interface.py --verify-receipt framework/generalized_two_error_results.json
