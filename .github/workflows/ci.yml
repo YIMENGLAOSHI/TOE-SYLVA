@@ -410,3 +410,22 @@ jobs:
           python framework/balance_budget_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/balance_budget_receipt.json
           diff -u framework/balance_budget_results.json /tmp/balance_budget_receipt.json
           echo "PASS: coincidence balance receipt core_sha256 verified and deterministic"
+
+  # ── δ₁ 第一性原理准入门槛与反解不可辨识性（ALPHA-PROTO-11 / RESIDUE-ALPHA-03） ──
+  alpha-derivation-gate:
+    name: Alpha Derivation Gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 24 known-answer self-tests
+        run: python framework/alpha_derivation_gate_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/alpha_derivation_gate_probe.py --verify-receipt framework/alpha_derivation_gate_results.json
+          python framework/alpha_derivation_gate_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/alpha_derivation_gate_receipt.json
+          diff -u framework/alpha_derivation_gate_results.json /tmp/alpha_derivation_gate_receipt.json
+          echo "PASS: alpha derivation gate receipt core_sha256 verified and deterministic"
