@@ -264,3 +264,22 @@ jobs:
           python framework/atg_axiom_check.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/atg_axiom_check_receipt.json
           diff -u framework/atg_axiom_check_results.json /tmp/atg_axiom_check_receipt.json
           echo "PASS: atg axiom check receipt core_sha256 verified and deterministic"
+
+  # ── 双误差复合稳定性（ERR-PROTO-05 / RESIDUE-ERR-01） ──
+  two-error-composition:
+    name: Two-Error Composition Stability
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 18 known-answer self-tests
+        run: python framework/two_error_composition_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/two_error_composition_probe.py --verify-receipt framework/two_error_composition_results.json
+          python framework/two_error_composition_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/two_error_composition_receipt.json
+          diff -u framework/two_error_composition_results.json /tmp/two_error_composition_receipt.json
+          echo "PASS: two-error composition receipt core_sha256 verified and deterministic"
