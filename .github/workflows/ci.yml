@@ -324,13 +324,14 @@ jobs:
           python framework/external_receipt_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/external_receipt_receipt.json
           diff -u framework/external_receipt_results.json /tmp/external_receipt_receipt.json
           echo "PASS: external receipt package receipt core_sha256 verified and deterministic"
-      - name: Verify all five referenced gate receipts independently
+      - name: Verify all six referenced gate receipts independently
         run: |
           python framework/two_error_composition_probe.py --verify-receipt framework/two_error_composition_results.json
           python framework/local_proto_04_probe.py --verify-receipt framework/local_proto_04_results.json
           python framework/spectral_budget_probe.py --verify-receipt framework/spectral_budget_results.json
           python framework/generalized_two_error_interface.py --verify-receipt framework/generalized_two_error_results.json
           python framework/cut_pricing_probe.py --verify-receipt framework/cut_pricing_results.json
+          python framework/adelic_height_probe.py --verify-receipt framework/adelic_height_results.json
 
   # ── GL-不变任意 d 三公理定价（CUT-PROTO-07 / RESIDUE-CUT-01） ──
   cut-pricing:
@@ -350,3 +351,22 @@ jobs:
           python framework/cut_pricing_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/cut_pricing_receipt.json
           diff -u framework/cut_pricing_results.json /tmp/cut_pricing_receipt.json
           echo "PASS: cut pricing receipt core_sha256 verified and deterministic"
+
+  # ── TOE 侧全局高度与局部亏损预算（ADELIC-PROTO-08 / RESIDUE-ADELIC-01） ──
+  adelic-height-budget:
+    name: Adelic Height Budget
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 22 known-answer self-tests
+        run: python framework/adelic_height_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/adelic_height_probe.py --verify-receipt framework/adelic_height_results.json
+          python framework/adelic_height_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/adelic_height_receipt.json
+          diff -u framework/adelic_height_results.json /tmp/adelic_height_receipt.json
+          echo "PASS: adelic height budget receipt core_sha256 verified and deterministic"
