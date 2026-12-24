@@ -324,7 +324,7 @@ jobs:
           python framework/external_receipt_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/external_receipt_receipt.json
           diff -u framework/external_receipt_results.json /tmp/external_receipt_receipt.json
           echo "PASS: external receipt package receipt core_sha256 verified and deterministic"
-      - name: Verify all six referenced gate receipts independently
+      - name: Verify all seven referenced gate receipts independently
         run: |
           python framework/two_error_composition_probe.py --verify-receipt framework/two_error_composition_results.json
           python framework/local_proto_04_probe.py --verify-receipt framework/local_proto_04_results.json
@@ -332,6 +332,7 @@ jobs:
           python framework/generalized_two_error_interface.py --verify-receipt framework/generalized_two_error_results.json
           python framework/cut_pricing_probe.py --verify-receipt framework/cut_pricing_results.json
           python framework/adelic_height_probe.py --verify-receipt framework/adelic_height_results.json
+          python framework/valuation_coherence_probe.py --verify-receipt framework/valuation_coherence_results.json
 
   # ── GL-不变任意 d 三公理定价（CUT-PROTO-07 / RESIDUE-CUT-01） ──
   cut-pricing:
@@ -370,3 +371,22 @@ jobs:
           python framework/adelic_height_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/adelic_height_receipt.json
           diff -u framework/adelic_height_results.json /tmp/adelic_height_receipt.json
           echo "PASS: adelic height budget receipt core_sha256 verified and deterministic"
+
+  # ── 赋值相容性与有效整除增益（VALUATION-PROTO-09 / RESIDUE-VALUATION-01） ──
+  valuation-coherence:
+    name: Valuation Coherence and Effective Gain
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run 20 known-answer self-tests
+        run: python framework/valuation_coherence_probe.py --selftest
+      - name: Verify committed receipt and byte-for-byte determinism
+        run: |
+          python framework/valuation_coherence_probe.py --verify-receipt framework/valuation_coherence_results.json
+          python framework/valuation_coherence_probe.py --generated-at "1970-01-01T00:00:00Z" --json /tmp/valuation_coherence_receipt.json
+          diff -u framework/valuation_coherence_results.json /tmp/valuation_coherence_receipt.json
+          echo "PASS: valuation coherence receipt core_sha256 verified and deterministic"
