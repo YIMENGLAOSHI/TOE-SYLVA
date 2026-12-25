@@ -33,8 +33,8 @@ Selberg（1942）临界线正密度定理。
 | 44 / 47 | `RiemannZeta` / `completedZeta` | 包装 mathlib 的 `riemannZeta` / `completedRiemannZeta` |
 | 50 | `IsTrivialZero` | s = −2n, n>0 |
 | 53 / 56 | `IsCompletedZetaZero` / `IsNontrivialZero` | 非平凡零点 = 完成化 ζ 的零点且非平凡零点 |
-| 59 | `CriticalLine` | {s : ℂ | s.re = 1/2} |
-| 62 | `CriticalStrip` | {s : ℂ | 0 < s.re < 1} |
+| 59 | `CriticalLine` | {s : ℂ \| s.re = 1/2} |
+| 62 | `CriticalStrip` | {s : ℂ \| 0 < s.re < 1} |
 
 ### 2.2 公理层（axiom，共 5 条）
 

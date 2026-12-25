@@ -173,7 +173,7 @@ $$\frac{\langle W_\square(L)\rangle_{S^3,k}}{\langle W_\square(\bigcirc)\rangle_
 
 ### 4.1 演算 4.1：Hopf 链（$\sigma_1^2$ 闭包，4 态）【已证（本文手工）】
 
-| 态 | $a-b$ | 圆圈数 $|s|$ | 权重 $A^{a-b}\delta^{|s|-1}$ |
+| 态 | $a-b$ | 圆圈数 $\vert s\vert $ | 权重 $A^{a-b}\delta^{\vert s\vert -1}$ |
 |---|---|---|---|
 | AA（VV） | $2$ | $2$ | $A^2\delta=-A^4-1$ |
 | AB（VH） | $0$ | $1$ | $1$ |
@@ -194,7 +194,7 @@ $$\boxed{V(H;t)=f_H(t^{-1/4})=-t^{1/2}-t^{5/2}}$$
 
 ### 4.2 演算 4.2：三叶结（$\sigma_1^3$ 闭包，8 态）【已证（本文手工）】
 
-| 态 | $a-b$ | 圆圈数 $|s|$ | 权重 |
+| 态 | $a-b$ | 圆圈数 $\vert s\vert $ | 权重 |
 |---|---|---|---|
 | AAA（VVV） | $3$ | $2$ | $A^3\delta=-A^5-A$ |
 | AAB（VVH） | $1$ | $1$ | $A$ |

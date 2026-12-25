@@ -1,6 +1,6 @@
 ---
 title: 'Topological Qubit Architectures via Automated Majorana Algebra Discovery'
-authors:
+author:
   - 'TOE-SYLVA Quantum Hardware Group'
   - '一梦'
 affiliations:
@@ -11,7 +11,7 @@ category: 'quant-ph'
 subcategory: 'mes-hall'
 doi: '10.5281/zenodo.24777434'
 github: 'https://github.com/yimeng2026/TOE-SYLVA'
-submission_date: '2026-07-28'
+date: '2026-07-28'
 version: '2.0'
 abstract: |
   We report the automated discovery of Majorana zero-mode algebras using a genetic
@@ -54,3 +54,4 @@ comments: |
   entanglement-geometry duality. Companion papers appear in Nature Physics
   (entanglement duality), Nature Medicine (brain biomarkers), and PRD
   (SYK-cMERA isomorphism). All share the DOI 10.5281/zenodo.24777434.
+---

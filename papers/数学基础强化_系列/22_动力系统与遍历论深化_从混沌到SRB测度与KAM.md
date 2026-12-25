@@ -397,6 +397,9 @@ $$(\mathcal R g)(x):=-\alpha\,g\!\left(g\!\left(\frac{x}{-\alpha}\right)\right),
 | `Mathlib.Dynamics.Ergodic.EmpiricalMeasure` | 经验测度 + **Krylov–Bogolyubov 定理** | 定理 2.2 | 已在库 ✓ |
 | `Mathlib.Analysis.InnerProductSpace.MeanErgodic` | **von Neumann 平均遍历定理**（Hilbert 空间收缩算子版） | 定理 3.1 | 已在库 ✓ |
 | `Mathlib.Dynamics.BirkhoffSum.*` | `birkhoffSum`/`birkhoffAverage` 定义与代数 | 全部平均记号 | 已在库 ✓ |
+
+| 定理 | 编号 | 状态 |
+|---|---|---|
 | Birkhoff 逐点遍历定理 | 定理 3.2 | **缺口** ✗ |
 | Hopf/Garsia 极大遍历引理 | 引理 3.3 | **缺口** ✗（定理 3.2 的前置） |
 | Kingman 次可加 / Oseledets | 定理 5.3 | **缺口** ✗ |

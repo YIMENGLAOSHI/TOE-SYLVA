@@ -9,6 +9,8 @@
 
 **当前审计入口**：[全仓库共识与自洽性矩阵](framework/REPO_CONSENSUS_COHERENCE_2026.md) · [权威来源清单](framework/CANONICAL_SOURCES.json) · [全量机读清单](audit/inventory.json)
 
+**论文入口**：[论文规范 v1.0](docs/PAPER_STANDARDS.md) · [论文编目](papers/PAPER_CATALOG.md) · [TOE 主论文（中文 · 配图版）](papers/TOE-SYLVA_Master_Academic_CN.md) · [TOE 主论文（英文 · 配图版）](papers/TOE-SYLVA_Master_Academic.md)
+
 ## 生态导航
 
 - [PFE](https://github.com/YIMENGLAOSHI/PFE)：TOE-SYLVA 的工程应用、精密拟合与数值验证主线。

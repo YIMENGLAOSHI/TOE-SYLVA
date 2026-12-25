@@ -33,7 +33,7 @@ Hartree–Fock 自洽场、基组展开（STO-3G 等 Gaussian 轨道）、
 | 80 / 86 | `oneElectronIntegral` / `twoElectronIntegral` | Prop 层积分陈述 |
 | 112 | `MolecularHamiltonian (n : ℕ)` | **真实结构**：`oneElectron : Matrix (Fin n) (Fin n) ℝ`、`twoElectron : Fin n→Fin n→Fin n→Fin n→ℝ` + **约束字段** `h1e_hermitian`（对称性）与 `h2e_symmetry`（置换对称 (pq\|rs)=(rs\|pq)） |
 | 126 | `groundStateEnergy` | ⚠️ **占位：函数体为 `0`**，附长注释自述实现路径（Rayleigh 商极小、sInf、紧致性） |
-| 151 | `energySpectrum` | ⚠️ 占位：`{ E | ∃ ψ : Fin n → ℝ, E = 0 }`，实质为单点集 {0} |
+| 151 | `energySpectrum` | ⚠️ 占位：`{ E \| ∃ ψ : Fin n → ℝ, E = 0 }`，实质为单点集 {0} |
 
 ### 2.2 基组、轨道与矩阵层（模块最扎实部分）
 

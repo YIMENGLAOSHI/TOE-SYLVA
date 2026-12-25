@@ -34,7 +34,7 @@ Sudarshan–Lindblad 1976）、非平衡稳态（NESS）、费米黄金规则速
 | 60 | `pureState` | **全模块证明含量最高**：hermitian（star_mul_star + ring_nf）、positive（展开为 w·star w 后用 `star_mul_self_nonneg`）、trace_one（用 h_norm） |
 | 99 / 109 / 121 | `LindbladOperator` / `lindbladian` / `adjointLindbladian` | **真实的 GKSL 生成元实现**（Schrödinger 与 Heisenberg 双绘景，foldl 累加跳跃项） |
 | 132 | `isNESS` | L[ρ] = 0 真实谓词 |
-| 144 | `fermiGoldenRuleRate` | 2π·|⟨f\|V\|i⟩|²（实部²+虚部²，用本地 pi） |
+| 144 | `fermiGoldenRuleRate` | 2π·\|⟨f\|V\|i⟩\|²（实部²+虚部²，用本地 pi） |
 
 ### 2.2 def 占位层
 

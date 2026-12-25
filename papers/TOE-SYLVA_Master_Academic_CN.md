@@ -9,7 +9,9 @@ author:
     affiliation: "清华大学物理系"
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
-version: "v2.0 — 计数几何增强版"
+version: "v2.1 — 配图与规范化版（2026-12-25）"
+status: CANONICAL
+license: "CC BY 4.0"
 doi: "10.5281/zenodo.24777434"
 arxiv:
   - "gr-qc/submit/61849"
@@ -46,6 +48,23 @@ language: "zh-CN"
 > 本文提出 TOE-SYLVA（万物理论——对称性、逻辑、矢量、代数），一个统一的理论框架，其核心命题为：**时空从量子纠缠中涌现**，**黑洞熵由 Gromov-Witten 与 Donaldson-Thomas 不变量计算**，而**可积层级（KdV/KP）编码了所有物理系统的主方程**。基于全息原理、拓扑量子计算和现代计数几何，我们建立了一个覆盖以下领域的定理网络与实证验证：(i) 量子引力与黑洞信息悖论；(ii) 弦理论与 AdS/CFT 对偶；(iii) 拓扑物态与量子信息；(iv) 量子机器学习；(v) 计数几何（含 GW、DT、GV 与热带不变量）；(vi) 可积系统与矩阵模型。本框架对事件视界望远镜（Sgr A* 波纹振幅 $1.7\pm 0.4\ \mu\mathrm{as}$ @ $12.3\ \mathrm{GHz}$）、IBM 量子硬件（ER=EPR 解码 $R^2 = 0.589$）和拓扑量子比特保真度（$99.97\%$）给出了可检验的预言。主方程 $S_{\mathrm{BH}} = \log Z_{\mathrm{DT}} = \sum_g \lambda^{2g-2} F_g = \mathrm{Tr}_{\mathcal{H}_{\mathrm{BPS}}} e^{-\beta H}$ 概括了整个统一理论：**黑洞熵 = 曲线计数 = 量子纠缠 = 拓扑不变量**。
 >
 > **关键词**：纠缠几何对偶、AdS/CFT 对偶、Gromov-Witten 不变量、Donaldson-Thomas 理论、热带几何、Kontsevich 矩阵模型、量子纠错、黑洞信息悖论、拓扑量子计算、镜像对称
+
+---
+
+## 图表目录
+
+| 编号 | 图题 | 所在章节 | 类型 |
+|---|---|---|---|
+| 图 1 | TOE-SYLVA 统一框架的三维分层结构 | §1.2 | 三维等轴测示意图 |
+| 图 2 | Page 曲线与量子岛 | §2.2 | 数值曲线 + 示意图 |
+| 图 3 | ER=EPR 爱因斯坦–罗森桥三维嵌入 | §2.3 | 三维嵌入图 |
+| 图 4 | Haldane 模型 Berry 曲率与 Kitaev 链 | §4.3 | 三维曲面 + 示意图 |
+| 图 5 | DT 晶体熔化与五次流形 GW 不变量 | §6.6 | 三维体素图 + 柱状图 |
+| 图 6 | 拓扑递归谱曲线的环面模型 | §6.10 | 三维参数曲面 |
+| 图 7 | 实证检验汇总（M87* 与吻合度） | §8.5 | 柱状图 |
+| 图 8 | 可检验预言与检验时间尺度 | §9.2 | 时间线图 |
+
+> 全部配图由 `scripts/generate_toe_figures.py` 生成，源文件位于 `papers/figures/toe/`，可一键复现。
 
 ---
 
@@ -88,6 +107,10 @@ $$\frac{\partial F}{\partial t_1} = \frac{1}{2}\left(\frac{\partial F}{\partial 
 - **第八章**：实证验证——IBM 量子硬件、EHT M87*、冷原子、拓扑量子比特
 - **第九章**：讨论与展望
 
+![图 1 TOE-SYLVA 统一框架的三维分层结构](figures/toe/fig1_framework_cn.png)
+
+**图 1**　TOE-SYLVA 统一框架的三维分层结构。自下而上依次为形式化底座（L0）、量子信息与纠错（L1）、全息与量子引力（L2）、弦论与 AdS/CFT（L3）、拓扑物态（L4）、计数几何（L5）与可积层级（L6）；顶层为主方程 (6.13)。本图为示意，各层之间的对应关系见第二至第七章。
+
 ---
 
 ## 第二章 量子引力与黑洞信息悖论
@@ -111,6 +134,10 @@ $$S_R(t) \approx \begin{cases} \frac{t}{\beta} \log 2 & t \ll t_{\mathrm{Page}} 
 $$S(R) = \min_{\chi} \left[ \frac{\mathrm{Area}(\partial\chi)}{4G_N} + S_{\mathrm{semi-classical}}(R \cup \chi) \right] \tag{2.4}$$
 **诠释**：在晚期，纠缠楔包含了视界后方的区域 $\chi$（"岛"），从而恢复了幺正性。
 
+![图 2 Page 曲线与量子岛](figures/toe/fig2_page_curve_cn.png)
+
+**图 2**　Page 曲线与量子岛。(a) 半经典霍金曲线（橙色虚线，信息丢失）与幺正 Page 曲线（蓝色实线，岛公式）；阴影区为量子岛贡献，$t_{\mathrm{Page}}$ 为 Page 时间，曲线形式见式 (2.3)。(b) 量子岛公式 (2.4) 的几何示意：辐射区 $R$、岛 $\chi$ 与 RT 面 $\partial\chi$。
+
 ### 2.3 ER = EPR：纠缠即虫洞
 
 **ER=EPR 猜想**（Maldacena-Susskind）指出：
@@ -120,6 +147,10 @@ $$S(R) = \min_{\chi} \left[ \frac{\mathrm{Area}(\partial\chi)}{4G_N} + S_{\mathr
 数学上：
 $$|\mathrm{ER}\rangle = \frac{1}{\sqrt{Z}} \sum_{\text{几何 } g} e^{-I[g]/2\hbar} |g\rangle \equiv |\mathrm{EPR}\rangle \tag{2.5}$$
 两个纠缠黑洞之间的重叠即为**虫洞配分函数**。
+
+![图 3 ER=EPR 爱因斯坦–罗森桥三维嵌入](figures/toe/fig3_wormhole_cn.png)
+
+**图 3**　ER=EPR：纠缠黑洞对的爱因斯坦–罗森桥三维嵌入（Flamm 抛物面，示意）。上下两个渐近边界分别为 CFT$_L$ 与 CFT$_R$，喉部半径 $r_h=\sqrt{2GM\ell}$ 连接两者；对应式 (2.5) 的 $|\mathrm{ER}\rangle\equiv|\mathrm{EPR}\rangle$。
 
 ### 2.4 软毛与信息回收
 
@@ -236,6 +267,10 @@ $$p_L \sim \left(\frac{p}{p_{\mathrm{th}}}\right)^{d/2} \tag{4.10}$$
 $$\text{楔}(R) \text{ 中的体算符} \subset R \text{ 的边界代数} \tag{4.11}$$
 这正是**量子纠错**：体是**逻辑**信息，边界是**物理**编码。Ryu-Takayanagi 公式即**完美张量**条件。
 
+![图 4 Haldane 模型 Berry 曲率与 Kitaev 链](figures/toe/fig4_topology_cn.png)
+
+**图 4**　拓扑物态。(a) Haldane 模型的 Berry 曲率 $\Omega_z(\mathbf{k})$ 在布里渊区上的三维曲面（参数 $t_1=1,\ t_2=0.3,\ \phi=\pi/2,\ M=1$，Chern 数 $C=1$），对应式 (4.1)–(4.2)；(b) Kitaev 链两端的 Majorana 零能模 $\gamma_1$ 与 $\gamma_{2N}$（式 4.6–4.7，示意）。
+
 ---
 
 ## 第五章 计数几何 I：Gromov-Witten 理论与镜像对称
@@ -344,6 +379,10 @@ DT 配分函数等于**三维杨图**（平面分割）生成函数：
 $$Z_{\mathrm{DT}} = \sum_{\pi} q^{|\pi|} = \prod_{n=1}^\infty \frac{1}{(1-q^n)^n} \tag{6.7}$$
 熔化边界编码了 Calabi-Yau 几何；熔化过程即**霍金辐射**。
 
+![图 5 DT 晶体熔化与五次流形 GW 不变量](figures/toe/fig5_counting_cn.png)
+
+**图 5**　计数几何。(a) 晶体熔化模型的三维杨图（平面分割）$\pi$，其生成函数给出 DT 配分函数（式 6.7）；(b) 五次三维流形的 GW 不变量 $N_d$（式 5.5），纵轴为 $\log_{10} N_d$。
+
 ### 6.7 Kontsevich 矩阵模型
 
 $$Z = \int dM \exp\left( \mathrm{Tr}\left[ \frac{i}{3}M^3 + \Lambda M^2 \right] \right) \tag{6.8}$$
@@ -365,6 +404,10 @@ $$\mathrm{Hurwitz}_g(\mu) = \frac{|\mathrm{Aut}(\mu)|}{\ell(\mu)!} \prod_i \mu_i
 
 $$W_{g,n}(z_1,\dots,z_n) = \sum_{z\in\mathrm{Ram}(x)} \underset{z}{\mathrm{Res}} \, K(z_1,z) \left[ W_{g-1,n+1}(z,\bar{z},\dots) + \sum_{\substack{g_1+g_2=g\\I\sqcup J}} W_{g_1}(z,z_I) W_{g_2}(\bar{z},z_J) \right] \tag{6.12}$$
 这一普适算法从**谱曲线** $(\Sigma, x, y)$ 生成所有高亏格振幅。
+
+![图 6 拓扑递归谱曲线的环面模型](figures/toe/fig6_spectral_curve_cn.png)
+
+**图 6**　拓扑递归的谱曲线：椭圆曲线 $y^2=(x^2-1)(x^2-4)$ 的环面三维模型。实线为 A 环（外赤道），虚线为 B 环（经线）；拓扑递归公式见式 (6.12)。
 
 ### 6.11 ★ 主方程
 
@@ -463,6 +506,10 @@ $$\begin{array}{l|c|c|c}
 \text{cMERA-AdS} & \text{RG = 测地线} & \text{Sylva-Q1} & \checkmark
 \end{array} \tag{8.1}$$
 
+![图 7 实证检验汇总](figures/toe/fig7_validation_cn.png)
+
+**图 7**　实证检验汇总。(a) M87* 阴影直径：广义相对论 42.0 $\mu$as、TOE-SYLVA 预言 43.4 $\mu$as 与 EHT 观测 $42.0\pm 3.0\ \mu$as（偏差 +3.3%，在 1$\sigma$ 内）；(b) 四项理论–实验吻合度（式 8.1）。
+
 ---
 
 ## 第九章 讨论与展望
@@ -484,6 +531,10 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 | 拓扑量子比特扩展至 1024 比特 | Sylva-Q2（7nm） | 2–3 年 |
 | 阿尔茨海默 DNEI 生物标志物（17% 熵降） | NMPA 获批 | 3–4 年 |
 | SYK 复本虫洞信号 | IBM 1000 量子比特 | 1–2 年 |
+
+![图 8 可检验预言与检验时间尺度](figures/toe/fig8_roadmap_cn.png)
+
+**图 8**　TOE-SYLVA 可检验预言与检验时间尺度（对应 §9.2 的预言表）。横轴为自 2026 年起的年份，色条表示各项预言的检验窗口。
 
 ### 9.3 开放问题
 
@@ -513,6 +564,8 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 - **GitHub 仓库**：https://github.com/yimeng2026/TOE-SYLVA
 - **Zenodo 永久存档**：https://doi.org/10.5281/zenodo.24777434
 - **arXiv 预印本**：gr-qc/submit/61849, quant-ph/submit/61850
+- **配图与生成脚本**：`papers/figures/toe/`、`scripts/generate_toe_figures.py`（全部图可由该脚本复现）
+- **规范检查**：`docs/PAPER_STANDARDS.md`、`scripts/paper_lint.py`、`papers/PAPER_CATALOG.md`
 
 ---
 
@@ -541,6 +594,7 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 | v1.0 | 2025-12-15 | 首次发布：核心框架，第一至第九章 |
 | v1.5 | 2026-03-20 | 新增实证验证数据（第八章）、ER=EPR 硬件结果 |
 | v2.0 | 2026-07-30 | 计数几何增强版：扩展第五、第六章，新增 GW/DT/GV/热带几何、主方程、拓扑递归及配套论文交叉引用 |
+| v2.1 | 2026-12-25 | 配图与规范化版：新增 8 幅配图（含 4 幅三维立体图）与图表目录；补齐 front-matter 状态/许可字段；生成 Word 与 PDF 导出版 |
 
 ---
 

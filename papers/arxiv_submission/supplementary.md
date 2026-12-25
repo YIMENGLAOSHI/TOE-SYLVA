@@ -79,8 +79,8 @@ The genetic algorithm discovers 5 valid algebras for n=4, of which 3 are compati
 The discovered braiding statistics match the Ising anyon theory:
 | Braid | Ising Theory | Discovered | Match |
 |---|---|---|---|
-| B₁₂ on |0⟩ | e^{-iπ/4}|0⟩ | e^{-iπ(0.250±0.001)/4}|0⟩ | ✓ |
-| B₁₂ on |1⟩ | e^{+iπ/4}|1⟩ | e^{+iπ(0.250±0.001)/4}|1⟩ | ✓ |
+| B₁₂ on \|0⟩ | e^{-iπ/4}\|0⟩ | e^{-iπ(0.250±0.001)/4}\|0⟩ | ✓ |
+| B₁₂ on \|1⟩ | e^{+iπ/4}\|1⟩ | e^{+iπ(0.250±0.001)/4}\|1⟩ | ✓ |
 | B₁₃ B₂₃ | σ₁σ₂σ₁ = σ₂σ₁σ₂ | Verified | ✓ |
 
 ## S7. Figure Descriptions

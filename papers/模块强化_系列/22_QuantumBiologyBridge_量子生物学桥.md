@@ -33,7 +33,7 @@ git 溯源同第 21 篇：`f9b76bab45`（2026-07-31，v10.50 批量恢复），�
 | 行号 | 声明 | 说明 |
 |---|---|---|
 | 95 | `FMOHamiltonianMatrix` | `:= FMO_hamiltonian`——**悬空引用**（全仓库无小写 `FMO_hamiltonian`；QuantumPhotosynthesis 第 56 行是大写 `FMO_Hamiltonian` 且为实矩阵） |
-| 111 | `decoherenceFreeSubspace` | **真实定义**：跳跃算子零空间之交 `{psi | ∀ k, (L.get k).mulVec psi = 0}` |
+| 111 | `decoherenceFreeSubspace` | **真实定义**：跳跃算子零空间之交 `{psi \| ∀ k, (L.get k).mulVec psi = 0}` |
 | 169 | `microtubuleCoherenceTime` | 真实定义 `if T>0 then 1/(T·n) else 0`，注释自承该估计反对 Orch-OR |
 | 232 / 239 | `quantumDarwinianRedundancy` / `neuralDarwinianFitness` | 真实定义（floor 取整 / 条件除法） |
 | 301 | `integratedInformation` | **半占位**：直接返回 `vonNeumannEntropy rho`（helper stub := 0），docstring 自承"Requires exact Φ computation" |

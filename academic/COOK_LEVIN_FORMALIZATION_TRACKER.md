@@ -353,7 +353,7 @@ If you want a complete Cook-Levin theorem in Lean 4 (building on Mathlib), here 
 | **Configuration encoding for TMs** | High | Encode TM configurations as strings/numbers; Balbach's Isabelle approach is the best reference |
 | **TM-to-SAT formula construction** | Very High | The core of Cook-Levin: given a TM M and input x, construct a formula φ(M,x) that is satisfiable iff M accepts x |
 | **Polynomial-time reduction definition** | Medium | Define `≤ₚ` relation between languages; could be adapted from Coq `Reductions.v` or Simas (2026) |
-| **Proof that the reduction is polynomial-time** | Very High | Show that the construction of φ(M,x) runs in time polynomial in |x| |
+| **Proof that the reduction is polynomial-time** | Very High | Show that the construction of φ(M,x) runs in time polynomial in \|x\| |
 | **Proof that the reduction is correct** | Very High | Show: M accepts x ↔ φ(M,x) is satisfiable |
 | **Oblivious TM transformation (optional)** | High | If following Coq's approach, need to transform TM into an oblivious version to simplify encoding |
 

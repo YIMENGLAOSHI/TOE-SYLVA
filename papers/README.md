@@ -99,6 +99,26 @@
 
 ---
 
+## 八、论文规范与配图（2026-12-25）
+
+本轮对全仓库论文文件（Markdown / Word / PDF）做了统一规范、编目与配图，重点完善 TOE 主论文。
+
+| 资产 | 路径 | 说明 |
+|---|---|---|
+| 论文规范 | [`docs/PAPER_STANDARDS.md`](../docs/PAPER_STANDARDS.md) | TOE-SYLVA Paper Standards v1.0：命名、front-matter、正文结构、公式定界符、图目录、图注格式、表格、参考文献、Word/PDF 导出规则 |
+| 论文编目 | [`PAPER_CATALOG.md`](PAPER_CATALOG.md) · [`PAPER_INVENTORY.json`](PAPER_INVENTORY.json) | 全仓 1237 个论文候选文件（1200 md / 10 docx / 11 pdf / 16 tex）的机器可读清单 |
+| 规范检查 | [`PAPER_LINT_REPORT.md`](PAPER_LINT_REPORT.md) · `scripts/paper_lint.py` | 对 685 篇独立论文做 E001–E007 / W001–W004 检查；当前 **0 错误**、1008 条建议级警告 |
+| front-matter 规范化 | `scripts/normalize_frontmatter.py` | 统一 `title / title_en / author / affiliation / date / version / keywords` 字段，合并历史别名 |
+| Word 修复与元数据 | `scripts/repair_docx_zip.py` · `scripts/normalize_paper_metadata.py` | 修复 3 个 CRC 损坏的教材 docx；为 10 个 docx 与 9 个 PDF 写入标题/作者/主题/关键词 |
+| 表格管道符修复 | `scripts/fix_table_pipes.py` | 转义表格内公式、行内代码、Dirac 记号与绝对值中的 `|`（E005 清零） |
+| TOE 配图 | [`figures/toe/`](figures/toe/) · `scripts/generate_toe_figures.py` | 8 个主题 × 中英双语共 16 张 220 dpi 图，含 4 张三维图（层级堆叠、Flamm 抛物面虫洞、体素 Young 图、三维环面谱曲线） |
+| TOE 导出件 | [`TOE-SYLVA_Master_Academic_CN.md`](TOE-SYLVA_Master_Academic_CN.md) · [`.docx`](TOE-SYLVA_Master_Academic_CN.docx) · [`.pdf`](TOE-SYLVA_Master_Academic_CN.pdf)（中文）<br>[`TOE-SYLVA_Master_Academic.md`](TOE-SYLVA_Master_Academic.md) · [`.docx`](TOE-SYLVA_Master_Academic.docx) · [`.pdf`](TOE-SYLVA_Master_Academic.pdf)（英文） | 主论文 v2.1「配图与规范化版」：新增图表目录、8 幅插图、版本历史与数据可用性条目；Word 用 OMML 原生公式，PDF 用 xelatex + Noto CJK |
+| 导出脚本与模板 | `scripts/build_toe_paper_exports.py` · [`docs/templates/toe-paper-reference.docx`](../docs/templates/toe-paper-reference.docx) | 从 Markdown 一键重建 docx / pdf（A4、2.5 cm 边距、宋体/黑体、图注样式、页脚页码） |
+
+> 说明：`paper_lint.py` 的检查范围排除了 `sylva_papers/backup/`（冻结备份）、`academic/extracted/`（抽取中间产物）、`verify_scripts/` 与 `07-形式化代码/`（以 .md 存放的 Lean 源码）以及 `*_secNN.md`（长综述的章节片段，无独立标题）。
+
+---
+
 ## 交叉引用关系图
 
 ```
