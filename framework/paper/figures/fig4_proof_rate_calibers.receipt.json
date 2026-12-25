@@ -1,6 +1,6 @@
 {
   "figure": "fig4_proof_rate_calibers",
-  "generated_at_utc": "2026-12-25T14:38:04.435308+00:00",
+  "generated_at_utc": "2026-12-25T14:46:11.744694+00:00",
   "style_profile": "classic_academic_rigor (closed spines, outward ticks, light grid, bold titles, sans-serif, dashed reference lines)",
   "sources": {
     "axiom_registry.json": "88314f01273c7a6462602500cbcf7eb25b2e2d1a4834d0c693504ac4db7bb963",
@@ -8,7 +8,7 @@
     "proof_rate.json": "b258e96a9e1a41242d94bf2047d1889cb06a2ea9aa77bf68a82d0fd38eca7222",
     "proof_rate_dashboard.md": "bdaf2ef8b26c1ec27da9aac8acfa5af2aeddcd432216193f0fd5c41bd37b88d1"
   },
-  "git_head": "3303c0e5b5d7efb288fb2301d5543791cbbbefa2",
+  "git_head": "f3e87522ed640c5e6fff173fa372976bdef77c2d",
   "environment": {
     "python": "3.12.12",
     "matplotlib": "3.11.2",
@@ -30,8 +30,8 @@
   "artifacts": {
     "pdf": "fig4_proof_rate_calibers.pdf",
     "png": "fig4_proof_rate_calibers.png",
-    "pdf_sha256": "0648d8bc7be35b4eec9c7d34c2083fe436c01831baa59c7db848f4b67d863792",
-    "png_sha256": "8d4f8f0ad547b4e9ffc49175789973ab3c908a73fa03eff6d8c80bc3f213d9e2"
+    "pdf_sha256": "90a8ea6dd95bfa2bf5a9d31bb6665848a46ec2f7541f4289d064d9a15f078e30",
+    "png_sha256": "ff86c330cc628d18a01879bc0fc0ca2588e810bb7426df366dbae4ddb149a6c4"
   },
   "assertions": {
     "gates": [

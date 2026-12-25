@@ -251,19 +251,19 @@ def fig_taxonomy(five):
                  "no_proof_pct": round(no_proof/denom*100,1)}
 
 def fig_proof_rate(cats, honest):
-    fig, ax = plt.subplots(figsize=(8.6, 4.2))
-    names = ["honest\nzero-axiom & zero-sorry\n/ 571,611 handcrafted",
-             "dashboard\n(theorem-count)\nSTALE", "batch tier\n(machine-\ngenerated)", "other"]
+    fig, ax = plt.subplots(figsize=(7.0, 4.0))
+    names = ["honest\n0-axiom & 0-sorry / 571,611",
+             "dashboard\n(theorem count,\nSTALE)", "batch tier\n(machine-gen.)", "other"]
     vals = [honest["honest_rate_pct"], cats["handcrafted"]["true_proof_rate_pct"],
             cats["batch"]["true_proof_rate_pct"], cats["other"]["true_proof_rate_pct"]]
     colors = [C_RED, C_AMBER, C_GREEN, C_GREY]
     ax.bar(range(4), vals, color=colors, width=0.6, edgecolor="#222", linewidth=1.0)
     for i,v in enumerate(vals):
-        ax.text(i, v+2.2, f"{v}%", ha="center", fontsize=11, fontweight="bold")
+        ax.text(i, v+2.2, f"{v}%", ha="center", fontsize=11.5, fontweight="bold")
     ax.axhline(3.91, color=C_RED, ls="--", lw=1.4)
     ax.text(3.45, 3.91, "honest 3.91%", transform=ax.get_yaxis_transform(),
-            va="top", ha="right", fontsize=8.5, color=C_RED)
-    ax.set_xticks(range(4)); ax.set_xticklabels(names, fontsize=8)
+            va="top", ha="right", fontsize=9, color=C_RED)
+    ax.set_xticks(range(4)); ax.set_xticklabels(names, fontsize=9.5)
     ax.set_ylabel("reported proof rate (%)"); ax.set_ylim(0, 120)
     ax.set_title("One corpus, four calibers \u2014 a metric is a (number, caliber) pair")
     finalize(ax)

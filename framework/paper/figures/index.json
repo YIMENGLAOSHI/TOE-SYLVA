@@ -6,7 +6,7 @@
     "fig4_proof_rate_calibers"
   ],
   "style_profile": "classic_academic_rigor",
-  "git_head": "3303c0e5b5d7efb288fb2301d5543791cbbbefa2",
+  "git_head": "f3e87522ed640c5e6fff173fa372976bdef77c2d",
   "environment": {
     "python": "3.12.12",
     "matplotlib": "3.11.2",
