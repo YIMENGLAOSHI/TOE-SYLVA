@@ -9,7 +9,7 @@ author:
     affiliation: "Department of Physics, Tsinghua University"
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
-version: "v2.3 — Illustrated Edition with Numbered Tables (2026-12-25)"
+version: "v2.4 — Edition with Citation Info and Reproduction Guide (2026-12-25)"
 status: CANONICAL
 license: "CC BY 4.0"
 doi: "10.5281/zenodo.24777434"
@@ -47,6 +47,7 @@ msc:
 > We present TOE-SYLVA (Theory of Everything — SYmmetry, Logic, Vector, Algebra), a unified theoretical framework in which **spacetime emerges from quantum entanglement**, **black hole entropy is computed by Gromov-Witten and Donaldson-Thomas invariants**, and **integrable hierarchies (KdV/KP) encode the master equations** governing all physical systems. Building upon the holographic principle, topological quantum computation, and modern enumerative geometry, we establish a network of theorems and empirical validations spanning: (i) quantum gravity and the black hole information paradox; (ii) string theory and AdS/CFT; (iii) topological phases of matter; (iv) quantum machine learning; (v) counting geometry including GW, DT, GV, and tropical invariants; (vi) integrable systems and matrix models. Our framework yields testable predictions for the Event Horizon Telescope (Sgr A* ripple amplitude $1.7\pm 0.4\ \mu\mathrm{as}$ at $12.3\ \mathrm{GHz}$), IBM quantum hardware (ER=EPR decoding $R^2 = 0.589$), and topological qubit fidelities ($99.97\%$). The master equation $S_{\mathrm{BH}} = \log Z_{\mathrm{DT}} = \sum_g \lambda^{2g-2} F_g = \mathrm{Tr}_{\mathcal{H}_{\mathrm{BPS}}} e^{-\beta H}$ encapsulates the unification: **black hole entropy = curve counting = quantum entanglement = topological invariant**.
 >
 > **Keywords**: Entanglement-Geometry Duality, AdS/CFT, Gromov-Witten Invariants, Donaldson-Thomas Theory, Tropical Geometry, Kontsevich Matrix Model, Quantum Error Correction, Black Hole Information Paradox, Topological Quantum Computation, Mirror Symmetry
+> **PACS**: 04.70.Dy, 11.25.Tq, 03.67.Lx, 02.40.-k, 05.45.Yv　·　**MSC**: 83E30, 14N35, 81T30, 81P45, 37K10
 
 ---
 
@@ -599,6 +600,24 @@ All data, code, and supplementary materials are available at:
 
 ---
 
+## How to Cite
+
+If you use this master paper in academic work, please cite the following BibTeX entry (version and DOI follow the latest repository release):
+
+```bibtex
+@article{TOESYLVA2026,
+  title   = {TOE-SYLVA: A Unified Framework for Entanglement-Geometry Duality, Counting Geometry, and Holographic Spacetime},
+  author  = {{TOE-SYLVA Collaboration} and Meng, Yi},
+  journal = {Zenodo},
+  year    = {2026},
+  version = {v2.4},
+  doi     = {10.5281/zenodo.24777434},
+  url     = {https://doi.org/10.5281/zenodo.24777434}
+}
+```
+
+---
+
 ## Cross-References to Companion Papers
 
 This master paper should be read in conjunction with two companion papers that provide detailed mathematical foundations:
@@ -629,6 +648,7 @@ The authors declare no competing financial or non-financial interests. This work
 | v2.1 | 2026-12-25 | Illustrated and normalized edition: added 8 figures (4 of them 3D) and a List of Figures; completed front-matter status/license fields; generated Word and PDF editions |
 | v2.2 | 2026-12-25 | 3D illustrated supplement: added Appendix C and 4 new 3D figures (Figs. 9–12; 8 new bilingual images); figure count rises to 12 per language (8 3D); rebuilt Word/PDF exports |
 | v2.3 | 2026-12-25 | Numbered tables and list of tables: added numbers and captions to all 8 tables plus a List of Tables; rebuilt Word/PDF exports together with the v2.2 Appendix C, cover, and table of contents |
+| v2.4 | 2026-12-25 | Citation info and reproduction guide: added a "How to Cite" BibTeX entry, PACS/MSC codes, and Appendix D with figure/export reproduction commands |
 
 ---
 
@@ -786,6 +806,27 @@ This appendix collects four 3D geometric schematics related to the main text, il
 ![Fig. 12 Replica wormhole connecting two boundary replicas](figures/toe/fig12_replica_wormhole_en.png)
 
 **Fig. 12** Replica wormhole: two boundary sheets (replica 1 and replica 2) connected by a catenoidal throat $r(z)=a\cosh(z/a)$, corresponding to the non-perturbative saddle reproducing the Page curve in §2.5; 3D embedding schematic.
+
+## Appendix D: Figure Reproduction and Document Build Guide
+
+This appendix lists the commands to reproduce the figures and the Word/PDF exports (run from the repository root):
+
+```bash
+# 1. Generate 12 topics x 2 languages = 24 figures at 220 dpi
+python3 scripts/generate_toe_figures.py
+
+# 2. Rebuild Word and PDF (cover, TOC, list of tables, Appendix C)
+python3 scripts/build_toe_paper_exports.py
+
+# 3. Lint, inventory, and honesty checks
+python3 scripts/paper_lint.py
+python3 scripts/paper_inventory.py
+python3 scripts/verify_honest_repo.py --ci
+```
+
+Dependencies: Python 3.10+, numpy, matplotlib, python-docx, pandoc, xelatex, and Noto CJK fonts. All figure sources live in `papers/figures/toe/`; scripts live in `scripts/`.
+
+---
 
 ---
 

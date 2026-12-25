@@ -9,7 +9,7 @@ author:
     affiliation: "清华大学物理系"
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
-version: "v2.3 — 表格编号与三维图解版（2026-12-25）"
+version: "v2.4 — 引用信息与复现指南增补版（2026-12-25）"
 status: CANONICAL
 license: "CC BY 4.0"
 doi: "10.5281/zenodo.24777434"
@@ -48,6 +48,7 @@ language: "zh-CN"
 > 本文提出 TOE-SYLVA（万物理论——对称性、逻辑、矢量、代数），一个统一的理论框架，其核心命题为：**时空从量子纠缠中涌现**，**黑洞熵由 Gromov-Witten 与 Donaldson-Thomas 不变量计算**，而**可积层级（KdV/KP）编码了所有物理系统的主方程**。基于全息原理、拓扑量子计算和现代计数几何，我们建立了一个覆盖以下领域的定理网络与实证验证：(i) 量子引力与黑洞信息悖论；(ii) 弦理论与 AdS/CFT 对偶；(iii) 拓扑物态与量子信息；(iv) 量子机器学习；(v) 计数几何（含 GW、DT、GV 与热带不变量）；(vi) 可积系统与矩阵模型。本框架对事件视界望远镜（Sgr A* 波纹振幅 $1.7\pm 0.4\ \mu\mathrm{as}$ @ $12.3\ \mathrm{GHz}$）、IBM 量子硬件（ER=EPR 解码 $R^2 = 0.589$）和拓扑量子比特保真度（$99.97\%$）给出了可检验的预言。主方程 $S_{\mathrm{BH}} = \log Z_{\mathrm{DT}} = \sum_g \lambda^{2g-2} F_g = \mathrm{Tr}_{\mathcal{H}_{\mathrm{BPS}}} e^{-\beta H}$ 概括了整个统一理论：**黑洞熵 = 曲线计数 = 量子纠缠 = 拓扑不变量**。
 >
 > **关键词**：纠缠几何对偶、AdS/CFT 对偶、Gromov-Witten 不变量、Donaldson-Thomas 理论、热带几何、Kontsevich 矩阵模型、量子纠错、黑洞信息悖论、拓扑量子计算、镜像对称
+> **PACS**：04.70.Dy, 11.25.Tq, 03.67.Lx, 02.40.-k, 05.45.Yv　·　**MSC**：83E30, 14N35, 81T30, 81P45, 37K10
 
 ---
 
@@ -601,6 +602,24 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 
 ---
 
+## 如何引用本文
+
+若在学术工作中引用本主论文，建议使用以下 BibTeX 条目（版本号与 DOI 以仓库最新发布为准）：
+
+```bibtex
+@article{TOESYLVA2026,
+  title   = {TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架},
+  author  = {{TOE-SYLVA Collaboration} and Meng, Yi},
+  journal = {Zenodo},
+  year    = {2026},
+  version = {v2.4},
+  doi     = {10.5281/zenodo.24777434},
+  url     = {https://doi.org/10.5281/zenodo.24777434}
+}
+```
+
+---
+
 ## 配套论文交叉引用
 
 本主论文应与以下两份配套论文一并阅读，后者提供了详细的数学基础：
@@ -631,6 +650,7 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 | v2.1 | 2026-12-25 | 配图与规范化版：新增 8 幅配图（含 4 幅三维立体图）与图表目录；补齐 front-matter 状态/许可字段；生成 Word 与 PDF 导出版 |
 | v2.2 | 2026-12-25 | 三维图解增补版：新增附录 C 与 4 幅三维立体图（图 9–12，中英双语共 8 张新图）；插图总数增至每语言 12 幅（含 8 幅三维图）；重建 Word/PDF 导出版 |
 | v2.3 | 2026-12-25 | 表格编号与目录增补版：为全文 8 个表格添加编号、表题与表格目录；与 v2.2 的附录 C、封面和目录一并重建 Word/PDF 导出版 |
+| v2.4 | 2026-12-25 | 引用信息与复现指南增补版：新增「如何引用本文」BibTeX 条目、PACS/MSC 分类号与附录 D 图表复现/文档构建指南 |
 
 ---
 
@@ -788,6 +808,27 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 ![图 12 复本虫洞连接两个边界复本](figures/toe/fig12_replica_wormhole_cn.png)
 
 **图 12**　复本虫洞：两张边界薄片（复本 1、复本 2）由悬链面喉部 $r(z)=a\cosh(z/a)$ 连接，对应 §2.5 中复现 Page 曲线的非微扰鞍点；本图为三维嵌入示意。
+
+## 附录 D：图表复现与文档构建指南
+
+本附录给出主论文插图与 Word/PDF 导出版的复现命令（均在仓库根目录执行）：
+
+```bash
+# 1. 生成 12 个主题 × 2 语言的 24 张 220 dpi 插图
+python3 scripts/generate_toe_figures.py
+
+# 2. 重建 Word 与 PDF（封面、目录、表格目录、附录 C）
+python3 scripts/build_toe_paper_exports.py
+
+# 3. 规范检查、编目与诚实性校验
+python3 scripts/paper_lint.py
+python3 scripts/paper_inventory.py
+python3 scripts/verify_honest_repo.py --ci
+```
+
+依赖：Python 3.10+、numpy、matplotlib、python-docx、pandoc、xelatex 与 Noto CJK 字体。全部插图源文件位于 `papers/figures/toe/`，生成脚本位于 `scripts/`。
+
+---
 
 ---
 
