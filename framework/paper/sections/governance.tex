@@ -65,6 +65,20 @@ program's motto: \emph{``formalized'' $\neq$ ``proved'' --- an
 
 \subsection{The honest proof-rate metric}
 \label{sec:metric}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig4_proof_rate_calibers.pdf}
+\caption{The same corpus under four calibers. The honest rate
+(3.91\% $=$ 22{,}328/571{,}611 handcrafted theorems derived with zero
+\texttt{axiom} and zero \texttt{sorry}) sits far below the stale
+dashboard figure (99.79\%), the batch tier (100\%), and the ``other''
+tier (79.7\%). This spread is the paper's thesis in one image: a proof
+rate is only meaningful as a (number, caliber) pair. Values parsed from
+\texttt{proof\_rate.json} and \texttt{proof\_rate\_dashboard.md},
+asserted by \texttt{figures/build\_figures.py}
+(\texttt{fig4\_proof\_rate\_calibers.receipt.json}).}
+\label{fig:metric}
+\end{figure}
 The registry's second pillar is a metric that refuses to count
 deferred proofs as progress. The \emph{honest proof rate} is
 

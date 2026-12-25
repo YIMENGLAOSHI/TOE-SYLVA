@@ -43,6 +43,19 @@ The registry exists to restore that distinction.
 
 \subsection{The four-class taxonomy}
 \label{sec:taxonomy}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig1_registry_anatomy.pdf}
+\caption{Registry anatomy. Left: the 448 registered \texttt{axiom}
+entries by taxonomy class (primitive 250, definitional 142,
+placeholder 42, schema 14). Right: suggested reduction methods over
+the 198 entries flagged reducible. All values are computed directly
+from \texttt{framework/axiom\_registry.json} by
+\texttt{figures/build\_figures.py}; the build asserts them against the
+P0 canonical register and fails on any mismatch
+(\texttt{fig1\_registry\_anatomy.receipt.json}).}
+\label{fig:registry}
+\end{figure}
 Every \texttt{axiom} declaration in the non-batch corpus is
 registered in a machine-readable JSON registry
 (\texttt{framework/axiom\_registry.json}, v2.0~\cite{sylvaregistry2026}) with per-entry

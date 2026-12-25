@@ -1,0 +1,95 @@
+{
+  "figure": "fig3_five_class_taxonomy",
+  "generated_at_utc": "2026-12-25T14:20:41.005466Z",
+  "sources": {
+    "axiom_registry.json": "88314f01273c7a6462602500cbcf7eb25b2e2d1a4834d0c693504ac4db7bb963",
+    "p0_reconciliation_report.md": "14e447035dc36f899ca4941bd98d17212cc3bd995949a0f64b98f02a6c04944d",
+    "proof_rate.json": "b258e96a9e1a41242d94bf2047d1889cb06a2ea9aa77bf68a82d0fd38eca7222",
+    "proof_rate_dashboard.md": "bdaf2ef8b26c1ec27da9aac8acfa5af2aeddcd432216193f0fd5c41bd37b88d1"
+  },
+  "git_head": "5b21601b4070de72d146f73eab2cdb612e273992",
+  "environment": {
+    "python": "3.12.12",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "measured": {
+    "per_class": {
+      "① vacuous": 50,
+      "② P→P": 90,
+      "③ data-def": 17,
+      "④ redefinition": 24,
+      "⑤ substantive": 13,
+      "⑥ bundling*": 2
+    },
+    "no_proof_content": 140,
+    "canonical_denominator": 196,
+    "no_proof_pct": 71.4
+  },
+  "artifacts": {
+    "pdf": "fig3_five_class_taxonomy.pdf",
+    "png": "fig3_five_class_taxonomy.png",
+    "pdf_sha256": "1dfe7327044c6c376d7bacafc017c053f3ad9055ba5dc9f8dd15defeac3fae6e",
+    "png_sha256": "7589166a6e4151aae22a26ab3cb840151bd286a5c0cdff835a0f5c7688b7a04b"
+  },
+  "assertions": {
+    "gates": [
+      {
+        "check": "registry total == 448",
+        "pass": true,
+        "measured": "448"
+      },
+      {
+        "check": "by_cat == 250/142/42/14",
+        "pass": true,
+        "measured": "{'placeholder': 42, 'primitive': 250, 'definitional': 142, 'schema': 14}"
+      },
+      {
+        "check": "reducible methods non-empty",
+        "pass": true,
+        "measured": "{'trivial': 42, 'norm_num': 92, 'instance_proof': 14, 'iff_intro': 18, 'simp': 28, 'exists_intro': 4}"
+      },
+      {
+        "check": "five-class sweeps == 6 rows",
+        "pass": true,
+        "measured": "[1, 2, 3, 4, 5, 6]"
+      },
+      {
+        "check": "sweep1-6 total == 196",
+        "pass": true,
+        "measured": "196"
+      },
+      {
+        "check": "five cols == 50/90/17/24/13 +2",
+        "pass": true,
+        "measured": "[50, 90, 17, 24, 13, 2]"
+      },
+      {
+        "check": "evolution chain has 445 & 253",
+        "pass": true,
+        "measured": "[('v7.94', 445), ('v7.95', 399), ('v7.96', 368), ('v7.97', 315), ('v7.98', 285), ('工作区（sweep6 后）', 253)]"
+      },
+      {
+        "check": "honest rate == 3.91%",
+        "pass": true,
+        "measured": "{'handcrafted_total': 571611, 'zero_axiom_zero_sorry': 22328, 'honest_rate_pct': 3.91}"
+      },
+      {
+        "check": "22,328 / 571,611 present",
+        "pass": true,
+        "measured": "{'handcrafted_total': 571611, 'zero_axiom_zero_sorry': 22328, 'honest_rate_pct': 3.91}"
+      },
+      {
+        "check": "no-proof content == 140/196 = 71.4%",
+        "pass": true,
+        "measured": "{'no_proof': 140, 'denom': 196, 'pct': 71.4}"
+      },
+      {
+        "check": "substantive == 13/196 = 6.6%",
+        "pass": true,
+        "measured": "{'substantive': 13, 'pct': 6.6}"
+      }
+    ]
+  }
+}

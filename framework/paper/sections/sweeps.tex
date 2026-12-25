@@ -55,6 +55,19 @@ reports cited therein~\cite{sylvasweeps2026}.
 
 \subsection{The five semantic classes}
 \label{sec:fiveclasses}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig3_five_class_taxonomy.pdf}
+\caption{The honesty decomposition. Left: the 196 closures of
+sweeps 1--6 re-graded into the five semantic classes plus the two
+bundling entries excluded from the content count. Right: the same
+ledger against the canonical denominator 196 --- 140 closures
+(71.4\%) transfer no proof content and only 13 (6.6\%) are
+substantive proofs. Generated and asserted by
+\texttt{figures/build\_figures.py}
+(\texttt{fig3\_five\_class\_taxonomy.receipt.json}).}
+\label{fig:fiveclasses}
+\end{figure}
 The sweep reports count \emph{closures}. The program's central
 bookkeeping decision is that a closure is not a unit of progress;
 its \emph{semantic content} is. Every closure is therefore
@@ -188,6 +201,18 @@ itself rather than papered over.
 
 \subsection{Closing the declaration account}
 \label{sec:evolution}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig2_reduction_trajectory.pdf}
+\caption{The live \texttt{axiom}-declaration evolution chain across the
+governed releases, from 445 at v7.94 to 253 in the post-sweep6
+worktree. Inter-point deltas are annotated; the total closes as
+$445 - 166 - 26 = 253$ (sweeps 2--6 plus non-sweep governance removals).
+Parsed from the P0 reconciliation report \S5 and asserted by
+\texttt{figures/build\_figures.py}
+(\texttt{fig2\_reduction\_trajectory.receipt.json}).}
+\label{fig:evolution}
+\end{figure}
 The six sweeps, plus non-sweep removals (template axioms deleted
 from generated-but-committed files during corpus hygiene),
 produce a monotone evolution of the live declaration count
