@@ -1,17 +1,19 @@
 {
   "figure": "fig2_reduction_trajectory",
-  "generated_at_utc": "2026-12-25T14:20:40.675376Z",
+  "generated_at_utc": "2026-12-25T14:38:03.694396+00:00",
+  "style_profile": "classic_academic_rigor (closed spines, outward ticks, light grid, bold titles, sans-serif, dashed reference lines)",
   "sources": {
     "axiom_registry.json": "88314f01273c7a6462602500cbcf7eb25b2e2d1a4834d0c693504ac4db7bb963",
     "p0_reconciliation_report.md": "14e447035dc36f899ca4941bd98d17212cc3bd995949a0f64b98f02a6c04944d",
     "proof_rate.json": "b258e96a9e1a41242d94bf2047d1889cb06a2ea9aa77bf68a82d0fd38eca7222",
     "proof_rate_dashboard.md": "bdaf2ef8b26c1ec27da9aac8acfa5af2aeddcd432216193f0fd5c41bd37b88d1"
   },
-  "git_head": "5b21601b4070de72d146f73eab2cdb612e273992",
+  "git_head": "3303c0e5b5d7efb288fb2301d5543791cbbbefa2",
   "environment": {
     "python": "3.12.12",
     "matplotlib": "3.11.2",
     "numpy": "2.5.5",
+    "font": "Arial",
     "platform": "Windows-11-10.0.26300-SP0"
   },
   "measured": {
@@ -45,8 +47,8 @@
   "artifacts": {
     "pdf": "fig2_reduction_trajectory.pdf",
     "png": "fig2_reduction_trajectory.png",
-    "pdf_sha256": "1eb943cf5ae71aff3c5fdb7939d5a1b07586886ba64bbc443db5920fca83dfc8",
-    "png_sha256": "962054fc1fdaac52776df42dda59d1b30641124fa015d5cb2f6745fbbb5813d6"
+    "pdf_sha256": "b93c3dcaf3b30f3528912a9e919fbeb4e2f147db7cfa528b200e301c4c1272c5",
+    "png_sha256": "21eae4c8aacaaa9cef9fed4925d2bd8e3a51a01361538154ae57be387bc58647"
   },
   "assertions": {
     "gates": [
