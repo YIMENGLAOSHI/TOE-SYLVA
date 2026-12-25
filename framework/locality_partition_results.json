@@ -1,7 +1,7 @@
 {
   "generated_at": "1970-01-01T00:00:00Z",
   "command": "locality_partition_probe.py",
-  "cwd": "C:\\Users\\qiaoh\\WorkBuddy\\Claw\\repos\\_tmp_toe\\framework\\locality_partition_probe.py",
+  "cwd": "framework/locality_partition_probe.py",
   "core": {
     "schema": "toe-locality-partition/core/1",
     "protocol_version": "D-2.5",

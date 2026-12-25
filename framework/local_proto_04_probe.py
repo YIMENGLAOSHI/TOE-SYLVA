@@ -303,7 +303,7 @@ def build_report(generated_at: str) -> dict:
     return {
         "generated_at": generated_at,
         "command": "local_proto_04_probe.py",
-        "cwd": str(Path(__file__)),
+        "cwd": "/".join(Path(__file__).resolve().parts[-2:]),
         "core": core,
         "core_sha256": core_sha256(core),
         "ok": core["computations"]["ok"] and core["selftest"]["ok"],

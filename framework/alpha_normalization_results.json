@@ -1,7 +1,7 @@
 {
   "generated_at": "1970-01-01T00:00:00Z",
   "command": "alpha_normalization_audit.py",
-  "cwd": "C:\\Users\\qiaoh\\WorkBuddy\\Claw\\repos\\_tmp_toe\\framework\\alpha_normalization_audit.py",
+  "cwd": "framework/alpha_normalization_audit.py",
   "core": {
     "schema": "toe-alpha-normalization-audit/core/1",
     "protocol_version": "D-2.4",
