@@ -44,8 +44,8 @@
 | [`TOE-SYLVA_Breakthroughs_v2.md`](papers/TOE-SYLVA_Breakthroughs_v2.md) | TOE-SYLVA：计数几何的十项实质性突破（v2.0） | zh | 735 | 0 | 157 | CANONICAL |
 | [`TOE-SYLVA_Counting_Geometry_Deep.md`](papers/TOE-SYLVA_Counting_Geometry_Deep.md) | TOE-SYLVA：计数几何深度研究——从古典相交理论到量子模空间的全谱系综述 | zh | 659 | 0 | 30 | DEPRECATED |
 | [`TOE-SYLVA_Counting_Geometry_Deep_v4.md`](papers/TOE-SYLVA_Counting_Geometry_Deep_v4.md) | TOE-SYLVA：计数几何深度研究 v4.0——从古典相交理论到量子模空间的全谱系统一理论 | zh | 847 | 0 | 56 | — |
-| [`TOE-SYLVA_Master_Academic.md`](papers/TOE-SYLVA_Master_Academic.md) | TOE-SYLVA: A Unified Framework for Entanglement-Geometry Duality, Coun | en | 737 | 8 | 61 | CANONICAL |
-| [`TOE-SYLVA_Master_Academic_CN.md`](papers/TOE-SYLVA_Master_Academic_CN.md) | TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架 | zh | 739 | 8 | 61 | CANONICAL |
+| [`TOE-SYLVA_Master_Academic.md`](papers/TOE-SYLVA_Master_Academic.md) | TOE-SYLVA: A Unified Framework for Entanglement-Geometry Duality, Coun | en | 764 | 12 | 66 | CANONICAL |
+| [`TOE-SYLVA_Master_Academic_CN.md`](papers/TOE-SYLVA_Master_Academic_CN.md) | TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架 | zh | 766 | 12 | 66 | CANONICAL |
 | [`TOE-SYLVA_Master_Unified_Theory.md`](papers/TOE-SYLVA_Master_Unified_Theory.md) | TOE-SYLVA: Master Unified Theory (Counting Geometry Enhanced Edition) | zh | 8990 | 0 | 597 | — |
 | [`TOE-SYLVA_Theory_DT_HigherGenus.md`](papers/TOE-SYLVA_Theory_DT_HigherGenus.md) | TOE-SYLVA: DT Invariants and the Genus Expansion of Black Hole Entropy | en | 267 | 0 | 20 | — |
 | [`TOE-SYLVA_Theory_Khovanov_GW_FullyFaithful.md`](papers/TOE-SYLVA_Theory_Khovanov_GW_FullyFaithful.md) | TOE-SYLVA: Khovanov Homology and GW Invariants — Full Faithfulness | en | 220 | 0 | 11 | — |
@@ -64,8 +64,8 @@
 | [`docs/templates/toe-paper-reference.docx`](docs/templates/toe-paper-reference.docx) | Title | 23 | 9 | 0 | 1 |  |
 | [`framework/TOE-SYLVA_形式化构建闭环与零sorry公理审计_2026-12-16.docx`](framework/TOE-SYLVA_形式化构建闭环与零sorry公理审计_2026-12-16.docx) | 形式化构建闭环与零 sorry/axiom 审计 | 91 | 28 | 0 | 3 |  |
 | [`papers/CORE_OPEN_PROBLEMS_AUDIT_2026-11-10.docx`](papers/CORE_OPEN_PROBLEMS_AUDIT_2026-11-10.docx) | TOE-SYLVA 十个核心开放问题：证据裁决与未竟工作 | 79 | 16 | 1 | 1 |  |
-| [`papers/TOE-SYLVA_Master_Academic.docx`](papers/TOE-SYLVA_Master_Academic.docx) | TOE-SYLVA: A Unified Framework for Entanglement-Geometry Dua | 354 | 70 | 8 | 9 |  |
-| [`papers/TOE-SYLVA_Master_Academic_CN.docx`](papers/TOE-SYLVA_Master_Academic_CN.docx) | TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架 | 354 | 70 | 8 | 9 |  |
+| [`papers/TOE-SYLVA_Master_Academic.docx`](papers/TOE-SYLVA_Master_Academic.docx) | TOE-SYLVA: A Unified Framework for Entanglement-Geometry Dua | 376 | 71 | 12 | 9 |  |
+| [`papers/TOE-SYLVA_Master_Academic_CN.docx`](papers/TOE-SYLVA_Master_Academic_CN.docx) | TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架 | 376 | 71 | 12 | 9 |  |
 | [`papers/room_temp_sc/handbook/room_temp_sc_handbook.docx`](papers/room_temp_sc/handbook/room_temp_sc_handbook.docx) | 室温超导必然性 | 133 | 46 | 0 | 6 |  |
 | [`papers/topo_quantum_internet/1从拓扑材料到拓扑量子互联网.docx`](papers/topo_quantum_internet/1从拓扑材料到拓扑量子互联网.docx) | 拓扑量子物态与量子计算研究综述 | 4676 | 0 | 52 | 0 |  |
 | [`papers/地球物理学_综述/textbook/第01章_地球的形状_重力场与大地测量.docx`](papers/地球物理学_综述/textbook/第01章_地球的形状_重力场与大地测量.docx) | 第1章 地球的形状、重力场与大地测量 | 94 | 15 | 4 | 2 |  |
@@ -81,8 +81,8 @@
 |---|---|---|---|---|
 | [`academic/SYLVA_Paper_arXiv_COMPLETE.pdf`](academic/SYLVA_Paper_arXiv_COMPLETE.pdf) | 15 | Emergent Fine-Structure Constant from Causal Netwo | SYLVA Research Group | MiKTeX pdfTeX-1.40.28 |
 | [`sylva_formalization/SylvaFormalization/arxiv_submission/main.pdf`](sylva_formalization/SylvaFormalization/arxiv_submission/main.pdf) | 20 | Emergent Fine-Structure Constant from Causal Netwo | TOE-SYLVA Project | MiKTeX pdfTeX-1.40.28 |
-| [`papers/TOE-SYLVA_Master_Academic.pdf`](papers/TOE-SYLVA_Master_Academic.pdf) | 25 | TOE-SYLVA: A Unified Framework for Entanglement-Ge | TOE-SYLVA Collaboration; Y. Me | xdvipdfmx (20220710) |
-| [`papers/TOE-SYLVA_Master_Academic_CN.pdf`](papers/TOE-SYLVA_Master_Academic_CN.pdf) | 27 | TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架 | TOE-SYLVA 合作组; 孟 毅 | xdvipdfmx (20220710) |
+| [`papers/TOE-SYLVA_Master_Academic.pdf`](papers/TOE-SYLVA_Master_Academic.pdf) | 30 | TOE-SYLVA: A Unified Framework for Entanglement-Ge | TOE-SYLVA Collaboration · Y. M | xdvipdfmx (20220710) |
+| [`papers/TOE-SYLVA_Master_Academic_CN.pdf`](papers/TOE-SYLVA_Master_Academic_CN.pdf) | 29 | TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架 | TOE-SYLVA 合作组 · 孟 毅 | xdvipdfmx (20220710) |
 | [`papers/enumerative_geometry/paper_complete.pdf`](papers/enumerative_geometry/paper_complete.pdf) | 19 | 计数几何中的递归结构与拓扑递归 | SYLVA Research Group | xdvipdfmx (0.1) |
 | [`papers/enumerative_geometry/计数几何中的递归结构与拓扑递归.pdf`](papers/enumerative_geometry/计数几何中的递归结构与拓扑递归.pdf) | 19 | 计数几何中的递归结构与拓扑递归 | SYLVA Research Group | xdvipdfmx (0.1) |
 | [`papers/room_temp_sc/magazine/Sylva_Magazine_Complete.pdf`](papers/room_temp_sc/magazine/Sylva_Magazine_Complete.pdf) | 108 | Sylva Magazine — Complete Edition (Room-Temperatur | SYLVA Research Group | ReportLab PDF Library - (opensource) |
@@ -98,7 +98,7 @@
 | 问题 | 数量 | 说明 |
 |---|---|---|
 | Markdown 无标题（无 front-matter title 且无 H1） | 23 | 建议补标题或归入非论文类 |
-| Markdown 无 H1 标题 | 24 | 仅 front-matter 有 title 也算缺失正文标题 |
+| Markdown 无 H1 标题 | 23 | 仅 front-matter 有 title 也算缺失正文标题 |
 | Markdown 图片引用失效 | 0 | 需修复相对路径 |
 | Word 文件无法解析 | 0 | 压缩包 CRC 损坏，需重新导出 |
 | PDF 缺标题元数据 | 0 | 建议补 /Title |

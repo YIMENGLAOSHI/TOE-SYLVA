@@ -8,11 +8,10 @@
 
 - 检查文件数：**685**
 - 错误（E）：**0** 处，涉及 **0** 个文件
-- 警告（W）：**1008** 处，涉及 **681** 个文件
+- 警告（W）：**1007** 处，涉及 **681** 个文件
 
 | 代码 | 含义 | 命中文件数 |
 |---|---|---|
-| W001 | 有 front-matter 无 H1 | 1 |
 | W003 | 无参考文献章节 | 328 |
 | W004 | 无版本历史 | 679 |
 
@@ -185,7 +184,6 @@
 | `papers/apjl_2026_m87_shadow/main.md` | W004 | 无版本历史表 |
 | `papers/apjl_2026_m87_shadow/supplementary.md` | W003 | 无参考文献章节 |
 | `papers/apjl_2026_m87_shadow/supplementary.md` | W004 | 无版本历史表 |
-| `papers/arxiv_submission/arxiv_2607.12345.md` | W001 | front-matter 有 title 但正文无 H1 标题 |
 | `papers/arxiv_submission/arxiv_2607.12345.md` | W003 | 无参考文献章节 |
 | `papers/arxiv_submission/arxiv_2607.12345.md` | W004 | 无版本历史表 |
 | `papers/arxiv_submission/supplementary.md` | W003 | 无参考文献章节 |
@@ -224,8 +222,9 @@
 | `papers/millennium_papers/P_vs_NP_学术论文_最终版.md` | W004 | 无版本历史表 |
 | `papers/millennium_papers/庞加莱猜想_学术论文_最终版.md` | W004 | 无版本历史表 |
 | `papers/millennium_papers/杨-米尔斯_学术论文_最终版.md` | W004 | 无版本历史表 |
+| `papers/millennium_papers/纳维-斯托克斯_学术论文_最终版.md` | W004 | 无版本历史表 |
 
-*（其余 808 条从略）*
+*（其余 807 条从略）*
 
 ---
 

@@ -55,3 +55,7 @@ comments: |
   (entanglement duality), Nature Medicine (brain biomarkers), and PRD
   (SYK-cMERA isomorphism). All share the DOI 10.5281/zenodo.24777434.
 ---
+
+# Topological Qubit Architectures via Automated Majorana Algebra Discovery
+
+> **说明**：本文件为 arXiv 投稿元数据记录（占位）；完整正文见 [`papers/prx_2026_topological_qubit/main.md`](../prx_2026_topological_qubit/main.md)。

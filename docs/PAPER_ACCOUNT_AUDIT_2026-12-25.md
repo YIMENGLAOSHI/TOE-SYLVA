@@ -64,7 +64,7 @@
 
 ## 三、TOE-SYLVA 主论文专项（同轮）
 
-- 提交 `c3dca12eb`：主论文中/英文 v2.1，新增 8 个主题 × 2 语言共 16 张 220 dpi 插图（含 4 张三维图）、图表目录、图注、版本历史与数据可用性；重建 docx/pdf（A4）。
+- 提交 `c3dca12eb` 与后续 v2.2 更新：主论文中/英文 v2.2，新增 12 个主题 × 2 语言共 24 张 220 dpi 插图（含 8 张三维图：层级堆叠、Flamm 抛物面虫洞、Berry 曲率、体素 Young 图、三维环面谱曲线、AdS$_3$/CFT$_2$ 纠缠楔、全息张量网络、SYZ 纤维化、复本虫洞等）；新增附录 C「几何与全息三维图解」、图表目录、封面与目录、图注、版本历史与数据可用性；重建 docx/pdf（A4）。
 - 新增 `docs/PAPER_STANDARDS.md`、`papers/PAPER_CATALOG.md`、`papers/PAPER_LINT_REPORT.md`、`scripts/paper_lint.py` 等规范资产。
 
 ## 四、未改动仓库

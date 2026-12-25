@@ -12,6 +12,10 @@ generate_toe_figures.py — 生成 TOE-SYLVA 主论文配图（中英文双语�
   fig6_spectral_curve_{cn,en}.png   拓扑递归谱曲线的环面三维模型
   fig7_validation_{cn,en}.png       实证检验汇总（M87* 阴影 / 吻合度）
   fig8_roadmap_{cn,en}.png          可检验预言时间线
+  fig9_entanglement_wedge_{cn,en}.png   AdS3/CFT2 纠缠楔与 RT 曲面（三维嵌入）
+  fig10_tensor_network_{cn,en}.png      全息张量网络 / 量子纠错码（三维分层）
+  fig11_syz_fibration_{cn,en}.png       SYZ 猜想 T^3 纤维化与镜像对称（三维）
+  fig12_replica_wormhole_{cn,en}.png    复本虫洞连接两个边界复本（三维嵌入）
 
 所有数值均来自论文正文（式 2.3/2.4、5.5、6.7、8.1、9.2），未引入新数据；
 示意图在图注中明确标注。运行：python3 scripts/generate_toe_figures.py
@@ -452,10 +456,252 @@ def fig8(lang):
     save(fig, f"fig8_roadmap_{lang}.png")
 
 
+
+
+# ----------------------------------------------------------------------------
+# Fig 9 — AdS3 纠缠楔与 RT 极小曲面（三维嵌入示意）
+# ----------------------------------------------------------------------------
+def fig9(lang):
+    setup(lang)
+    fig = plt.figure(figsize=(10.5, 6.4))
+    ax = fig.add_subplot(111, projection="3d")
+    ax.set_box_aspect((1, 1, 0.9))
+    ax.view_init(elev=30, azim=-58)
+
+    # 边界圆柱（全息对偶的边界时空）
+    th = np.linspace(0, 2 * np.pi, 120)
+    zz = np.linspace(-0.72, 0.72, 24)
+    TH, ZZ = np.meshgrid(th, zz)
+    ax.plot_surface(np.cos(TH), np.sin(TH), ZZ, color="#93C5FD", alpha=0.13,
+                    linewidth=0, antialiased=True, shade=False)
+    for z0 in (-0.72, 0.72):
+        ax.plot(np.cos(th), np.sin(th), z0, color=C["navy"], lw=1.4, alpha=0.85)
+    for a in np.linspace(0, 2 * np.pi, 12, endpoint=False):
+        ax.plot([np.cos(a)] * 2, [np.sin(a)] * 2, [-0.72, 0.72], color=C["navy"], lw=0.5, alpha=0.25)
+
+    # t=0 切片圆盘
+    rr = np.linspace(0, 1, 40)
+    RR, TT = np.meshgrid(rr, th)
+    ax.plot_surface(RR * np.cos(TT), RR * np.sin(TT), np.zeros_like(RR),
+                    color="#E0F2FE", alpha=0.18, linewidth=0, shade=False)
+    ax.plot(np.cos(th), np.sin(th), 0, color=C["navy"], lw=2.0)
+
+    # 边界区间 A 与 RT 极小曲面（Poincaré 圆盘中的测地线）
+    alpha = np.deg2rad(70)
+    ta = np.linspace(-alpha, alpha, 80)
+    ax.plot(np.cos(ta), np.sin(ta), np.zeros_like(ta), color=C["red"], lw=5.0, solid_capstyle="round")
+
+    def r_geo(theta):
+        c, ca = np.cos(theta), np.cos(alpha)
+        return (c - np.sqrt(np.maximum(c * c - ca * ca, 0.0))) / ca
+
+    tg = np.linspace(-alpha, alpha, 120)
+    rg = r_geo(tg)
+    ax.plot(rg * np.cos(tg), rg * np.sin(tg), np.zeros_like(tg), color=C["orange"], lw=3.2)
+
+    # 纠缠楔：边界弧与 RT 面之间的区域
+    ss = np.linspace(0, 1, 25)
+    TT2, SS = np.meshgrid(tg, ss)
+    RG = r_geo(TT2)
+    RW = RG + SS * (1.0 - RG)
+    ax.plot_surface(RW * np.cos(TT2), RW * np.sin(TT2), np.zeros_like(RW) + 0.004,
+                    color=C["orange"], alpha=0.42, linewidth=0, shade=False)
+
+    # 端点与楔区标注
+    for sgn in (-1, 1):
+        ax.scatter([np.cos(sgn * alpha)], [np.sin(sgn * alpha)], [0], color=C["red"], s=55, depthshade=False)
+    ax.text(1.22 * np.cos(alpha), 1.22 * np.sin(alpha), 0.10, r"$P_2$", color=C["red"], fontsize=10, zorder=1000)
+    ax.text(1.22 * np.cos(-alpha), 1.22 * np.sin(-alpha), 0.10, r"$P_1$", color=C["red"], fontsize=10, zorder=1000)
+    ax.text(0.24, 0.34, 0.05, T(lang, "纠缠楔", "Entanglement wedge"), color="#9A3412", fontsize=10.0,
+            ha="center", fontweight="bold")
+
+    # 底部图例（二维坐标，避免与三维元素重叠）
+    ax.text2D(0.5, 0.015,
+              T(lang, "红色弧：边界 CFT 区间 $A$　·　橙色线：RT 极小曲面 $\gamma_A$　·　阴影：纠缠楔",
+                "Red arc: boundary interval $A$  ·  Orange curve: RT surface $\gamma_A$  ·  Shaded: entanglement wedge"),
+              transform=ax.transAxes, ha="center", va="bottom", fontsize=9.2, color="#374151")
+
+    ax.set_xlim(-1.3, 1.3); ax.set_ylim(-1.35, 1.35); ax.set_zlim(-0.78, 0.78)
+    ax.set_axis_off()
+    ax.set_title(T(lang, "AdS$_3$/CFT$_2$：边界区间 $A$ 的纠缠楔与 Ryu–Takayanagi 极小曲面（三维嵌入示意）",
+                    "AdS$_3$/CFT$_2$: entanglement wedge of boundary interval $A$ and the Ryu–Takayanagi surface (3D embedding schematic)"),
+                 fontsize=11.2, fontweight="bold", pad=2)
+    save(fig, f"fig9_entanglement_wedge_{lang}.png")
+
+
+# ----------------------------------------------------------------------------
+# Fig 10 — 全息张量网络 / 量子纠错码（三维分层示意）
+# ----------------------------------------------------------------------------
+def fig10(lang):
+    setup(lang)
+    fig = plt.figure(figsize=(10.5, 6.6))
+    ax = fig.add_subplot(111, projection="3d")
+    ax.set_box_aspect((1, 1, 1.0))
+    ax.view_init(elev=22, azim=-55)
+
+    rings = [(18, 1.00, 0.00), (12, 0.74, 0.38), (8, 0.48, 0.76), (4, 0.23, 1.12)]
+    pts = []
+    for n, r, z in rings:
+        ang = np.linspace(0, 2 * np.pi, n, endpoint=False) + (np.pi / n if n % 2 else 0)
+        pts.append([(r * np.cos(a), r * np.sin(a), z, a) for a in ang])
+    apex = (0.0, 0.0, 1.42)
+
+    # 边界腿
+    for x, y, z, a in pts[0]:
+        ax.plot([x, 1.18 * np.cos(a)], [y, 1.18 * np.sin(a)], [0, -0.18], color=C["gray"], lw=0.9, alpha=0.75)
+
+    # 连接相邻层：每个上层节点连接两个最近的下层节点
+    edges = []
+    for i in range(len(pts) - 1):
+        low, high = pts[i], pts[i + 1]
+        for (x2, y2, z2, a2) in high:
+            dist = sorted(low, key=lambda q: abs(np.angle(np.exp(1j * (q[3] - a2)))))
+            for q in dist[:2]:
+                ax.plot([x2, q[0]], [y2, q[1]], [z2, q[2]], color="#94A3B8", lw=1.05, alpha=0.8)
+                edges.append(((x2, y2, z2), (q[0], q[1], q[2])))
+    for x, y, z, a in pts[-1]:
+        ax.plot([x, apex[0]], [y, apex[1]], [z, apex[2]], color="#94A3B8", lw=1.3, alpha=0.85)
+
+    # 节点
+    for i, ring in enumerate(pts):
+        xs, ys, zs = zip(*[(p[0], p[1], p[2]) for p in ring])
+        col = [C["blue"], C["teal"], C["purple"], C["orange"]][i]
+        ax.scatter(xs, ys, zs, s=46 - i * 5, color=col, edgecolor="white", linewidth=0.6, depthshade=False)
+    ax.scatter([apex[0]], [apex[1]], [apex[2]], s=95, color=C["red"], edgecolor="white", linewidth=0.8, depthshade=False)
+    ax.text(apex[0], apex[1], apex[2] + 0.12, T(lang, "逻辑信息", "Logical info"), color=C["red"],
+            fontsize=9.6, ha="center", fontweight="bold")
+
+    # 逻辑算符支撑（粗红线）
+    chain = [pts[0][0], pts[1][0], pts[2][0], pts[3][0], apex]
+    ax.plot([p[0] for p in chain], [p[1] for p in chain], [p[2] for p in chain],
+            color=C["red"], lw=3.4, alpha=0.95)
+
+    ax.text(1.12, 0.0, -0.32, T(lang, "边界：物理比特", "Boundary: physical qubits"),
+            color=C["navy"], fontsize=9.4, ha="center")
+    ax.text(0.62, 0.58, 0.72, T(lang, "体：张量节点", "Bulk: tensor nodes"), color="#4C1D95", fontsize=9.4)
+    ax.text2D(0.02, 0.92, T(lang, "粗红线：逻辑算符支撑", "Thick red line: logical operator support"),
+              transform=ax.transAxes, ha="left", va="top", fontsize=9.4, color=C["red"])
+
+    ax.set_xlim(-1.3, 1.3); ax.set_ylim(-1.3, 1.3); ax.set_zlim(-0.35, 1.65)
+    ax.set_axis_off()
+    ax.set_title(T(lang, "全息量子纠错码：边界物理比特与体张量网络（三维分层示意）",
+                    "Holographic quantum error-correcting code: boundary qubits and bulk tensor network (3D layered schematic)"),
+                 fontsize=11.2, fontweight="bold", pad=4)
+    save(fig, f"fig10_tensor_network_{lang}.png")
+
+
+# ----------------------------------------------------------------------------
+# Fig 11 — SYZ 猜想：T^3 纤维化与镜像对称（三维示意）
+# ----------------------------------------------------------------------------
+def torus(center, R=0.27, r=0.105, nu=40, nv=24):
+    u = np.linspace(0, 2 * np.pi, nu)
+    v = np.linspace(0, 2 * np.pi, nv)
+    U, V = np.meshgrid(u, v)
+    X = (R + r * np.cos(V)) * np.cos(U) + center[0]
+    Y = (R + r * np.cos(V)) * np.sin(U) + center[1]
+    Z = r * np.sin(V) + center[2]
+    return X, Y, Z, u, v
+
+
+def fig11(lang):
+    setup(lang)
+    fig = plt.figure(figsize=(10.8, 6.6))
+    ax = fig.add_subplot(111, projection="3d")
+    ax.set_box_aspect((1.15, 1, 0.85))
+    ax.view_init(elev=24, azim=-62)
+
+    verts = [(0.0, 0.0, 0.0), (2.3, 0.0, 0.0), (1.15, 1.95, 0.0)]
+    # 基空间三角形
+    tri = np.array(verts + [verts[0]])
+    ax.plot(tri[:, 0], tri[:, 1], tri[:, 2], color=C["navy"], lw=2.2)
+    ax.plot_trisurf([v[0] for v in verts], [v[1] for v in verts], [v[2] for v in verts],
+                    color="#FDE68A", alpha=0.35, linewidth=0)
+    for (x, y, z) in verts:
+        ax.scatter([x], [y], [z], s=22, color=C["navy"], depthshade=False)
+    ax.text(1.15, 0.62, 0.02, T(lang, "基空间 $B$", "Base $B$"), color=C["navy"], fontsize=10.4,
+            ha="center", fontweight="bold")
+
+    cols = [C["blue"], C["teal"], C["purple"]]
+    for i, (vx, vy, _) in enumerate(verts):
+        ctr = (vx, vy, 0.72)
+        X, Y, Z, u, v = torus(ctr)
+        ax.plot_surface(X, Y, Z, color=cols[i], alpha=0.32, linewidth=0, shade=True, antialiased=True)
+        R, r = 0.27, 0.105
+        # 三个独立的 S^1 循环（示意 T^3 的三个周期）
+        ax.plot((R + r) * np.cos(u) + ctr[0], (R + r) * np.sin(u) + ctr[1], np.full_like(u, ctr[2]), color=cols[i], lw=2.1)
+        ax.plot(np.full_like(v, ctr[0] + R), r * np.sin(v) + ctr[1], r * np.cos(v) + ctr[2], color=cols[i], lw=1.7)
+        ax.plot(np.full_like(v, ctr[0] - R), r * np.sin(v) + ctr[1], r * np.cos(v) + ctr[2], color=cols[i], lw=1.7)
+        ax.plot([vx, vx], [vy, vy], [0.03, ctr[2] - 0.16], color=C["gray"], lw=0.9, ls="--", alpha=0.8)
+
+    ax.text(0.0, 0.28, 1.02, T(lang, "纤维 $T^3$", "Fiber $T^3$"), color="#4C1D95", fontsize=9.8)
+    ax.text2D(0.5, 0.015,
+              T(lang, "镜像对称：$X \\to B \\leftarrow \\tilde{X}$　·　$T^3$ 纤维与对偶纤维 $\\tilde{T}^3$ 上的 T 对偶",
+                "Mirror symmetry: $X \\to B \\leftarrow \\tilde{X}$  ·  T-duality on the $T^3$ fiber and dual fiber $\\tilde{T}^3$"),
+              transform=ax.transAxes, ha="center", va="bottom", fontsize=9.2, color="#374151")
+    ax.set_xlim(-0.5, 2.8); ax.set_ylim(-0.35, 2.35); ax.set_zlim(-0.05, 1.3)
+    ax.set_axis_off()
+    ax.set_title(T(lang, "SYZ 猜想：Lagrangian $T^3$ 纤维化与镜像对称（三维示意）",
+                    "SYZ conjecture: Lagrangian $T^3$ fibration and mirror symmetry (3D schematic)"),
+                 fontsize=11.2, fontweight="bold", pad=4)
+    save(fig, f"fig11_syz_fibration_{lang}.png")
+
+
+# ----------------------------------------------------------------------------
+# Fig 12 — 复本虫洞：连接两个边界复本的三维嵌入
+# ----------------------------------------------------------------------------
+def fig12(lang):
+    setup(lang)
+    fig = plt.figure(figsize=(10.2, 6.6))
+    ax = fig.add_subplot(111, projection="3d")
+    ax.set_box_aspect((1, 1, 0.95))
+    ax.view_init(elev=20, azim=-58)
+
+    h, a, r0, rmax = 0.48, 0.36, 0.36 * np.cosh(0.48 / 0.36), 1.95
+    th = np.linspace(0, 2 * np.pi, 120)
+
+    # 上下两张复本薄片（环形区域）
+    rr = np.linspace(r0, rmax, 30)
+    RR, TT = np.meshgrid(rr, th)
+    ax.plot_surface(RR * np.cos(TT), RR * np.sin(TT), np.full_like(RR, h),
+                    color=C["blue"], alpha=0.28, linewidth=0, shade=False)
+    ax.plot_surface(RR * np.cos(TT), RR * np.sin(TT), np.full_like(RR, -h),
+                    color=C["red"], alpha=0.28, linewidth=0, shade=False)
+    ax.plot(rmax * np.cos(th), rmax * np.sin(th), np.full_like(th, h), color=C["blue"], lw=2.2)
+    ax.plot(rmax * np.cos(th), rmax * np.sin(th), np.full_like(th, -h), color=C["red"], lw=2.2)
+
+    # 虫洞喉部：悬链面 r(z) = a cosh(z/a)
+    zz = np.linspace(-h, h, 60)
+    rz = a * np.cosh(zz / a)
+    ZZ, TT = np.meshgrid(zz, th)
+    RZ = a * np.cosh(ZZ / a)
+    ax.plot_surface(RZ * np.cos(TT), RZ * np.sin(TT), ZZ, color="#F59E0B", alpha=0.55,
+                    linewidth=0, shade=True, antialiased=True)
+    # 喉部最窄处的圆
+    ax.plot(a * np.cos(th), a * np.sin(th), np.zeros_like(th), color=C["orange"], lw=2.4)
+    # 上下喉口圆
+    ax.plot(r0 * np.cos(th), r0 * np.sin(th), np.full_like(th, h), color=C["orange"], lw=1.6)
+    ax.plot(r0 * np.cos(th), r0 * np.sin(th), np.full_like(th, -h), color=C["orange"], lw=1.6)
+
+    ax.text2D(0.02, 0.93, T(lang, "蓝色薄片：复本 1 的边界（上）", "Blue sheet: boundary of replica 1 (top)"),
+              transform=ax.transAxes, ha="left", va="top", fontsize=9.3, color=C["blue"])
+    ax.text2D(0.02, 0.07, T(lang, "红色薄片：复本 2 的边界（下）", "Red sheet: boundary of replica 2 (bottom)"),
+              transform=ax.transAxes, ha="left", va="bottom", fontsize=9.3, color=C["red"])
+    ax.text2D(0.02, 0.50, T(lang, "橙色曲面：虫洞喉部（悬链面）", "Orange surface: wormhole throat (catenoid)"),
+              transform=ax.transAxes, ha="left", va="center", fontsize=9.3, color="#92400E")
+
+    ax.set_xlim(-1.9, 1.9); ax.set_ylim(-2.0, 2.0); ax.set_zlim(-0.75, 0.75)
+    ax.set_axis_off()
+    ax.set_title(T(lang, "复本虫洞：连接两个边界复本的非微扰几何（三维嵌入示意）",
+                    "Replica wormhole: non-perturbative geometry connecting two boundary replicas (3D embedding schematic)"),
+                 fontsize=11.2, fontweight="bold", pad=4)
+    save(fig, f"fig12_replica_wormhole_{lang}.png")
+
+
 def main():
     for lang in ("cn", "en"):
         fig1(lang); fig2(lang); fig3(lang); fig4(lang)
         fig5(lang); fig6(lang); fig7(lang); fig8(lang)
+        fig9(lang); fig10(lang); fig11(lang); fig12(lang)
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@ author:
     affiliation: "清华大学物理系"
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
-version: "v2.1 — 配图与规范化版（2026-12-25）"
+version: "v2.2 — 三维图解增补版（2026-12-25）"
 status: CANONICAL
 license: "CC BY 4.0"
 doi: "10.5281/zenodo.24777434"
@@ -63,6 +63,10 @@ language: "zh-CN"
 | 图 6 | 拓扑递归谱曲线的环面模型 | §6.10 | 三维参数曲面 |
 | 图 7 | 实证检验汇总（M87* 与吻合度） | §8.5 | 柱状图 |
 | 图 8 | 可检验预言与检验时间尺度 | §9.2 | 时间线图 |
+| 图 9 | AdS$_3$/CFT$_2$ 纠缠楔与 RT 极小曲面 | 附录 C | 三维嵌入示意图 |
+| 图 10 | 全息量子纠错码的张量网络 | 附录 C | 三维分层示意图 |
+| 图 11 | SYZ 猜想：$T^3$ 纤维化与镜像对称 | 附录 C | 三维示意图 |
+| 图 12 | 复本虫洞连接两个边界复本 | 附录 C | 三维嵌入示意图 |
 
 > 全部配图由 `scripts/generate_toe_figures.py` 生成，源文件位于 `papers/figures/toe/`，可一键复现。
 
@@ -162,7 +166,7 @@ $$A = 4G_N \sum_j \left( N_j^+ \log \frac{A}{\epsilon^2} + N_j^- \log \frac{A}{\
 
 完整的量子引力计算使用**复本技巧**：
 $$S_R = -\mathrm{Tr}(\rho_R \log \rho_R) = -\partial_n \mathrm{Tr}(\rho_R^n) \Big|_{n=1} \tag{2.7}$$
-主导鞍点是一个连接 $n$ 个复本的**虫洞**（复本虫洞），非微扰地复现了 Page 曲线。
+主导鞍点是一个连接 $n$ 个复本的**虫洞**（复本虫洞），非微扰地复现了 Page 曲线。复本虫洞的三维嵌入示意见附录 C 图 12。
 
 ---
 
@@ -202,6 +206,8 @@ $$\begin{array}{c|c}
 \text{Schwarzschild 黑洞} & \text{热等离子体} \\
 \text{引力子} & \text{应力张量 } T_{\mu\nu}
 \end{array} \tag{3.5}$$
+
+边界区间 $A$ 的纠缠楔与 RT 极小曲面的三维示意见附录 C 图 9。
 
 ### 3.4 SYK 模型与 AdS$_2$/CFT$_1$
 
@@ -265,7 +271,7 @@ $$p_L \sim \left(\frac{p}{p_{\mathrm{th}}}\right)^{d/2} \tag{4.10}$$
 
 **纠缠楔重构定理**（Almheiri-Dong-Harlow）指出：
 $$\text{楔}(R) \text{ 中的体算符} \subset R \text{ 的边界代数} \tag{4.11}$$
-这正是**量子纠错**：体是**逻辑**信息，边界是**物理**编码。Ryu-Takayanagi 公式即**完美张量**条件。
+这正是**量子纠错**：体是**逻辑**信息，边界是**物理**编码。Ryu-Takayanagi 公式即**完美张量**条件。全息张量网络的三维分层示意见附录 C 图 10。
 
 ![图 4 Haldane 模型 Berry 曲率与 Kitaev 链](figures/toe/fig4_topology_cn.png)
 
@@ -339,7 +345,7 @@ $$m_q(\Gamma) = \prod_v [m_v]_q, \quad [m]_q = \frac{q^{m/2} - q^{-m/2}}{q^{1/2}
 
 Strominger-Yau-Zaslow 猜想：镜像对称是沿 Lagrangian 环面纤维化的 **T 对偶**：
 $$X \xrightarrow{\pi} B \xleftarrow{\check{\pi}} \check{X}, \quad \pi^{-1}(b) \cong T^d \cong \check{\pi}^{-1}(b) \tag{5.13}$$
-这是 **ER=EPR** 的几何实现：环面纤维化即虫洞喉部，T 对偶即纠缠。
+这是 **ER=EPR** 的几何实现：环面纤维化即虫洞喉部，T 对偶即纠缠。$T^3$ 纤维化的三维示意见附录 C 图 11。
 
 ---
 
@@ -595,6 +601,7 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 | v1.5 | 2026-03-20 | 新增实证验证数据（第八章）、ER=EPR 硬件结果 |
 | v2.0 | 2026-07-30 | 计数几何增强版：扩展第五、第六章，新增 GW/DT/GV/热带几何、主方程、拓扑递归及配套论文交叉引用 |
 | v2.1 | 2026-12-25 | 配图与规范化版：新增 8 幅配图（含 4 幅三维立体图）与图表目录；补齐 front-matter 状态/许可字段；生成 Word 与 PDF 导出版 |
+| v2.2 | 2026-12-25 | 三维图解增补版：新增附录 C 与 4 幅三维立体图（图 9–12，中英双语共 8 张新图）；插图总数增至每语言 12 幅（含 8 幅三维图）；重建 Word/PDF 导出版 |
 
 ---
 
@@ -730,6 +737,26 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 - **Tautological 类**：由泛曲线构造在 $\overline{\mathcal{M}}$ 上建立的特征类。
 - **拓扑弦**：扭曲的超对称 sigma 模型；计算 GW 不变量。
 - **虚类**：带障碍理论的模空间的基元类。
+
+## 附录 C：几何与全息三维图解
+
+本附录汇集正文相关章节的四幅三维几何示意图，用于直观呈现纠缠楔、全息张量网络、SYZ 纤维化与复本虫洞的空间结构。各图均为几何示意，不引入新的数值或定理声明；对应公式与文献见正文相应章节。
+
+![图 9 AdS3/CFT2 纠缠楔与 RT 极小曲面](figures/toe/fig9_entanglement_wedge_cn.png)
+
+**图 9**　AdS$_3$/CFT$_2$ 全息对偶：边界 CFT 上的区间 $A$（红色弧）、Ryu–Takayanagi 极小曲面 $\gamma_A$（橙色曲线）与纠缠楔（阴影）。全局 AdS$_3$ 以圆柱嵌入表示，$t=0$ 切片为 Poincaré 圆盘；本图为几何示意（对应 §3.3 与式 3.4–3.5）。
+
+![图 10 全息量子纠错码的张量网络](figures/toe/fig10_tensor_network_cn.png)
+
+**图 10**　全息量子纠错码：边界物理比特（蓝色环）经分层张量节点逐级粗粒化至体逻辑信息（红色顶点）；粗红线标出一条逻辑算符的支撑。对应 §4.6 的纠缠楔重构与 HaPPY 码思想；本图为分层示意。
+
+![图 11 SYZ 猜想：T3 纤维化与镜像对称](figures/toe/fig11_syz_fibration_cn.png)
+
+**图 11**　SYZ 猜想：基空间 $B$ 上的 Lagrangian $T^3$ 纤维化（三个顶点各示一个 $T^3$ 纤维，彩色环标出三个独立周期）。镜像流形 $\check{X}$ 在同一基空间上以对偶纤维 $\check{T}^3$ 作 T 对偶（式 5.13）；本图为示意。
+
+![图 12 复本虫洞连接两个边界复本](figures/toe/fig12_replica_wormhole_cn.png)
+
+**图 12**　复本虫洞：两张边界薄片（复本 1、复本 2）由悬链面喉部 $r(z)=a\cosh(z/a)$ 连接，对应 §2.5 中复现 Page 曲线的非微扰鞍点；本图为三维嵌入示意。
 
 ---
 

@@ -128,7 +128,7 @@ license: "CC BY 4.0"
 
 | 格式 | 要求 |
 |---|---|
-| `.docx` | 由 Markdown 经 `pandoc` 导出；`docx` 核心属性 `title` / `author` / `subject` / `keywords` 必须填写；标题层级使用 Word 内置 Heading 1–3 样式；图片嵌入而非外链。 |
+| `.docx` | 由 Markdown 经 `pandoc` 导出；`docx` 核心属性 `title` / `author` / `subject` / `keywords` 必须填写；标题层级使用 Word 内置 Heading 1–3 样式；图片嵌入而非外链；正式论文须含封面与目录（目录域打开时更新）。 |
 | `.pdf` | 由同一 Markdown 经 `xelatex`（`ctex`）或 LibreOffice 导出；PDF 元数据 `Title` / `Author` / `Subject` 必填；中文字体嵌入（Noto Serif/Sans CJK SC）。 |
 | 一致性 | 同一论文的 md / docx / pdf 三版正文、图号、表号、公式编号必须一致；导出后以 `paper_lint.py` 复核。 |
 
