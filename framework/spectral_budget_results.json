@@ -130,7 +130,7 @@
           },
           {
             "pair": "P8⊔C8",
-            "lambda2_union": -0.0,
+            "lambda2_union": 0.0,
             "zero_multiplicity": 2,
             "expected_zero_multiplicity": 2,
             "spec_is_multiset_union": true,
@@ -138,7 +138,7 @@
           },
           {
             "pair": "K3⊔K33",
-            "lambda2_union": -0.0,
+            "lambda2_union": 0.0,
             "zero_multiplicity": 2,
             "expected_zero_multiplicity": 2,
             "spec_is_multiset_union": true,
@@ -407,7 +407,7 @@
       }
     ]
   },
-  "core_sha256": "0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482",
+  "core_sha256": "818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3",
   "generated_at": "1970-01-01T00:00:00Z",
   "command": "python framework/spectral_budget_probe.py --generated-at 1970-01-01T00:00:00Z",
   "cwd": ".",

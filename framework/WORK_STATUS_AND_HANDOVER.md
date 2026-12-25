@@ -42,8 +42,8 @@
 | `local_proto_04_probe.py` | 9/9 · 5/5 | `8ff3ea268c99e4bbc71957498974a8bfdfb7ab8785536864283327f9cebebc3e` |
 | `atg_axiom_check.py` | 12/12 · 4/4 | `c6615bef5c44cad2340a02106a3fb74627de6b38f3988036443236a4a91fdc86` |
 | `two_error_composition_probe.py` | 18/18 · 5/5 | `28a5d152f783e780bdb23b7c881a088d542004bbf866f1be6309ff8852d6c20d` |
-| `spectral_budget_probe.py` | 16/16 · 5/5 | `0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482` |
-| `external_receipt_probe.py` | 14/14 · 5/5 | `7a49913c629230b4526070fbeb505e222f7cafd9b3ec850837f325086d9e9adb` |
+| `spectral_budget_probe.py` | 16/16 · 5/5 | `818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3` |
+| `external_receipt_probe.py` | 14/14 · 5/5 | `31479a3c4c03ed92b91475b49b17e53488c9e7173435e73f18c46995fca7284e` |
 | `cut_pricing_probe.py` | 14/14 · 5/5 | `e474e698a87edc5e30048f7e00950c44e935fc91bcabf4e68d275c63e9cffe4d` |
 | `adelic_height_probe.py` | 22/22 · 5/5 | `b09ddaaf407893f5209191bb90429d30140a1c6041b61485960ca3d5659519fa` |
 | `valuation_coherence_probe.py` | 20/20 · 5/5 | `53808d3d611d545a8f3847c3b809450954a792cf72492e2c3e8996c24a777924` |

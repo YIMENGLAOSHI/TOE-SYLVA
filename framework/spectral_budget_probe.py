@@ -282,7 +282,7 @@ def probe_p2_direct_sum_law() -> dict:
         zero_mult = sum(1 for x in ev if x < TOL)
         cases.append({
             "pair": f"{a}⊔{b}",
-            "lambda2_union": round(float(ev[1]), 8),
+            "lambda2_union": round(float(ev[1]), 8) + 0.0,
             "zero_multiplicity": zero_mult,
             "expected_zero_multiplicity": 2,
             "spec_is_multiset_union": spec_union_ok,

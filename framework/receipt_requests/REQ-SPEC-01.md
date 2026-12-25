@@ -10,7 +10,7 @@ clause_doc: INTERFACE_DECONSTRUCTION_CHECKLIST.md
 clause_marker: SPECTRAL-BUDGET-ADMISSIBILITY
 gate_script: spectral_budget_probe.py
 receipt_file: spectral_budget_results.json
-core_sha256: 0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482
+core_sha256: 818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3
 checklist_anchor: 同一不变量的优劣排序在平衡分位与 kmeans 码本下一致
 ```
 
@@ -26,7 +26,7 @@ checklist_anchor: 同一不变量的优劣排序在平衡分位与 kmeans 码本
 
 ## 3. 机器复核入口
 
-`python framework/spectral_budget_probe.py --verify-receipt framework/spectral_budget_results.json`（5/5 探针、16/16 自测；`core_sha256 = 0346cd53…7482d`）。
+`python framework/spectral_budget_probe.py --verify-receipt framework/spectral_budget_results.json`（5/5 探针、16/16 自测；`core_sha256 = 818aeb2a…b6d3d`）。
 
 ## 4. 请求审阅方确认
 

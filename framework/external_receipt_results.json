@@ -63,7 +63,7 @@
         "clause_marker": "SPECTRAL-BUDGET-ADMISSIBILITY",
         "gate_script": "spectral_budget_probe.py",
         "receipt_file": "spectral_budget_results.json",
-        "core_sha256": "0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482",
+        "core_sha256": "818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3",
         "checklist_anchor": "同一不变量的优劣排序在平衡分位与 kmeans 码本下一致"
       },
       {
@@ -142,8 +142,8 @@
         "recomputed": "8ff3ea268c99e4bbc71957498974a8bfdfb7ab8785536864283327f9cebebc3e"
       },
       "spectral_budget_results.json": {
-        "declared": "0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482",
-        "recomputed": "0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482"
+        "declared": "818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3",
+        "recomputed": "818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3"
       },
       "generalized_two_error_results.json": {
         "declared": "7c6749f1a3ef9043971e87d30b838bc5a9e25006df907f10cb29d8804bde9b3a",
@@ -174,5 +174,5 @@
     ],
     "status": "PENDING_EXTERNAL_RECEIPT"
   },
-  "core_sha256": "7a49913c629230b4526070fbeb505e222f7cafd9b3ec850837f325086d9e9adb"
+  "core_sha256": "31479a3c4c03ed92b91475b49b17e53488c9e7173435e73f18c46995fca7284e"
 }
