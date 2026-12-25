@@ -114,6 +114,7 @@
 | TOE 配图 | [`figures/toe/`](figures/toe/) · `scripts/generate_toe_figures.py` | 8 个主题 × 中英双语共 16 张 220 dpi 图，含 4 张三维图（层级堆叠、Flamm 抛物面虫洞、体素 Young 图、三维环面谱曲线） |
 | TOE 导出件 | [`TOE-SYLVA_Master_Academic_CN.md`](TOE-SYLVA_Master_Academic_CN.md) · [`.docx`](TOE-SYLVA_Master_Academic_CN.docx) · [`.pdf`](TOE-SYLVA_Master_Academic_CN.pdf)（中文）<br>[`TOE-SYLVA_Master_Academic.md`](TOE-SYLVA_Master_Academic.md) · [`.docx`](TOE-SYLVA_Master_Academic.docx) · [`.pdf`](TOE-SYLVA_Master_Academic.pdf)（英文） | 主论文 v2.1「配图与规范化版」：新增图表目录、8 幅插图、版本历史与数据可用性条目；Word 用 OMML 原生公式，PDF 用 xelatex + Noto CJK |
 | 导出脚本与模板 | `scripts/build_toe_paper_exports.py` · [`docs/templates/toe-paper-reference.docx`](../docs/templates/toe-paper-reference.docx) | 从 Markdown 一键重建 docx / pdf（A4、2.5 cm 边距、宋体/黑体、图注样式、页脚页码） |
+| 全账号治理 | [`docs/PAPER_ACCOUNT_AUDIT_2026-12-25.md`](../docs/PAPER_ACCOUNT_AUDIT_2026-12-25.md) · `scripts/account_paper_govern.py` | 对 YIMENGLAOSHI 账号 135 个仓库做论文规范化与审计：40 个仓库更新并推送，14 个归档仓库按需临时解档后恢复 |
 
 > 说明：`paper_lint.py` 的检查范围排除了 `sylva_papers/backup/`（冻结备份）、`academic/extracted/`（抽取中间产物）、`verify_scripts/` 与 `07-形式化代码/`（以 .md 存放的 Lean 源码）以及 `*_secNN.md`（长综述的章节片段，无独立标题）。
 

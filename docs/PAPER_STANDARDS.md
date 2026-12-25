@@ -2,7 +2,7 @@
 
 > 生效日期：2026-12-25
 > 适用范围：本仓库 `papers/`、`sylva_papers/`、`academic/`、`releases/doc/`、`framework/paper/` 及 arXiv 投稿目录下的全部 `.md` / `.docx` / `.pdf` / `.tex` 论文类文件。
-> 配套工具：`scripts/paper_inventory.py`（编目与体检）、`scripts/paper_lint.py`（规范检查）、`scripts/normalize_frontmatter.py`（front-matter 规范化）、`scripts/fix_table_pipes.py`（表格管道符修复）、`scripts/repair_docx_zip.py`（Word 压缩包修复）。
+> 配套工具：`scripts/paper_inventory.py`（编目与体检）、`scripts/paper_lint.py`（规范检查）、`scripts/normalize_frontmatter.py`（front-matter 规范化）、`scripts/fix_table_pipes.py`（表格管道符修复）、`scripts/repair_docx_zip.py`（Word 压缩包修复）、`scripts/account_paper_govern.py`（跨仓库论文治理与审计，见 `docs/PAPER_ACCOUNT_AUDIT_2026-12-25.md`）。
 > 上位规则：`AGENTS.md`（公理纪律、禁 sorry、禁假大空陈述、实证交付规则）优先于本规范。
 
 ---
