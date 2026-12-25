@@ -23,14 +23,15 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-# ---- locate repo ----
-REPO = Path(r"C:\Users\qiaoh\WorkBuddy\Claw\repos\_tmp_toe")
+# ---- locate repo (env overrides make the same script run in containers) ----
+REPO = Path(os.environ.get("TOE_REPO_ROOT",
+        r"C:\Users\qiaoh\WorkBuddy\Claw\repos\_tmp_toe"))
 REGISTRY = REPO / "framework" / "axiom_registry.json"
 P0 = REPO / "framework" / "p0_reconciliation_report.md"
 PROOF_JSON = REPO / "framework" / "proof_rate.json"
 DASH = REPO / "framework" / "proof_rate_dashboard.md"
-OUT = Path(__file__).resolve().parent / "out"
-OUT.mkdir(exist_ok=True)
+OUT = Path(os.environ.get("TOE_FIG_OUT", str(Path(__file__).resolve().parent / "out")))
+OUT.mkdir(parents=True, exist_ok=True)
 
 import matplotlib
 matplotlib.use("Agg")
