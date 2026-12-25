@@ -240,7 +240,7 @@ def collect_state() -> dict:
         "handover_has_requests": handover_has_requests,
         "handover_has_count": ("238/238" in handover) and ("214/214" in handover)
         and ("十五套探测器" in handover),
-        "checklist_p0_line_ok": ("八条一页收讫请求" in checklist) and ("c2df413c" in checklist),
+        "checklist_p0_line_ok": ("八条一页收讫请求" in checklist) and ("7a49913c" in checklist),
         "ci_present": ci_present,
         "ci_jobs": len(jobs),
         "ci_covered": ci_covered,

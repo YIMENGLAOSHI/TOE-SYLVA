@@ -33,6 +33,10 @@ PROTOCOL_VERSION = "D-2.9"
 AUDIT_VERSION = "2026-12-24.1"
 RECEIPT_SCHEMA = "toe-spectral-budget/core/1"
 TOL = 1e-8
+# 回执里报告的谱值取 12 位小数：不同平台的 LAPACK 特征值末位可差 1e-15，
+# 若原样写入产物，同一份代码在 Windows/Linux 上会算出不同的 core_sha256。
+# 判定仍用原始值 + TOL，此处只规范「报告出来的数」。
+DECIMALS = 12
 BOUNDARY = (
     "纯数学接口的有限尺度可计算检验；替身语义已显式声明（STRUCTURAL_ANALOGY），"
     "不认领 ATG 结论、不作物理主张、不构成 RESIDUE-SPEC-01 的外部升档证据。"
@@ -244,8 +248,8 @@ def probe_p1_calibration_homogeneity() -> dict:
             cases.append({
                 "graph": name,
                 "c": c,
-                "c_times_base": c * base,
-                "scaled": scaled,
+                "c_times_base": round(c * base, DECIMALS),
+                "scaled": round(scaled, DECIMALS),
                 "homogeneous": abs(scaled - c * base) < TOL,
             })
     ok = all(c["homogeneous"] for c in cases)

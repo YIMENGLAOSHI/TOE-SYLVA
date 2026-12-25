@@ -52,15 +52,15 @@
           {
             "graph": "P3",
             "c": 0.5,
-            "c_times_base": 0.4999999999999999,
-            "scaled": 0.4999999999999999,
+            "c_times_base": 0.5,
+            "scaled": 0.5,
             "homogeneous": true
           },
           {
             "graph": "P3",
             "c": 3.0,
-            "c_times_base": 2.999999999999999,
-            "scaled": 2.999999999999999,
+            "c_times_base": 3.0,
+            "scaled": 3.0,
             "homogeneous": true
           },
           {
@@ -74,35 +74,35 @@
             "graph": "C4",
             "c": 3.0,
             "c_times_base": 6.0,
-            "scaled": 5.999999999999999,
+            "scaled": 6.0,
             "homogeneous": true
           },
           {
             "graph": "K33",
             "c": 0.5,
-            "c_times_base": 1.499999999999999,
-            "scaled": 1.499999999999999,
+            "c_times_base": 1.5,
+            "scaled": 1.5,
             "homogeneous": true
           },
           {
             "graph": "K33",
             "c": 3.0,
-            "c_times_base": 8.999999999999993,
-            "scaled": 8.999999999999996,
+            "c_times_base": 9.0,
+            "scaled": 9.0,
             "homogeneous": true
           },
           {
             "graph": "barbell_K4_e_K4",
             "c": 0.5,
-            "c_times_base": 0.17712434446770492,
-            "scaled": 0.17712434446770492,
+            "c_times_base": 0.177124344468,
+            "scaled": 0.177124344468,
             "homogeneous": true
           },
           {
             "graph": "barbell_K4_e_K4",
             "c": 3.0,
-            "c_times_base": 1.0627460668062296,
-            "scaled": 1.0627460668062334,
+            "c_times_base": 1.062746066806,
+            "scaled": 1.062746066806,
             "homogeneous": true
           }
         ]
@@ -407,7 +407,7 @@
       }
     ]
   },
-  "core_sha256": "933010a3f4e7d04aa9a5d97f69f135a5b981bd356086d8310baf7ed9db6ea2ed",
+  "core_sha256": "0346cd53890bd48eba44b49209c9dbc94d710eaf108f5d6a75c71843c26c7482",
   "generated_at": "1970-01-01T00:00:00Z",
   "command": "python framework/spectral_budget_probe.py --generated-at 1970-01-01T00:00:00Z",
   "cwd": ".",
