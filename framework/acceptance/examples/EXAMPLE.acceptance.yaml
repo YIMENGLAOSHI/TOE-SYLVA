@@ -1,0 +1,52 @@
+# FA-001 可读镜像。机器记录以同名 .json 为准，本文件由 validate_acceptance.py --sync 生成。
+protocol: FA-001
+theorem: TOE-SYLVA.ExampleGate.discrete_tension_identity
+statement_hash: "sha256:0000...0000"
+artifact_commit: "0000000"
+
+proof_status_ref:
+  artifact: framework/proof_status_derived/status.json
+  measured_at: "2026-12-26"
+  health_class: clean
+  sorry_code: 0
+  axiom_raw: 0
+  tainted: false
+
+checker:
+  name: lean4
+  version: "4.x"
+  command: lake build
+
+soundness_evidence:
+  method: 参照反例集注入已知错误引理，检查 build 是否失败
+  reference_set: framework/acceptance/examples/refset/known_errors.md
+  detected: 12/12 全部检出
+  false_negative_note: 仅覆盖类型错误与未闭合目标，不覆盖语义弱化
+
+independent_checker:
+  impl: lean4 官方内核 + 独立审阅者逐条比对
+  shared_spec_source: spec_ref 中物理定义由人工撰写
+  independence_argument: 生成与复核用不同工具链与不同撰写者
+
+fidelity:
+  reviewer: human-reviewer
+  spec_ref: docs/spec/discrete-tension.md#L1-L40
+  reviewed_at: "2026-12-26"
+  statement_matches_intent: weaker_than_intent
+  weakening_note: 限定离散张量情形，连续情形未覆盖
+
+risk_class: high
+
+trust_anchor:
+  assumption: lean4 内核 type theory 可靠性
+  public_ref: https://lean-lang.org/theorem_proving_in_lean4/
+
+revocation:
+  trigger:
+    - spec_ref 对应物理定义修订
+    - lean-toolchain 大版本升级
+    - proof_status_ref 重新推导后 health_class 非 clean
+  process: 置 status=revoked，通知 downstream
+  downstream: [sylva-vea, sylva-sfra, claim-proof-graph]
+
+status: provisional
