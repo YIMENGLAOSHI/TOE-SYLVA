@@ -94,3 +94,18 @@ python framework/acceptance/gate.py \
 
 `coverage` 现为必填。旧记录不补这一项会直接判 `unaccepted`——这是有意为之：
 本次变更本身就是在纠正"已证明但没人说清证明范围"的状态，对旧记录放宽等于保留那个状态。
+
+## v2 附带：两个校验器的规则统一
+
+改造前 `validate_acceptance.py` 与 `gate.py` 各持一套判断逻辑，v2 的四条新检查只进了前者。
+分叉的结果很明确：**弱的那一个会成为绕过路径**——用 `gate.py` 就绕过了覆盖边界与版本精确性。
+
+现在 `gate.py` 直接 `from validate_acceptance import check`，判决只有一个来源；
+`gate.py` 只保留它独有的能力：`trust_anchor.id` 与 `trust_anchors.json` 注册表交叉校验，以及合并 `status.json` 的证明颜色。
+
+实测两个工具的判决完全一致：
+
+| 输入 | `validate_acceptance.py` | `gate.py` |
+|---|---|---|
+| 更新后示例 | `provisional` exit 1，0 blocker | `provisional` exit 1，0 blocker |
+| 反面样例 | `unaccepted` exit 2，4 blocker | `unaccepted` exit 2，4 blocker |
