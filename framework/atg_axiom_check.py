@@ -520,7 +520,7 @@ def main() -> int:
     }, ensure_ascii=False, indent=2))
     if args.json:
         args.json.parent.mkdir(parents=True, exist_ok=True)
-        args.json.write_text(rendered + "\n", encoding="utf-8")
+        args.json.write_text(rendered + "\n", encoding="utf-8", newline="\n")
     return 0 if (report["core"]["computations"]["ok"] and report["core"]["selftest"]["ok"]) else 1
 
 

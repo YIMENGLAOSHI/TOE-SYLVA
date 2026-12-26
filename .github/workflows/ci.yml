@@ -316,6 +316,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
+      - name: Install numpy
+        run: pip install numpy
       - name: Run 14 known-answer self-tests
         run: python framework/external_receipt_probe.py --selftest
       - name: Verify committed receipt and byte-for-byte determinism

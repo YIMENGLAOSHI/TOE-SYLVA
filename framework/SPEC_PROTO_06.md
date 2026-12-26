@@ -2,7 +2,7 @@
 
 > **编号**：framework 方法论条目（与 `INTERFACE_DECONSTRUCTION_CHECKLIST.md` v2.9 §1.11、`NORM-PROTO-03`、`UNIFIED_MATH_TOOLKIT.md` §4 候选 3 配套）
 > **版本**：v1.0 · **日期**：2026-12-24 · **状态**：ACTIVE（纯数学内部方法论；非物理理论主张）
-> **可复跑工件**：`framework/spectral_budget_probe.py` → `framework/spectral_budget_results.json`（5/5 探针、16/16 自测、确定性 `core_sha256 = 933010a3f4e7d04aa9a5d97f69f135a5b981bd356086d8310baf7ed9db6ea2ed`）
+> **可复跑工件**：`framework/spectral_budget_probe.py` → `framework/spectral_budget_results.json`（5/5 探针、16/16 自测、确定性 `core_sha256 = 818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3`）
 
 ---
 

@@ -488,7 +488,7 @@ def main() -> int:
         print("SELFTEST %d/%d" % (sum(c["passed"] for c in cases), len(cases)))
         return 0 if all(c["passed"] for c in cases) else 1
     generated_at = args.generated_at or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    report = build_report(generated_at, "generalized_two_error_interface.py", str(Path(__file__)))
+    report = build_report(generated_at, "generalized_two_error_interface.py", "/".join(Path(__file__).resolve().parts[-2:]))
     rendered = json.dumps(report, ensure_ascii=False, indent=2)
     print(json.dumps({
         "core_sha256": report["core_sha256"],
@@ -498,7 +498,7 @@ def main() -> int:
     }, ensure_ascii=False, indent=2))
     if args.json:
         args.json.parent.mkdir(parents=True, exist_ok=True)
-        args.json.write_text(rendered + "\n", encoding="utf-8")
+        args.json.write_text(rendered + "\n", encoding="utf-8", newline="\n")
     return 0 if report["ok"] else 1
 
 

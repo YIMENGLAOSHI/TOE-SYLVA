@@ -1,0 +1,10 @@
+# 统一按 LF 落盘。
+#
+# 理由：framework/ 下的 *_results.json 是证据文件（自报 core_sha256，CI 用
+# `diff -u` 比对"重新生成的字节"与"已提交的字节"）。若 Windows 检出把 CRLF 写进
+# 工作树，本机跑同一段检查就变成"CRLF 比 CRLF"，等于什么都没验——看着通过，
+# 实际从未与仓库里的字节对齐。
+#
+# 对应改动：framework/ 里 16 个探针的 `--json` 写盘已显式 newline="\n"。
+# 二进制（png/jpg/pdf/docx 等）由 text=auto 自动识别，不做转换。
+* text=auto eol=lf

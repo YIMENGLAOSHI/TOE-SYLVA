@@ -240,7 +240,7 @@ def collect_state() -> dict:
         "handover_has_requests": handover_has_requests,
         "handover_has_count": ("238/238" in handover) and ("214/214" in handover)
         and ("十五套探测器" in handover),
-        "checklist_p0_line_ok": ("八条一页收讫请求" in checklist) and ("c2df413c" in checklist),
+        "checklist_p0_line_ok": ("八条一页收讫请求" in checklist) and ("31479a3c" in checklist),
         "ci_present": ci_present,
         "ci_jobs": len(jobs),
         "ci_covered": ci_covered,
@@ -452,7 +452,7 @@ def main() -> int:
     command = "python framework/governance_consistency_probe.py --generated-at %s" % generated_at
     report = build_report(generated_at, command, ".")
     if args.json:
-        args.json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        args.json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"summary": report["summary"], "core_sha256": report["core_sha256"]}, ensure_ascii=False))
     return 0 if report["summary"]["all_green"] else 1
 

@@ -271,7 +271,7 @@ def main() -> int:
     command = "python framework/external_receipt_probe.py --generated-at %s" % generated_at
     report = build_report(generated_at, command, ".")
     if args.json:
-        args.json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        args.json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     s = report["summary"]
     print(json.dumps({"summary": report["summary"], "core_sha256": report["core_sha256"]}, ensure_ascii=False))
     return 0 if s["all_green"] else 1

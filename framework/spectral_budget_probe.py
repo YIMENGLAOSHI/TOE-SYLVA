@@ -33,6 +33,10 @@ PROTOCOL_VERSION = "D-2.9"
 AUDIT_VERSION = "2026-12-24.1"
 RECEIPT_SCHEMA = "toe-spectral-budget/core/1"
 TOL = 1e-8
+# 回执里报告的谱值取 12 位小数：不同平台的 LAPACK 特征值末位可差 1e-15，
+# 若原样写入产物，同一份代码在 Windows/Linux 上会算出不同的 core_sha256。
+# 判定仍用原始值 + TOL，此处只规范「报告出来的数」。
+DECIMALS = 12
 BOUNDARY = (
     "纯数学接口的有限尺度可计算检验；替身语义已显式声明（STRUCTURAL_ANALOGY），"
     "不认领 ATG 结论、不作物理主张、不构成 RESIDUE-SPEC-01 的外部升档证据。"
@@ -244,8 +248,8 @@ def probe_p1_calibration_homogeneity() -> dict:
             cases.append({
                 "graph": name,
                 "c": c,
-                "c_times_base": c * base,
-                "scaled": scaled,
+                "c_times_base": round(c * base, DECIMALS),
+                "scaled": round(scaled, DECIMALS),
                 "homogeneous": abs(scaled - c * base) < TOL,
             })
     ok = all(c["homogeneous"] for c in cases)
@@ -278,7 +282,7 @@ def probe_p2_direct_sum_law() -> dict:
         zero_mult = sum(1 for x in ev if x < TOL)
         cases.append({
             "pair": f"{a}⊔{b}",
-            "lambda2_union": round(float(ev[1]), 8),
+            "lambda2_union": round(float(ev[1]), 8) + 0.0,
             "zero_multiplicity": zero_mult,
             "expected_zero_multiplicity": 2,
             "spec_is_multiset_union": spec_union_ok,
@@ -577,7 +581,7 @@ def main() -> int:
     report = build_report(generated_at, command, ".")
     if args.json:
         args.json.parent.mkdir(parents=True, exist_ok=True)
-        args.json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        args.json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"summary": report["summary"], "core_sha256": report["core_sha256"]}, ensure_ascii=False))
     return 0 if report["summary"]["all_green"] else 1
 

@@ -28,7 +28,7 @@
 | 24 | `CrystalLattice (d : ℕ)` | `latticeVectors`、`reciprocalVectors` + **`reciprocalRelation`：a_i·b_j = 2πδ_ij**——正倒格子关系是真实约束字段 |
 | 33 | `BrillouinZone (d : ℕ)` | := `Fin d → ℝ`——**未商倒格子，不是环面**；docstring 称"BZ is the torus T^d"但定义未实现之 |
 | 43 | `BlochHamiltonian (d : ℕ)` | `dimHilbert`、`H : BZ → Matrix (Fin n) (Fin n) ℂ` + **`hermitian`（H(k)=H(k)ᴴ）与 `periodic`（H(k+G)=H(k)）两个真实约束字段** |
-| 57 | `BandStructure` | `energy`、`eigenvector` + **`schrodinger`（H(k)|u⟩=E|u⟩）与 `orthonormal` 约束字段** |
+| 57 | `BandStructure` | `energy`、`eigenvector` + **`schrodinger`（H(k)\|u⟩=E\|u⟩）与 `orthonormal` 约束字段** |
 | 73 | `Insulator` | `numOccupied`、`fermiLevel`、`gap`、`gapPositive` + **`gapCondition`（占据带全在 E_F−Δ/2 下、空带全在 E_F+Δ/2 上）** |
 
 **诚实评价**：5 个 structure 中 4 个携带**物理上正确的良构约束**

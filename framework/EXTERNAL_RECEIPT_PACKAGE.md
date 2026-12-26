@@ -15,7 +15,7 @@ D-协议 v2.7–v3.3 已在内部书面声明并机器复核八条残余的存�
 |---|---|---|---|---|
 | `RESIDUE-ERR-01` | `receipt_requests/REQ-ERR-01.md` | §1.10 `COMPOSITION-STABILITY-ADMISSIBILITY` | `two_error_composition_probe.py` / `two_error_composition_results.json` | `28a5d152f783e780bdb23b7c881a088d542004bbf866f1be6309ff8852d6c20d` |
 | `RESIDUE-LOCAL-01` | `receipt_requests/REQ-LOCAL-01.md` | `LOCAL-PROTO-04`（D-协议 §4.3） | `local_proto_04_probe.py` / `local_proto_04_results.json` | `8ff3ea268c99e4bbc71957498974a8bfdfb7ab8785536864283327f9cebebc3e` |
-| `RESIDUE-SPEC-01` | `receipt_requests/REQ-SPEC-01.md` | §1.11 `SPECTRAL-BUDGET-ADMISSIBILITY` | `spectral_budget_probe.py` / `spectral_budget_results.json` | `933010a3f4e7d04aa9a5d97f69f135a5b981bd356086d8310baf7ed9db6ea2ed` |
+| `RESIDUE-SPEC-01` | `receipt_requests/REQ-SPEC-01.md` | §1.11 `SPECTRAL-BUDGET-ADMISSIBILITY` | `spectral_budget_probe.py` / `spectral_budget_results.json` | `818aeb2a10efb35362c0124325ab5daed93b2dfe8e380dd35b0a07b6a61eb6d3` |
 | `RESIDUE-NORM-02` | `receipt_requests/REQ-NORM-02.md` | `NORM-PROTO-03`（`03_mathematical_framework.md` §1.2） | `generalized_two_error_interface.py` / `generalized_two_error_results.json` | `7c6749f1a3ef9043971e87d30b838bc5a9e25006df907f10cb29d8804bde9b3a` |
 | `RESIDUE-CUT-01` | `receipt_requests/REQ-CUT-01.md` | §1.12 `GL-INVARIANT-CUT-PRICING-ADMISSIBILITY` | `cut_pricing_probe.py` / `cut_pricing_results.json` | `e474e698a87edc5e30048f7e00950c44e935fc91bcabf4e68d275c63e9cffe4d` |
 | `RESIDUE-ADELIC-01` | `receipt_requests/REQ-ADELIC-01.md` | §1.13 `ADELIC-HEIGHT-BUDGET-ADMISSIBILITY` | `adelic_height_probe.py` / `adelic_height_results.json` | `b09ddaaf407893f5209191bb90429d30140a1c6041b61485960ca3d5659519fa` |
@@ -44,7 +44,7 @@ python framework/valuation_coherence_probe.py --verify-receipt framework/valuati
 python framework/balance_budget_probe.py --verify-receipt framework/balance_budget_results.json
 ```
 
-完整性探针 `external_receipt_probe.py` 检查：8 份请求齐备、元数据字段完整、八条均未伪造收讫、引用回执的 `core_sha256` 与重新计算一致、门禁脚本与条款文档存在、必败句锚点与 D-协议 §4 一致、排除项未被夹带、外部回执签名栏为空；本包回执 `external_receipt_results.json` 的 `core_sha256 = c2df413c4217be4251809cf7b33c6fff997aa07120bf3296884922716b4e953e`（5/5 探针、14/14 自测；v3.3 由七条扩至八条）。另由治理台账探针 `governance_consistency_probe.py` 跨文件复核八条仍全为 `false`、排除项仅 `RESIDUE-ALPHA-03`（v3.5，5/5 探针、24/24 自测）。
+完整性探针 `external_receipt_probe.py` 检查：8 份请求齐备、元数据字段完整、八条均未伪造收讫、引用回执的 `core_sha256` 与重新计算一致、门禁脚本与条款文档存在、必败句锚点与 D-协议 §4 一致、排除项未被夹带、外部回执签名栏为空；本包回执 `external_receipt_results.json` 的 `core_sha256 = 31479a3c4c03ed92b91475b49b17e53488c9e7173435e73f18c46995fca7284e`（5/5 探针、14/14 自测；v3.3 由七条扩至八条）。另由治理台账探针 `governance_consistency_probe.py` 跨文件复核八条仍全为 `false`、排除项仅 `RESIDUE-ALPHA-03`（v3.5，5/5 探针、24/24 自测）。
 
 ## 5. 外部回执填写方式
 

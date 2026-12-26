@@ -8,7 +8,7 @@ In SYK, the low-energy effective action is invariant under time reparametrizatio
   S_Sch[f] = -Nα/J ∫ dτ Sch(f, τ)
 
 In cMERA, the RG flow is parameterized by the scale u = ln(ℓ/a), where ℓ is the IR scale. The disentangler Q(u) and isometry L(u) generate the RG transformation:
-  |Ψ(u+du)⟩ = e^{-i[Q(u) + L(u)]du} |Ψ(u)⟩
+  \|Ψ(u+du)⟩ = e^{-i[Q(u) + L(u)]du} \|Ψ(u)⟩
 
 The map: f(τ) ↔ L(u), where L(u) acts as a local reparametrization of the field operators.
 
@@ -50,7 +50,7 @@ They agree exactly.
 - Entanglement entropy: computed via Schmidt decomposition at each RG step
 
 ### S2.3 Convergence
-| N | χ | S_SYK | S_cMERA | |ΔS/S| |
+| N | χ | S_SYK | S_cMERA | \|ΔS/S\| |
 |---|---|---|---|---|
 | 8 | 128 | 0.928 | 0.925 | 0.3% |
 | 8 | 256 | 0.928 | 0.928 | 0.0% |

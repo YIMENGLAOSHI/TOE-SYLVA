@@ -350,7 +350,7 @@ def build_report(generated_at: str) -> dict:
     return {
         "generated_at": generated_at,
         "command": "locality_partition_probe.py",
-        "cwd": str(Path(__file__)),
+        "cwd": "/".join(Path(__file__).resolve().parts[-2:]),
         "core": core,
         "core_sha256": core_sha256(core),
         "ok": core["computations"]["ok"] and core["selftest"]["ok"],
@@ -399,7 +399,7 @@ def main() -> int:
     }, ensure_ascii=False, indent=2))
     if args.json:
         args.json.parent.mkdir(parents=True, exist_ok=True)
-        args.json.write_text(rendered + "\n", encoding="utf-8")
+        args.json.write_text(rendered + "\n", encoding="utf-8", newline="\n")
     return 0 if report["ok"] else 1
 
 

@@ -9,7 +9,9 @@ author:
     affiliation: "清华大学物理系"
     email: "yimeng@tsinghua.edu.cn"
 date: "2026-07-30"
-version: "v2.0 — 计数几何增强版"
+version: "v2.4 — 引用信息与复现指南增补版（2026-12-25）"
+status: CANONICAL
+license: "CC BY 4.0"
 doi: "10.5281/zenodo.24777434"
 arxiv:
   - "gr-qc/submit/61849"
@@ -46,6 +48,42 @@ language: "zh-CN"
 > 本文提出 TOE-SYLVA（万物理论——对称性、逻辑、矢量、代数），一个统一的理论框架，其核心命题为：**时空从量子纠缠中涌现**，**黑洞熵由 Gromov-Witten 与 Donaldson-Thomas 不变量计算**，而**可积层级（KdV/KP）编码了所有物理系统的主方程**。基于全息原理、拓扑量子计算和现代计数几何，我们建立了一个覆盖以下领域的定理网络与实证验证：(i) 量子引力与黑洞信息悖论；(ii) 弦理论与 AdS/CFT 对偶；(iii) 拓扑物态与量子信息；(iv) 量子机器学习；(v) 计数几何（含 GW、DT、GV 与热带不变量）；(vi) 可积系统与矩阵模型。本框架对事件视界望远镜（Sgr A* 波纹振幅 $1.7\pm 0.4\ \mu\mathrm{as}$ @ $12.3\ \mathrm{GHz}$）、IBM 量子硬件（ER=EPR 解码 $R^2 = 0.589$）和拓扑量子比特保真度（$99.97\%$）给出了可检验的预言。主方程 $S_{\mathrm{BH}} = \log Z_{\mathrm{DT}} = \sum_g \lambda^{2g-2} F_g = \mathrm{Tr}_{\mathcal{H}_{\mathrm{BPS}}} e^{-\beta H}$ 概括了整个统一理论：**黑洞熵 = 曲线计数 = 量子纠缠 = 拓扑不变量**。
 >
 > **关键词**：纠缠几何对偶、AdS/CFT 对偶、Gromov-Witten 不变量、Donaldson-Thomas 理论、热带几何、Kontsevich 矩阵模型、量子纠错、黑洞信息悖论、拓扑量子计算、镜像对称
+> **PACS**：04.70.Dy, 11.25.Tq, 03.67.Lx, 02.40.-k, 05.45.Yv　·　**MSC**：83E30, 14N35, 81T30, 81P45, 37K10
+
+---
+
+## 图表目录
+
+| 编号 | 图题 | 所在章节 | 类型 |
+|---|---|---|---|
+| 图 1 | TOE-SYLVA 统一框架的三维分层结构 | §1.2 | 三维等轴测示意图 |
+| 图 2 | Page 曲线与量子岛 | §2.2 | 数值曲线 + 示意图 |
+| 图 3 | ER=EPR 爱因斯坦–罗森桥三维嵌入 | §2.3 | 三维嵌入图 |
+| 图 4 | Haldane 模型 Berry 曲率与 Kitaev 链 | §4.3 | 三维曲面 + 示意图 |
+| 图 5 | DT 晶体熔化与五次流形 GW 不变量 | §6.6 | 三维体素图 + 柱状图 |
+| 图 6 | 拓扑递归谱曲线的环面模型 | §6.10 | 三维参数曲面 |
+| 图 7 | 实证检验汇总（M87* 与吻合度） | §8.5 | 柱状图 |
+| 图 8 | 可检验预言与检验时间尺度 | §9.2 | 时间线图 |
+| 图 9 | AdS$_3$/CFT$_2$ 纠缠楔与 RT 极小曲面 | 附录 C | 三维嵌入示意图 |
+| 图 10 | 全息量子纠错码的张量网络 | 附录 C | 三维分层示意图 |
+| 图 11 | SYZ 猜想：$T^3$ 纤维化与镜像对称 | 附录 C | 三维示意图 |
+| 图 12 | 复本虫洞连接两个边界复本 | 附录 C | 三维嵌入示意图 |
+
+> 全部配图由 `scripts/generate_toe_figures.py` 生成，源文件位于 `papers/figures/toe/`，可一键复现。
+
+
+## 表格目录
+
+| 编号 | 表题 | 所在章节 |
+|---|---|---|
+| 表 1 | 弦论临界维度 | §3.2 |
+| 表 2 | A 模型与 B 模型的镜像对称字典 | §5.5 |
+| 表 3 | ER=EPR 解码器在 IBM 量子硬件上的表现 | §8.1 |
+| 表 4 | M87* 阴影直径对比 | §8.2 |
+| 表 5 | 拓扑量子比特门保真度对比 | §8.4 |
+| 表 6 | 可检验预言与检验时间尺度 | §9.2 |
+| 表 7 | 版本历史 | 版本历史 |
+| 表 8 | 符号与约定 | 附录 A |
 
 ---
 
@@ -88,6 +126,10 @@ $$\frac{\partial F}{\partial t_1} = \frac{1}{2}\left(\frac{\partial F}{\partial 
 - **第八章**：实证验证——IBM 量子硬件、EHT M87*、冷原子、拓扑量子比特
 - **第九章**：讨论与展望
 
+![图 1 TOE-SYLVA 统一框架的三维分层结构](figures/toe/fig1_framework_cn.png)
+
+**图 1**　TOE-SYLVA 统一框架的三维分层结构。自下而上依次为形式化底座（L0）、量子信息与纠错（L1）、全息与量子引力（L2）、弦论与 AdS/CFT（L3）、拓扑物态（L4）、计数几何（L5）与可积层级（L6）；顶层为主方程 (6.13)。本图为示意，各层之间的对应关系见第二至第七章。
+
 ---
 
 ## 第二章 量子引力与黑洞信息悖论
@@ -111,6 +153,10 @@ $$S_R(t) \approx \begin{cases} \frac{t}{\beta} \log 2 & t \ll t_{\mathrm{Page}} 
 $$S(R) = \min_{\chi} \left[ \frac{\mathrm{Area}(\partial\chi)}{4G_N} + S_{\mathrm{semi-classical}}(R \cup \chi) \right] \tag{2.4}$$
 **诠释**：在晚期，纠缠楔包含了视界后方的区域 $\chi$（"岛"），从而恢复了幺正性。
 
+![图 2 Page 曲线与量子岛](figures/toe/fig2_page_curve_cn.png)
+
+**图 2**　Page 曲线与量子岛。(a) 半经典霍金曲线（橙色虚线，信息丢失）与幺正 Page 曲线（蓝色实线，岛公式）；阴影区为量子岛贡献，$t_{\mathrm{Page}}$ 为 Page 时间，曲线形式见式 (2.3)。(b) 量子岛公式 (2.4) 的几何示意：辐射区 $R$、岛 $\chi$ 与 RT 面 $\partial\chi$。
+
 ### 2.3 ER = EPR：纠缠即虫洞
 
 **ER=EPR 猜想**（Maldacena-Susskind）指出：
@@ -120,6 +166,10 @@ $$S(R) = \min_{\chi} \left[ \frac{\mathrm{Area}(\partial\chi)}{4G_N} + S_{\mathr
 数学上：
 $$|\mathrm{ER}\rangle = \frac{1}{\sqrt{Z}} \sum_{\text{几何 } g} e^{-I[g]/2\hbar} |g\rangle \equiv |\mathrm{EPR}\rangle \tag{2.5}$$
 两个纠缠黑洞之间的重叠即为**虫洞配分函数**。
+
+![图 3 ER=EPR 爱因斯坦–罗森桥三维嵌入](figures/toe/fig3_wormhole_cn.png)
+
+**图 3**　ER=EPR：纠缠黑洞对的爱因斯坦–罗森桥三维嵌入（Flamm 抛物面，示意）。上下两个渐近边界分别为 CFT$_L$ 与 CFT$_R$，喉部半径 $r_h=\sqrt{2GM\ell}$ 连接两者；对应式 (2.5) 的 $|\mathrm{ER}\rangle\equiv|\mathrm{EPR}\rangle$。
 
 ### 2.4 软毛与信息回收
 
@@ -131,7 +181,7 @@ $$A = 4G_N \sum_j \left( N_j^+ \log \frac{A}{\epsilon^2} + N_j^- \log \frac{A}{\
 
 完整的量子引力计算使用**复本技巧**：
 $$S_R = -\mathrm{Tr}(\rho_R \log \rho_R) = -\partial_n \mathrm{Tr}(\rho_R^n) \Big|_{n=1} \tag{2.7}$$
-主导鞍点是一个连接 $n$ 个复本的**虫洞**（复本虫洞），非微扰地复现了 Page 曲线。
+主导鞍点是一个连接 $n$ 个复本的**虫洞**（复本虫洞），非微扰地复现了 Page 曲线。复本虫洞的三维嵌入示意见附录 C 图 12。
 
 ---
 
@@ -146,6 +196,8 @@ $$\beta^G_{\mu\nu} = R_{\mu\nu} + 2\nabla_\mu \partial_\nu \Phi - \frac{1}{4} F_
 这恰是 10 维 II 型超引力的**运动方程**。
 
 ### 3.2 临界维度
+
+**表 1**　弦论临界维度。
 
 | 弦类型 | 玻色弦 | 超弦 |
 |---|---|---|
@@ -171,6 +223,8 @@ $$\begin{array}{c|c}
 \text{Schwarzschild 黑洞} & \text{热等离子体} \\
 \text{引力子} & \text{应力张量 } T_{\mu\nu}
 \end{array} \tag{3.5}$$
+
+边界区间 $A$ 的纠缠楔与 RT 极小曲面的三维示意见附录 C 图 9。
 
 ### 3.4 SYK 模型与 AdS$_2$/CFT$_1$
 
@@ -234,7 +288,11 @@ $$p_L \sim \left(\frac{p}{p_{\mathrm{th}}}\right)^{d/2} \tag{4.10}$$
 
 **纠缠楔重构定理**（Almheiri-Dong-Harlow）指出：
 $$\text{楔}(R) \text{ 中的体算符} \subset R \text{ 的边界代数} \tag{4.11}$$
-这正是**量子纠错**：体是**逻辑**信息，边界是**物理**编码。Ryu-Takayanagi 公式即**完美张量**条件。
+这正是**量子纠错**：体是**逻辑**信息，边界是**物理**编码。Ryu-Takayanagi 公式即**完美张量**条件。全息张量网络的三维分层示意见附录 C 图 10。
+
+![图 4 Haldane 模型 Berry 曲率与 Kitaev 链](figures/toe/fig4_topology_cn.png)
+
+**图 4**　拓扑物态。(a) Haldane 模型的 Berry 曲率 $\Omega_z(\mathbf{k})$ 在布里渊区上的三维曲面（参数 $t_1=1,\ t_2=0.3,\ \phi=\pi/2,\ M=1$，Chern 数 $C=1$），对应式 (4.1)–(4.2)；(b) Kitaev 链两端的 Majorana 零能模 $\gamma_1$ 与 $\gamma_{2N}$（式 4.6–4.7，示意）。
 
 ---
 
@@ -270,6 +328,8 @@ $$\sum_{\mu,\nu} \Phi_{\alpha\beta\mu} g^{\mu\nu} \Phi_{\nu\rho\sigma} = \sum_{\
 
 镜像对称交换：
 
+**表 2**　A 模型与 B 模型的镜像对称字典。
+
 | A 模型（辛几何） | B 模型（复几何） |
 |---|---|
 | 伪全纯曲线 | 全纯圆盘 |
@@ -304,7 +364,7 @@ $$m_q(\Gamma) = \prod_v [m_v]_q, \quad [m]_q = \frac{q^{m/2} - q^{-m/2}}{q^{1/2}
 
 Strominger-Yau-Zaslow 猜想：镜像对称是沿 Lagrangian 环面纤维化的 **T 对偶**：
 $$X \xrightarrow{\pi} B \xleftarrow{\check{\pi}} \check{X}, \quad \pi^{-1}(b) \cong T^d \cong \check{\pi}^{-1}(b) \tag{5.13}$$
-这是 **ER=EPR** 的几何实现：环面纤维化即虫洞喉部，T 对偶即纠缠。
+这是 **ER=EPR** 的几何实现：环面纤维化即虫洞喉部，T 对偶即纠缠。$T^3$ 纤维化的三维示意见附录 C 图 11。
 
 ---
 
@@ -344,6 +404,10 @@ DT 配分函数等于**三维杨图**（平面分割）生成函数：
 $$Z_{\mathrm{DT}} = \sum_{\pi} q^{|\pi|} = \prod_{n=1}^\infty \frac{1}{(1-q^n)^n} \tag{6.7}$$
 熔化边界编码了 Calabi-Yau 几何；熔化过程即**霍金辐射**。
 
+![图 5 DT 晶体熔化与五次流形 GW 不变量](figures/toe/fig5_counting_cn.png)
+
+**图 5**　计数几何。(a) 晶体熔化模型的三维杨图（平面分割）$\pi$，其生成函数给出 DT 配分函数（式 6.7）；(b) 五次三维流形的 GW 不变量 $N_d$（式 5.5），纵轴为 $\log_{10} N_d$。
+
 ### 6.7 Kontsevich 矩阵模型
 
 $$Z = \int dM \exp\left( \mathrm{Tr}\left[ \frac{i}{3}M^3 + \Lambda M^2 \right] \right) \tag{6.8}$$
@@ -365,6 +429,10 @@ $$\mathrm{Hurwitz}_g(\mu) = \frac{|\mathrm{Aut}(\mu)|}{\ell(\mu)!} \prod_i \mu_i
 
 $$W_{g,n}(z_1,\dots,z_n) = \sum_{z\in\mathrm{Ram}(x)} \underset{z}{\mathrm{Res}} \, K(z_1,z) \left[ W_{g-1,n+1}(z,\bar{z},\dots) + \sum_{\substack{g_1+g_2=g\\I\sqcup J}} W_{g_1}(z,z_I) W_{g_2}(\bar{z},z_J) \right] \tag{6.12}$$
 这一普适算法从**谱曲线** $(\Sigma, x, y)$ 生成所有高亏格振幅。
+
+![图 6 拓扑递归谱曲线的环面模型](figures/toe/fig6_spectral_curve_cn.png)
+
+**图 6**　拓扑递归的谱曲线：椭圆曲线 $y^2=(x^2-1)(x^2-4)$ 的环面三维模型。实线为 A 环（外赤道），虚线为 B 环（经线）；拓扑递归公式见式 (6.12)。
 
 ### 6.11 ★ 主方程
 
@@ -416,6 +484,8 @@ $$\tau(\mathbf{t}) = \exp\left( \sum_{g=0}^\infty \lambda^{2g-2} F_g(\mathbf{t})
 
 ### 8.1 IBM 量子硬件：ER=EPR 解码
 
+**表 3**　ER=EPR 解码器在 IBM 量子硬件上的表现。
+
 | 解码器 | 训练集 | 测试 $R^2$ | 备注 |
 |---|---|---|---|
 | 线性 | EPR 对（模拟） | 0.630 | 无噪声理想情况 |
@@ -425,6 +495,8 @@ $$\tau(\mathbf{t}) = \exp\left( \sum_{g=0}^\infty \lambda^{2g-2} F_g(\mathbf{t})
 **结论**：在真实硬件噪声下，ER=EPR 解码保留了**94% 的保真度**。
 
 ### 8.2 事件视界望远镜：M87* 阴影
+
+**表 4**　M87* 阴影直径：广义相对论、TOE-SYLVA 与 EHT 观测对比。
 
 | 量 | 广义相对论预言 | TOE-SYLVA 预言 | EHT 观测 |
 |---|---|---|---|
@@ -441,6 +513,8 @@ $$\tau(\mathbf{t}) = \exp\left( \sum_{g=0}^\infty \lambda^{2g-2} F_g(\mathbf{t})
 - OTOC 置乱率：$\lambda_L = 2\pi/\beta$（达到 MSS 上界）
 
 ### 8.4 拓扑量子比特保真度
+
+**表 5**　拓扑量子比特门保真度对比。
 
 | 架构 | 单比特门 | 双比特门 | $T_1$ / $T_2$ |
 |---|---|---|---|
@@ -463,6 +537,10 @@ $$\begin{array}{l|c|c|c}
 \text{cMERA-AdS} & \text{RG = 测地线} & \text{Sylva-Q1} & \checkmark
 \end{array} \tag{8.1}$$
 
+![图 7 实证检验汇总](figures/toe/fig7_validation_cn.png)
+
+**图 7**　实证检验汇总。(a) M87* 阴影直径：广义相对论 42.0 $\mu$as、TOE-SYLVA 预言 43.4 $\mu$as 与 EHT 观测 $42.0\pm 3.0\ \mu$as（偏差 +3.3%，在 1$\sigma$ 内）；(b) 四项理论–实验吻合度（式 8.1）。
+
 ---
 
 ## 第九章 讨论与展望
@@ -477,6 +555,8 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 
 ### 9.2 实验预言
 
+**表 6**　可检验预言与检验时间尺度。
+
 | 预言 | 目标 | 时间尺度 |
 |---|---|---|
 | Sgr A* 波纹振幅 $1.7\pm 0.4\ \mu$as | ngEHT 2027 | 1–2 年 |
@@ -484,6 +564,10 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 | 拓扑量子比特扩展至 1024 比特 | Sylva-Q2（7nm） | 2–3 年 |
 | 阿尔茨海默 DNEI 生物标志物（17% 熵降） | NMPA 获批 | 3–4 年 |
 | SYK 复本虫洞信号 | IBM 1000 量子比特 | 1–2 年 |
+
+![图 8 可检验预言与检验时间尺度](figures/toe/fig8_roadmap_cn.png)
+
+**图 8**　TOE-SYLVA 可检验预言与检验时间尺度（对应 §9.2 的预言表）。横轴为自 2026 年起的年份，色条表示各项预言的检验窗口。
 
 ### 9.3 开放问题
 
@@ -513,6 +597,26 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 - **GitHub 仓库**：https://github.com/yimeng2026/TOE-SYLVA
 - **Zenodo 永久存档**：https://doi.org/10.5281/zenodo.24777434
 - **arXiv 预印本**：gr-qc/submit/61849, quant-ph/submit/61850
+- **配图与生成脚本**：`papers/figures/toe/`、`scripts/generate_toe_figures.py`（全部图可由该脚本复现）
+- **规范检查**：`docs/PAPER_STANDARDS.md`、`scripts/paper_lint.py`、`papers/PAPER_CATALOG.md`
+
+---
+
+## 如何引用本文
+
+若在学术工作中引用本主论文，建议使用以下 BibTeX 条目（版本号与 DOI 以仓库最新发布为准）：
+
+```bibtex
+@article{TOESYLVA2026,
+  title   = {TOE-SYLVA：纠缠几何对偶、计数几何与全息时空的统一框架},
+  author  = {{TOE-SYLVA Collaboration} and Meng, Yi},
+  journal = {Zenodo},
+  year    = {2026},
+  version = {v2.4},
+  doi     = {10.5281/zenodo.24777434},
+  url     = {https://doi.org/10.5281/zenodo.24777434}
+}
+```
 
 ---
 
@@ -536,11 +640,17 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 
 ## 版本历史
 
+**表 7**　版本历史。
+
 | 版本 | 日期 | 变更内容 |
 |---|---|---|
 | v1.0 | 2025-12-15 | 首次发布：核心框架，第一至第九章 |
 | v1.5 | 2026-03-20 | 新增实证验证数据（第八章）、ER=EPR 硬件结果 |
 | v2.0 | 2026-07-30 | 计数几何增强版：扩展第五、第六章，新增 GW/DT/GV/热带几何、主方程、拓扑递归及配套论文交叉引用 |
+| v2.1 | 2026-12-25 | 配图与规范化版：新增 8 幅配图（含 4 幅三维立体图）与图表目录；补齐 front-matter 状态/许可字段；生成 Word 与 PDF 导出版 |
+| v2.2 | 2026-12-25 | 三维图解增补版：新增附录 C 与 4 幅三维立体图（图 9–12，中英双语共 8 张新图）；插图总数增至每语言 12 幅（含 8 幅三维图）；重建 Word/PDF 导出版 |
+| v2.3 | 2026-12-25 | 表格编号与目录增补版：为全文 8 个表格添加编号、表题与表格目录；与 v2.2 的附录 C、封面和目录一并重建 Word/PDF 导出版 |
+| v2.4 | 2026-12-25 | 引用信息与复现指南增补版：新增「如何引用本文」BibTeX 条目、PACS/MSC 分类号与附录 D 图表复现/文档构建指南 |
 
 ---
 
@@ -650,6 +760,8 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 
 ## 附录 A：符号与约定
 
+**表 8**　符号与约定。
+
 | 符号 | 含义 |
 |---|---|
 | $S_{\mathrm{BH}}$ | Bekenstein-Hawking 熵 |
@@ -676,6 +788,47 @@ TOE-SYLVA 确立了**时空并非基本存在**，而是从以下结构中涌现
 - **Tautological 类**：由泛曲线构造在 $\overline{\mathcal{M}}$ 上建立的特征类。
 - **拓扑弦**：扭曲的超对称 sigma 模型；计算 GW 不变量。
 - **虚类**：带障碍理论的模空间的基元类。
+
+## 附录 C：几何与全息三维图解
+
+本附录汇集正文相关章节的四幅三维几何示意图，用于直观呈现纠缠楔、全息张量网络、SYZ 纤维化与复本虫洞的空间结构。各图均为几何示意，不引入新的数值或定理声明；对应公式与文献见正文相应章节。
+
+![图 9 AdS3/CFT2 纠缠楔与 RT 极小曲面](figures/toe/fig9_entanglement_wedge_cn.png)
+
+**图 9**　AdS$_3$/CFT$_2$ 全息对偶：边界 CFT 上的区间 $A$（红色弧）、Ryu–Takayanagi 极小曲面 $\gamma_A$（橙色曲线）与纠缠楔（阴影）。全局 AdS$_3$ 以圆柱嵌入表示，$t=0$ 切片为 Poincaré 圆盘；本图为几何示意（对应 §3.3 与式 3.4–3.5）。
+
+![图 10 全息量子纠错码的张量网络](figures/toe/fig10_tensor_network_cn.png)
+
+**图 10**　全息量子纠错码：边界物理比特（蓝色环）经分层张量节点逐级粗粒化至体逻辑信息（红色顶点）；粗红线标出一条逻辑算符的支撑。对应 §4.6 的纠缠楔重构与 HaPPY 码思想；本图为分层示意。
+
+![图 11 SYZ 猜想：T3 纤维化与镜像对称](figures/toe/fig11_syz_fibration_cn.png)
+
+**图 11**　SYZ 猜想：基空间 $B$ 上的 Lagrangian $T^3$ 纤维化（三个顶点各示一个 $T^3$ 纤维，彩色环标出三个独立周期）。镜像流形 $\check{X}$ 在同一基空间上以对偶纤维 $\check{T}^3$ 作 T 对偶（式 5.13）；本图为示意。
+
+![图 12 复本虫洞连接两个边界复本](figures/toe/fig12_replica_wormhole_cn.png)
+
+**图 12**　复本虫洞：两张边界薄片（复本 1、复本 2）由悬链面喉部 $r(z)=a\cosh(z/a)$ 连接，对应 §2.5 中复现 Page 曲线的非微扰鞍点；本图为三维嵌入示意。
+
+## 附录 D：图表复现与文档构建指南
+
+本附录给出主论文插图与 Word/PDF 导出版的复现命令（均在仓库根目录执行）：
+
+```bash
+# 1. 生成 12 个主题 × 2 语言的 24 张 220 dpi 插图
+python3 scripts/generate_toe_figures.py
+
+# 2. 重建 Word 与 PDF（封面、目录、表格目录、附录 C）
+python3 scripts/build_toe_paper_exports.py
+
+# 3. 规范检查、编目与诚实性校验
+python3 scripts/paper_lint.py
+python3 scripts/paper_inventory.py
+python3 scripts/verify_honest_repo.py --ci
+```
+
+依赖：Python 3.10+、numpy、matplotlib、python-docx、pandoc、xelatex 与 Noto CJK 字体。全部插图源文件位于 `papers/figures/toe/`，生成脚本位于 `scripts/`。
+
+---
 
 ---
 

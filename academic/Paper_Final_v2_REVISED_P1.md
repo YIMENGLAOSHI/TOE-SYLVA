@@ -3,8 +3,16 @@ title: "Emergent Fine-Structure Constant from Causal Network Dynamics: A Topolog
 author: "SYLVA Research Group"
 affiliation: "TOE-SYLVA Project"
 date: "2026-06-17"
+version: "v2.0"
+keywords:
+  - "fine-structure constant"
+  - "causal networks"
+  - "emergence"
+  - "topological field theory"
+  - "Chern-Simons invariant"
+  - "graph theory"
+  - "quantum gravity"
 ---
-
 # Abstract
 
 We propose a novel framework in which the fine-structure constant $\alpha$ emerges as a topological invariant of causal network dynamics. By treating charge as a measure of network connectivity and embedding the network in a stratified three-dimensional space with curvature-torsion coupling, numerical simulations yield $\alpha \approx 0.0073\text{--}0.008$, achieving $5\text{--}6\%$ agreement with the experimental value $1/137.036 \approx 0.007297$. We identify $\alpha^{-1}$ with the Chern-Simons topological invariant $n_{CS} = 137$, offering a framework-based derivation with explicit assumptions path toward the long-standing "large-number puzzle" of fundamental constants. The framework connects causal set theory, emergent gravity, and topological quantum field theory through a unified graph-theoretic language.

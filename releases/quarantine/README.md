@@ -15,6 +15,14 @@
 | 大小 | 1,704 bytes |
 | 来源 commit | ae8ab0e07（v7.98） |
 
+> **状态（2026-12-26 补记）**：`releases/quarantine/SYLVA_ProvenLayer2.lean` 已不在本仓
+> 工作树里——`d9280555d`（chore(split): remove 119,864 SYLVA_Proven\* bulk modules to
+> sylva-proven-corpus）把批量模块整体移出时一并带走了它。上表的 sha256 与大小仍可核，
+> 核法是回到隔离那一提交：`git cat-file -p dfe27bbf7:releases/quarantine/SYLVA_ProvenLayer2.lean`
+> 得 1,704 字节、哈希 `4a8181a28c25…`，与表内一致。这条哈希也登记在
+> `conformance-kit/citations.json`（id `toe-quarantine-record-matches-blob`），写错会红。
+> 隔离结论（三层原因、排除范围）不因文件移出而改变。
+
 ### 隔离原因（三层）
 
 1. **头部声明与内容矛盾**：文件头声称 "This module contains 10 theorems with ACTUAL PROOFS. No `True := trivial` placeholders — all proofs are real."，实际 10 个定理中 8 个为 `True := trivial`（诚实性瑕疵）。

@@ -1,7 +1,7 @@
 # TOE-SYLVA 论文索引 / Paper Index
 
 > **维护者**: TOE-SYLVA Working Group（虚拟协作研究组）
-> **最后更新**: 2026-08-01
+> **最后更新**: 2026-12-25
 > **许可证**: CC BY 4.0
 
 ---
@@ -96,6 +96,44 @@
 | `p-adic_Hodge_交叉联系表/` | p-adic Hodge 理论交叉联系表全集（主文 + 系列一至十七 + 补充篇，共 18 篇 + 说明），附 `validate_padic_hodge.py` 结构验证脚本 | CANONICAL — 引用 302 个 arXiv ID 全部核验可达 |
 | `数学基础强化_系列/` | 数学基础强化计划（公理审计与分层），01 号论文两项 P0 修复已经 Lean v4.29.0 编译验证 | CANONICAL |
 | `模块强化_系列/` | Lean 策划模块加强论文 10 篇（FourForcesUnification / EinsteinCartan / RiemannHypothesis / NavierStokes / Hodge / TopologicalInsulator / StandardModel / DarkEnergy / QuantumChemistry / CookLevin），逐行核对 axiom/theorem 清单 + 千界花园群智评议素材（`_panel_records/`） | DRAFT — 诚实标注占位与公理现状 |
+
+---
+
+## 八、论文规范与配图（2026-12-25）
+
+本轮对全仓库论文文件（Markdown / Word / PDF）做了统一规范、编目与配图，重点完善 TOE 主论文。
+
+| 资产 | 路径 | 说明 |
+|---|---|---|
+| 论文规范 | [`docs/PAPER_STANDARDS.md`](../docs/PAPER_STANDARDS.md) | TOE-SYLVA Paper Standards v1.0：命名、front-matter、正文结构、公式定界符、图目录、图注格式、表格、参考文献、Word/PDF 导出规则 |
+| 论文编目 | [`PAPER_CATALOG.md`](PAPER_CATALOG.md) · [`PAPER_INVENTORY.json`](PAPER_INVENTORY.json) | 全仓 1248 个论文候选文件（1206 md / 13 docx / 13 pdf / 16 tex）的机器可读清单 |
+| 规范检查 | [`PAPER_LINT_REPORT.md`](PAPER_LINT_REPORT.md) · `scripts/paper_lint.py` | 对 691 篇独立论文做 E001–E007 / W001–W004 检查；当前 **0 错误**、1007 条建议级警告 |
+| front-matter 规范化 | `scripts/normalize_frontmatter.py` | 统一 `title / title_en / author / affiliation / date / version / keywords` 字段，合并历史别名 |
+| Word 修复与元数据 | `scripts/repair_docx_zip.py` · `scripts/normalize_paper_metadata.py` | 修复 3 个 CRC 损坏的教材 docx；为 10 个 docx 与 9 个 PDF 写入标题/作者/主题/关键词 |
+| 表格管道符修复 | `scripts/fix_table_pipes.py` | 转义表格内公式、行内代码、Dirac 记号与绝对值中的 `|`（E005 清零） |
+| TOE 配图 | [`figures/toe/`](figures/toe/) · `scripts/generate_toe_figures.py` | 12 个主题 × 中英双语共 24 张 220 dpi 图，含 8 张三维图（层级堆叠、Flamm 抛物面虫洞、Berry 曲率、体素 Young 图、三维环面谱曲线、纠缠楔、全息张量网络、SYZ 纤维化、复本虫洞等） |
+| TOE 导出件 | [`TOE-SYLVA_Master_Academic_CN.md`](TOE-SYLVA_Master_Academic_CN.md) · [`.docx`](TOE-SYLVA_Master_Academic_CN.docx) · [`.pdf`](TOE-SYLVA_Master_Academic_CN.pdf)（中文）<br>[`TOE-SYLVA_Master_Academic.md`](TOE-SYLVA_Master_Academic.md) · [`.docx`](TOE-SYLVA_Master_Academic.docx) · [`.pdf`](TOE-SYLVA_Master_Academic.pdf)（英文） | 主论文 v2.4「引用信息与复现指南增补版」：12 幅插图（含 8 幅三维图）、8 个编号表格与表格目录、附录 C 三维图解、附录 D 复现指南、BibTeX 引用条目、PACS/MSC 分类号、封面与目录、版本历史与数据可用性条目；Word 用 OMML 原生公式，PDF 用 xelatex + Noto CJK |
+| 导出脚本与模板 | `scripts/build_toe_paper_exports.py` · [`docs/templates/toe-paper-reference.docx`](../docs/templates/toe-paper-reference.docx) | 从 Markdown 一键重建 docx / pdf（A4、2.5 cm 边距、宋体/黑体、图注样式、页脚页码） |
+| 全账号治理 | [`docs/PAPER_ACCOUNT_AUDIT_2026-12-25.md`](../docs/PAPER_ACCOUNT_AUDIT_2026-12-25.md) · `scripts/account_paper_govern.py` | 对 YIMENGLAOSHI 账号 135 个仓库做论文规范化与审计：40 个仓库更新并推送，14 个归档仓库按需临时解档后恢复 |
+
+> 说明：`paper_lint.py` 的检查范围排除了 `sylva_papers/backup/`（冻结备份）、`academic/extracted/`（抽取中间产物）、`verify_scripts/` 与 `07-形式化代码/`（以 .md 存放的 Lean 源码）以及 `*_secNN.md`（长综述的章节片段，无独立标题）。
+
+---
+
+## 九、技术笔记系列（2026-12-25 新增）
+
+为扩展论文数量并补充主论文的文献导览，新增 [`TOE-SYLVA_Technical_Notes/`](TOE-SYLVA_Technical_Notes/) 系列，共 **6 篇** 独立技术笔记（均为 DRAFT，综述性，不主张新定理）：
+
+| 编号 | 文件 | 主题 | 配图 |
+|---|---|---|---|
+| 01 | `TOE-SYLVA_Technical_Notes/Note01_Holographic_Complexity.md` | 全息复杂度：CV、CA 与张量网络 | `figures/notes/note1_complexity.png` |
+| 02 | `TOE-SYLVA_Technical_Notes/Note02_Firewalls_EREPR.md` | 火墙、互补性与 ER=EPR | `figures/notes/note2_amps.png` |
+| 03 | `TOE-SYLVA_Technical_Notes/Note03_BlackHole_Microstates.md` | 黑洞微观态计数：D-膜、毛球与微观态几何 | `figures/notes/note3_fuzzball.png` |
+| 04 | `TOE-SYLVA_Technical_Notes/Note04_Witten_Diagrams.md` | 全息关联函数与 Witten 图 | `figures/notes/note4_witten.png` |
+| 05 | `TOE-SYLVA_Technical_Notes/Note05_Topological_Entanglement.md` | 拓扑纠缠熵与任意子模型 | `figures/notes/note5_anyon.png` |
+| 06 | `TOE-SYLVA_Technical_Notes/Note06_AdS2_Schwarzian.md` | AdS₂/CFT₁ 与 Schwarzian 作用量 | `figures/notes/note6_schwarzian.png` |
+
+系列说明与复现命令见 [`TOE-SYLVA_Technical_Notes/README.md`](TOE-SYLVA_Technical_Notes/README.md)；配图由 `scripts/generate_note_figures.py` 生成，共 6 张 220 dpi 示意图。
 
 ---
 
