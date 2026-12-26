@@ -11,9 +11,8 @@ import json
 import os
 import sys
 
-REQUIRED = ["protocol", "theorem", "statement_hash", "artifact_commit",
-            "proof_status_ref", "checker", "soundness_evidence",
-            "fidelity", "risk_class", "trust_anchor", "revocation", "status"]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from validate_acceptance import check as record_check
 
 
 def load_json(path):
@@ -29,24 +28,15 @@ def anchor_index(path):
 
 
 def eval_record(rec, anchors_idx):
-    blockers, notes = [], []
+    """Record verdict comes from validate_acceptance.check() - single source of truth.
 
-    missing = [k for k in REQUIRED if k not in rec]
-    if missing:
-        return "unaccepted", ["missing: " + ", ".join(missing)], notes
-
-    if rec.get("protocol") != "FA-001":
-        blockers.append("protocol != FA-001")
-
-    psr = rec.get("proof_status_ref") or {}
-    if psr.get("tainted") is True:
-        blockers.append("tainted: true")
-    elif psr.get("health_class") not in (None, "clean"):
-        notes.append("health_class=%s" % psr.get("health_class"))
+    This gate adds exactly one thing validate_acceptance does not do: cross-check
+    trust_anchor.id against the anchor registry. Keeping two rule sets meant the weaker
+    one became the path of least resistance, so the record rules are imported, not copied.
+    """
+    status, blockers, notes = record_check(rec)
 
     ta = rec.get("trust_anchor") or {}
-    if not ta.get("assumption") or not ta.get("public_ref"):
-        blockers.append("trust_anchor incomplete")
     anchor_id = ta.get("id")
     if anchor_id:
         if anchor_id not in anchors_idx:
@@ -54,25 +44,7 @@ def eval_record(rec, anchors_idx):
         elif anchors_idx[anchor_id].get("public_ref") != ta.get("public_ref"):
             blockers.append("trust_anchor.public_ref differs from registry")
 
-    if rec.get("risk_class") == "high":
-        ic = rec.get("independent_checker") or {}
-        if not ic.get("impl") or not ic.get("shared_spec_source"):
-            blockers.append("risk=high needs independent_checker.impl + shared_spec_source")
-
-    fid = rec.get("fidelity") or {}
-    if not fid.get("reviewer"):
-        blockers.append("fidelity.reviewer missing")
-    sentiment = fid.get("statement_matches_intent")
-    if sentiment == "weaker_than_intent":
-        notes.append("statement weaker than intent")
-    elif sentiment == "unknown":
-        notes.append("statement fidelity unknown")
-
-    rev = rec.get("revocation") or {}
-    if not rev.get("trigger") or not rev.get("process"):
-        blockers.append("revocation incomplete")
-
-    if rec.get("status") == "revoked":
+    if status == "revoked":
         return "revoked", [], notes
     if blockers:
         return "unaccepted", blockers, notes
