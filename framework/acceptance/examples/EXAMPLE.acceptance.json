@@ -1,0 +1,58 @@
+{
+  "protocol": "FA-001",
+  "theorem": "TOE-SYLVA.ExampleGate.discrete_tension_identity",
+  "_comment": "示例：形状仅为演示字段完整性，命题本身取自占位名称，不代表仓内实际定理。",
+  "statement_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "artifact_commit": "0000000",
+  "proof_status_ref": {
+    "artifact": "framework/proof_status_derived/status.json",
+    "measured_at": "2026-12-26",
+    "health_class": "clean",
+    "sorry_code": 0,
+    "axiom_raw": 0,
+    "tainted": false
+  },
+  "checker": {
+    "name": "lean4",
+    "version": "4.x",
+    "command": "lake build"
+  },
+  "soundness_evidence": {
+    "method": "参照反例集：在旧版定义下注入已知错误引理，检查 build 是否失败",
+    "reference_set": "framework/acceptance/examples/refset/known_errors.md",
+    "detected": "12/12 注入错误全部检出；未检出项 0",
+    "false_negative_note": "参照集仅覆盖类型错误与未闭合目标，不覆盖语义弱化"
+  },
+  "independent_checker": {
+    "impl": "lean4 官方内核 + 独立审阅者逐条比对 statement 与 spec_ref",
+    "shared_spec_source": "spec_ref 中的物理定义由人工撰写，未使用生成证明的同一模型撰写",
+    "independence_argument": "生成与复核使用不同工具链与不同撰写者；提示复用不构成独立性，此处未以换提示作为证据"
+  },
+  "fidelity": {
+    "reviewer": "human-reviewer",
+    "spec_ref": "docs/spec/discrete-tension.md#L1-L40",
+    "reviewed_at": "2026-12-26",
+    "statement_matches_intent": "weaker_than_intent",
+    "weakening_note": "形式化版本限定在离散张量情形，连续情形未覆盖；引用时须同步声明该边界"
+  },
+  "risk_class": "high",
+  "trust_anchor": {
+    "assumption": "lean4 内核的 type theory 可靠性，以及 nat/real 基础库语义与数学定义一致",
+    "public_ref": "https://lean-lang.org/theorem_proving_in_lean4/"
+  },
+  "revocation": {
+    "trigger": [
+      "spec_ref 对应物理定义修订",
+      "lean-toolchain 大版本升级导致语义变化",
+      "proof_status_ref 重新推导后 health_class 非 clean"
+    ],
+    "process": "置 status=revoked，在 status.json 增加 revoked 条目，通知 downstream 全部仓库",
+    "downstream": [
+      "sylva-vea",
+      "sylva-sfra",
+      "claim-proof-graph"
+    ]
+  },
+  "status": "provisional",
+  "notes": "statement 弱于意图且 risk=high，故为 provisional；补连续情形形式化后方可申请 accepted。"
+}
