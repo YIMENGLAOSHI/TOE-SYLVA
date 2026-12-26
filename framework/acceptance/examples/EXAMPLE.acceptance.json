@@ -14,8 +14,22 @@
   },
   "checker": {
     "name": "lean4",
-    "version": "4.x",
-    "command": "lake build"
+    "version": "leanprover/lean4:v4.36.0",
+    "command": "lake build",
+    "exit_codes": [
+      {
+        "code": 0,
+        "meaning": "build 与全部 obligation 通过"
+      },
+      {
+        "code": 1,
+        "meaning": "存在未闭合目标"
+      },
+      {
+        "code": 2,
+        "meaning": "checker 不支持该类型而退出：不构成拒绝，须换 checker 重跑后记录"
+      }
+    ]
   },
   "soundness_evidence": {
     "method": "参照反例集：在旧版定义下注入已知错误引理，检查 build 是否失败",
@@ -54,5 +68,18 @@
     ]
   },
   "status": "provisional",
-  "notes": "statement 弱于意图且 risk=high，故为 provisional；补连续情形形式化后方可申请 accepted。"
+  "notes": "statement 弱于意图且 risk=high，故为 provisional；补连续情形形式化后方可申请 accepted。",
+  "coverage": {
+    "scope": "离散张量情形下的 tension identity（TOE-SYLVA.ExampleGate 命名空间内）",
+    "out_of_scope": [
+      "连续张量极限（未形式化）",
+      "边界条件与重整化方案的等价性（无形式化陈述）",
+      "编译器链正确性：仅信任 lean4 内核，未验证前端"
+    ]
+  },
+  "build": {
+    "claimed_bit_identical": false,
+    "note": "未做两次 O3 构建逐字节比对；若后续声称构建级可复现，须给出两个 hash"
+  },
+  "_schema": "FA-001 v2 (2026-12-26)"
 }
