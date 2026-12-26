@@ -1,0 +1,33 @@
+{
+  "_comment": "信任链终止点登记。每条必须指向公开可读假设；不允许出现『相信某内部标准』。",
+  "version": "1.0",
+  "anchors": [
+    {
+      "id": "TA-LEAN4-KERNEL",
+      "assumption": "lean4 内核的依赖类型论是可靠的；证明检查不会接受不成立的命题",
+      "public_ref": "https://lean-lang.org/theorem_proving_in_lean4/",
+      "scope": "所有 lean/*.lean 结论",
+      "known_limit": "内核不检查命题是否就是使用者想要的那个命题",
+      "accepted_by": "repo-maintainer",
+      "accepted_at": "2026-12-26"
+    },
+    {
+      "id": "TA-MATHLIB-SEMANTICS",
+      "assumption": "mathlib4 中 nat / real / complex 的定义与标准数学定义一致",
+      "public_ref": "https://leanprover-community.github.io/mathlib4_docs/",
+      "scope": "依赖 mathlib 定义的全部结论",
+      "known_limit": "若 mathlib 某定义与论文惯例不同，结论语义会随之偏移",
+      "accepted_by": "repo-maintainer",
+      "accepted_at": "2026-12-26"
+    },
+    {
+      "id": "TA-SAGEMATH-NUMERIC",
+      "assumption": "sagemath 符号运算与高精度数值在声明的精度范围内可信",
+      "public_ref": "https://doc.sagemath.org/",
+      "scope": "sagemath_verification/ 与 verification/ 下的计算型验证",
+      "known_limit": "计算型验证不构成对一般情形的证明，只覆盖被计算的实例",
+      "accepted_by": "repo-maintainer",
+      "accepted_at": "2026-12-26"
+    }
+  ]
+}
