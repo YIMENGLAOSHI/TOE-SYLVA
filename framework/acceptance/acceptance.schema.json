@@ -1,0 +1,224 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FA-001 acceptance record",
+  "type": "object",
+  "required": [
+    "protocol",
+    "theorem",
+    "statement_hash",
+    "artifact_commit",
+    "proof_status_ref",
+    "checker",
+    "soundness_evidence",
+    "fidelity",
+    "risk_class",
+    "trust_anchor",
+    "revocation",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {
+      "const": "FA-001"
+    },
+    "theorem": {
+      "type": "string",
+      "minLength": 3
+    },
+    "statement_hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "artifact_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "proof_status_ref": {
+      "type": "object",
+      "required": [
+        "artifact",
+        "measured_at",
+        "health_class",
+        "tainted"
+      ],
+      "properties": {
+        "artifact": {
+          "type": "string"
+        },
+        "measured_at": {
+          "type": "string"
+        },
+        "health_class": {
+          "enum": [
+            "clean",
+            "axiom_source",
+            "sorry_source",
+            "tainted_axiom",
+            "tainted_sorry",
+            "tainted_both"
+          ]
+        },
+        "sorry_code": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "axiom_raw": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tainted": {
+          "type": "boolean"
+        }
+      }
+    },
+    "checker": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "command"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "command": {
+          "type": "string"
+        }
+      }
+    },
+    "soundness_evidence": {
+      "type": "object",
+      "required": [
+        "method",
+        "reference_set",
+        "detected"
+      ],
+      "properties": {
+        "method": {
+          "type": "string"
+        },
+        "reference_set": {
+          "type": "string"
+        },
+        "detected": {
+          "type": "string"
+        },
+        "false_negative_note": {
+          "type": "string"
+        }
+      }
+    },
+    "independent_checker": {
+      "type": "object",
+      "required": [
+        "impl",
+        "shared_spec_source"
+      ],
+      "properties": {
+        "impl": {
+          "type": "string"
+        },
+        "shared_spec_source": {
+          "type": "string"
+        },
+        "independence_argument": {
+          "type": "string"
+        }
+      }
+    },
+    "fidelity": {
+      "type": "object",
+      "required": [
+        "reviewer",
+        "spec_ref",
+        "reviewed_at",
+        "statement_matches_intent"
+      ],
+      "properties": {
+        "reviewer": {
+          "type": "string",
+          "minLength": 2
+        },
+        "spec_ref": {
+          "type": "string"
+        },
+        "reviewed_at": {
+          "type": "string"
+        },
+        "statement_matches_intent": {
+          "enum": [
+            "yes",
+            "weaker_than_intent",
+            "unknown"
+          ]
+        },
+        "weakening_note": {
+          "type": "string"
+        }
+      }
+    },
+    "risk_class": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "trust_anchor": {
+      "type": "object",
+      "required": [
+        "assumption",
+        "public_ref"
+      ],
+      "properties": {
+        "assumption": {
+          "type": "string"
+        },
+        "public_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "revocation": {
+      "type": "object",
+      "required": [
+        "trigger",
+        "process",
+        "downstream"
+      ],
+      "properties": {
+        "trigger": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "process": {
+          "type": "string"
+        },
+        "downstream": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "accepted",
+        "provisional",
+        "unaccepted",
+        "revoked"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
