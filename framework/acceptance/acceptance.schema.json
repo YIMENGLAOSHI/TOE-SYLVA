@@ -14,7 +14,8 @@
     "risk_class",
     "trust_anchor",
     "revocation",
-    "status"
+    "status",
+    "coverage"
   ],
   "additionalProperties": false,
   "properties": {
@@ -76,17 +77,37 @@
       "required": [
         "name",
         "version",
-        "command"
+        "command",
+        "exit_codes"
       ],
       "properties": {
         "name": {
           "type": "string"
         },
         "version": {
-          "type": "string"
+          "type": "string",
+          "description": "v2: 必须为精确工具链字符串，禁止 4.x / latest 这类通配写法"
         },
         "command": {
           "type": "string"
+        },
+        "exit_codes": {
+          "type": "array",
+          "description": "v2: 必须显式列出退出码含义；非零码只代表 checker 无法判定，不代表证伪",
+          "items": {
+            "type": "object",
+            "required": [
+              "code"
+            ],
+            "properties": {
+              "code": {
+                "type": "integer"
+              },
+              "meaning": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },
@@ -219,6 +240,51 @@
     },
     "notes": {
       "type": "string"
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "scope",
+        "out_of_scope"
+      ],
+      "properties": {
+        "scope": {
+          "type": "string",
+          "description": "被本次接受覆盖的命题范围"
+        },
+        "out_of_scope": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "description": "明确排除在证明之外的部分"
+        }
+      },
+      "description": "v2: 没有边界的『已证明』是最常见的过度宣称"
+    },
+    "build": {
+      "type": "object",
+      "properties": {
+        "claimed_bit_identical": {
+          "type": "boolean"
+        },
+        "build_hashes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
+      }
     }
   }
 }
